@@ -1,0 +1,2300 @@
+---
+title: "Medical Retrieval-Augmented Generation System"
+subtitle: "Comparative Analysis of TF-IDF and Semantic Retrieval Using FDA Drug Labels"
+author:
+  - name: "Tenzin Dakar"
+    affiliations:
+      - name: "CUNY School of Professional Studies"
+        department: "Master of Science in Data Science"
+date: today
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    toc-title: "Contents"
+    number-sections: true
+    code-fold: true
+    code-summary: "View Python Code"
+    embed-resources: true
+    title-block-banner: "#102D46"
+    title-block-banner-color: "#FFFFFF"
+    smooth-scroll: true
+    page-layout: article
+
+jupyter: python3
+
+execute:
+  echo: true
+  warning: false
+---
+
+# Abstract
+
+Retrieval-Augmented Generation (RAG) has emerged
+as a promising approach for improving access to
+relevant medical information. This study evaluates
+the effectiveness and computational efficiency
+of Term Frequency-Inverse Document Frequency
+(TF-IDF) and semantic retrieval using FDA drug
+labels obtained through the openFDA API.
+
+The dataset consists of 50 FDA label records
+containing 229 medical sections and 150,074 words.
+A benchmark of 100 manually approved questions
+covering 20 distinct drugs was developed, with
+70 questions assigned to development and 30
+to held-out testing.
+
+The experimental design compares three chunk
+sizes of 250, 500, and 1,000 words and three
+Top-K values of 3, 5, and 10. Retrieval
+performance was evaluated using Hit Rate,
+Recall, Precision, Mean Reciprocal Rank (MRR),
+and query latency.
+
+Semantic retrieval achieved higher evidence
+hit rates across all nine matched development
+configurations. However, both retrieval methods
+achieved an evidence hit rate of 0.9667 on
+the held-out test benchmark.
+
+Semantic retrieval achieved a higher evidence
+MRR of 0.7975 compared with 0.7368 for TF-IDF,
+although the difference was not statistically
+significant. TF-IDF demonstrated lower mean
+retrieval latency of 1.2454 milliseconds,
+compared with 4.5918 milliseconds for semantic
+retrieval.
+
+The findings highlight a trade-off between
+retrieval ranking quality and computational
+efficiency. A Streamlit-based evidence retrieval
+prototype demonstrates the practical application
+of both methods.
+
+This research establishes a reproducible
+framework for evaluating medical evidence
+retrieval and provides a foundation for future
+medical RAG systems.
+
+**Keywords:** Retrieval-Augmented Generation,
+TF-IDF, Semantic Retrieval, Natural Language
+Processing, FDA Drug Labels, Medical Information
+Retrieval, Sentence Embeddings.
+
+# Introduction
+Access to accurate and reliable medical information is
+essential for healthcare professionals, researchers, and
+patients. The U.S. Food and Drug Administration (FDA)
+provides publicly available drug-label information,
+including indications, contraindications, adverse reactions,
+drug interactions, and warnings. However, retrieving
+specific information from lengthy medical documents can
+be challenging.
+
+Retrieval-Augmented Generation (RAG) combines information
+retrieval with large language models to generate responses
+supported by external knowledge sources. The effectiveness
+of a RAG system depends partly on its ability to retrieve
+relevant information before generating a response.
+
+This study compares two information retrieval approaches:
+Term Frequency-Inverse Document Frequency (TF-IDF) and
+semantic retrieval using sentence embeddings. The study
+examines how retrieval methods, text chunk sizes, and
+the number of retrieved results influence retrieval
+performance.
+
+The dataset consists of 50 FDA drug-label records
+representing 49 unique drug names, with 229 extracted
+medical sections containing 150,074 words.
+
+The primary focus of this research is retrieval performance
+rather than the clinical accuracy of responses generated
+by large language models.
+
+## Research Question
+
+How do retrieval methods, text chunk sizes, and Top-K
+values affect the effectiveness and efficiency of
+retrieving relevant medical information from FDA
+drug-label documents?
+
+## Research Objectives
+
+1. Collect and preprocess publicly available FDA
+   drug-label information.
+2. Compare TF-IDF and semantic retrieval methods.
+3. Evaluate chunk sizes of 250, 500, and 1,000 words.
+4. Examine retrieval performance at Top-K values
+   of 3, 5, and 10.
+5. Develop a manually verified medical question benchmark.
+6. Evaluate retrieval effectiveness and computational
+   efficiency.
+7. Analyze factors influencing retrieval success.
+8. Demonstrate the potential application of retrieval
+   methods within a medical RAG system, if feasible.
+
+## Research Hypotheses
+
+- **H1:** Semantic retrieval achieves higher retrieval
+  effectiveness than TF-IDF.
+- **H2:** Text chunk size influences retrieval performance.
+- **H3:** Increasing Top-K improves the likelihood of
+  retrieving relevant medical information.
+- **H4:** TF-IDF has lower retrieval latency than
+  semantic retrieval.
+
+# Literature Review
+
+## Retrieval-Augmented Generation
+
+Retrieval-Augmented Generation (RAG) combines
+information retrieval with language generation
+to improve access to external knowledge.
+
+Lewis et al. (2020) introduced a RAG framework
+that combines pretrained language models with
+external document retrieval. Their research
+demonstrated improvements across several
+knowledge-intensive natural language processing
+tasks.
+
+The retrieval component plays an important role
+because the quality of retrieved information
+can influence the quality of generated responses.
+
+The present study focuses specifically on
+evaluating this retrieval component.
+
+## Traditional Information Retrieval
+
+TF-IDF is a widely used technique for representing
+text documents based on the importance of
+individual terms.
+
+Manning et al. (2008) explain how term frequency
+and inverse document frequency can be combined
+to represent documents and support ranked
+information retrieval.
+
+Although TF-IDF is computationally efficient,
+its reliance on lexical matching may limit its
+ability to identify relevant documents expressed
+using different terminology.
+
+In this study, TF-IDF serves as the baseline
+retrieval method.
+
+## Semantic Retrieval
+
+Semantic retrieval uses numerical representations
+of text to identify information based on meaning
+rather than exact keyword matching.
+
+Reimers and Gurevych (2019) introduced
+Sentence-BERT, which generates sentence
+embeddings suitable for semantic similarity
+search using cosine similarity.
+
+Karpukhin et al. (2020) demonstrated that dense
+passage retrieval could outperform traditional
+sparse retrieval approaches on several
+open-domain question-answering benchmarks.
+
+The present study uses the all-MiniLM-L6-v2
+sentence-transformer model to generate
+384-dimensional embeddings.
+
+However, the model documentation identifies
+a default input limit of 256 tokens, which
+creates a potential limitation when processing
+long medical passages (Sentence Transformers,
+n.d.).
+
+## Retrieval-Augmented Generation in Medicine
+
+Medical information retrieval requires careful
+consideration of evidence relevance, source
+reliability, and factual accuracy.
+
+Xiong et al. (2024) developed the MIRAGE
+benchmark and MedRAG framework to systematically
+evaluate retrieval-augmented generation across
+medical question-answering tasks.
+
+Their research highlights the importance of
+retriever selection, document collections,
+and experimental configuration in medical
+RAG performance.
+
+The openFDA drug-label collection provides
+structured pharmaceutical information, including
+indications, contraindications, adverse reactions,
+warnings, and drug interactions (U.S. Food
+and Drug Administration, n.d.).
+
+This structured format supports the development
+of medical retrieval benchmarks with identifiable
+source evidence.
+
+## Research Motivation
+
+Previous studies demonstrate the potential
+benefits of semantic retrieval and
+retrieval-augmented generation.
+
+However, retrieval performance depends on the
+document collection, benchmark characteristics,
+chunking strategy, and computational requirements.
+
+This study contributes a focused comparison
+of TF-IDF and semantic retrieval using FDA
+drug labels, manually reviewed supporting
+passages, multiple chunk-size configurations,
+and a drug-separated development and test
+benchmark.
+
+The research evaluates both retrieval
+effectiveness and computational efficiency
+without assuming that successful evidence
+retrieval guarantees accurate generated
+medical responses.
+
+# Data Collection and Preprocessing
+## Data Source
+
+The data used in this research was collected from the
+U.S. Food and Drug Administration (FDA) through the
+publicly available openFDA Drug Label API.
+
+The original drug-label records were collected in JSON
+format and stored locally to support reproducibility.
+
+The data collection and preprocessing procedures were
+implemented using Python.
+
+## Data Preprocessing
+
+Five medical information sections were selected for
+this study:
+
+- Indications and usage
+- Contraindications
+- Warnings and cautions
+- Adverse reactions
+- Drug interactions
+
+The extracted sections were organized into a structured
+CSV dataset containing the label identifier, set
+identifier, drug name, section name, medical text,
+and word count.
+
+## Dataset Summary
+
+```{python}
+#| label: tbl-dataset-summary
+#| tbl-cap: "Summary of the FDA drug-label dataset"
+
+import pandas as pd
+from IPython.display import display
+
+df = pd.read_csv(
+    "data/processed/fda_sections.csv",
+    dtype={"label_id": str, "set_id": str}
+)
+
+summary = pd.DataFrame({
+    "Dataset Characteristic": [
+        "Unique drug names",
+        "Unique FDA label IDs",
+        "Unique set IDs",
+        "Total section records",
+        "Total columns",
+        "Total words",
+        "Average words per section",
+        "Missing values",
+        "Duplicate rows",
+        "Duplicate label-section pairs"
+    ],
+    "Value": [
+        df["drug_name"].nunique(),
+        df["label_id"].nunique(),
+        df["set_id"].nunique(),
+        len(df),
+        df.shape[1],
+        df["word_count"].sum(),
+        round(df["word_count"].mean(), 2),
+        df.isna().sum().sum(),
+        df.duplicated().sum(),
+        df.duplicated(
+            subset=["label_id", "section"]
+        ).sum()
+    ]
+})
+
+summary["Value"] = summary["Value"].map(
+    lambda x: f"{x:,.0f}" if x.is_integer()
+    else f"{x:,.2f}"
+)
+
+display(summary.style.hide(axis="index"))
+```
+
+The dataset summary is generated directly from the
+processed FDA dataset, ensuring that the reported
+statistics are reproducible.
+
+# Exploratory Data Analysis
+Exploratory data analysis was conducted to understand
+the structure, completeness, and text characteristics
+of the FDA drug-label dataset. This analysis provides
+a foundation for benchmark development, text chunking,
+and retrieval performance evaluation.
+
+## Section Availability
+
+The availability of the five selected medical sections
+was examined to understand the completeness of the
+processed dataset.
+
+```{python}
+#| label: tbl-section-availability
+#| tbl-cap: "Availability of selected FDA drug-label sections"
+
+sections = [
+    "indications_and_usage",
+    "contraindications",
+    "warnings_and_cautions",
+    "adverse_reactions",
+    "drug_interactions"
+]
+
+total_labels = df["label_id"].nunique()
+
+availability = (
+    df.groupby("section")["label_id"]
+    .nunique()
+    .reindex(sections, fill_value=0)
+    .reset_index(name="Available")
+)
+
+availability["Missing"] = (
+    total_labels - availability["Available"]
+)
+
+availability["Availability (%)"] = (
+    availability["Available"] / total_labels * 100
+).round(2)
+
+availability["section"] = (
+    availability["section"]
+    .str.replace("_", " ")
+    .str.title()
+)
+
+availability = availability.rename(
+    columns={"section": "Medical Section"}
+)
+
+display(
+    availability.style.hide(axis="index")
+    .format({"Availability (%)": "{:.2f}%"})
+)
+```
+
+```{python}
+#| label: fig-section-availability
+#| fig-cap: "Availability of medical sections across FDA label records"
+
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(8, 4.5))
+
+ax.barh(
+    availability["Medical Section"],
+    availability["Available"],
+    color="#087F8C",
+    label="Available"
+)
+
+ax.barh(
+    availability["Medical Section"],
+    availability["Missing"],
+    left=availability["Available"],
+    color="#D97706",
+    label="Missing"
+)
+
+for i, value in enumerate(availability["Available"]):
+    ax.text(
+        value / 2, i, str(value),
+        ha="center", va="center",
+        color="white", fontweight="bold"
+    )
+
+ax.set_title(
+    "FDA Drug Label Section Availability",
+    fontsize=15,
+    fontweight="bold",
+    color="#102D46",
+    pad=20
+)
+
+ax.set_xlabel("Number of Label Records")
+ax.set_xlim(0, total_labels)
+ax.invert_yaxis()
+ax.legend(loc="lower center", bbox_to_anchor=(0.5, -0.25),
+          ncol=2, frameon=False)
+
+ax.spines[["top", "right", "left"]].set_visible(False)
+ax.set_axisbelow(True)
+ax.grid(axis="x", alpha=0.15)
+
+plt.tight_layout()
+plt.show()
+```
+
+### Interpretation
+
+Indications and usage and adverse reactions were
+available in all 50 processed FDA label records.
+Contraindications were available in 49 records,
+while drug interactions were available in 46 records.
+
+Warnings and cautions had the lowest availability,
+appearing in only 34 records, representing 68% of
+the processed label records.
+
+Overall, 229 of the 250 possible medical sections
+were available, resulting in a section availability
+rate of 91.6%.
+
+Although the processed dataset contains no null values,
+some label records lack one or more of the selected
+medical sections. This difference is important when
+developing a balanced benchmark for retrieval evaluation.
+
+## Missing Section Analysis
+
+A missing section analysis was conducted to examine
+the completeness of individual FDA drug-label records.
+
+A binary presence matrix was constructed, where 1
+indicates that a medical section is available in the
+processed dataset and 0 indicates that it is absent.
+
+```{python}
+#| label: fig-missing-sections
+#| fig-cap: "Medical section presence across FDA drug-label records"
+
+import seaborn as sns
+from matplotlib.colors import ListedColormap
+from matplotlib.patches import Patch
+
+presence_matrix = pd.crosstab(
+    df["label_id"],
+    df["section"]
+)
+
+presence_matrix = (
+    presence_matrix
+    .reindex(columns=sections, fill_value=0)
+    .gt(0)
+    .astype(int)
+)
+
+presence_matrix.index = range(
+    1, len(presence_matrix) + 1
+)
+
+presence_matrix.columns = [
+    col.replace("_", " ").title()
+    for col in presence_matrix.columns
+]
+
+fig, ax = plt.subplots(figsize=(8, 10))
+
+cmap = ListedColormap(["#D97706", "#087F8C"])
+
+sns.heatmap(
+    presence_matrix,
+    cmap=cmap,
+    vmin=0,
+    vmax=1,
+    linewidths=0.5,
+    linecolor="white",
+    cbar=False,
+    yticklabels=5,
+    ax=ax
+)
+
+ax.set_title(
+    "Medical Section Presence by Label Record",
+    fontsize=14,
+    fontweight="bold",
+    color="#102D46",
+    pad=20
+)
+
+ax.set_xlabel("Medical Section")
+ax.set_ylabel("Label Record Index")
+
+plt.xticks(rotation=30, ha="right")
+plt.yticks(rotation=0)
+
+legend_elements = [
+    Patch(facecolor="#087F8C", label="Available"),
+    Patch(facecolor="#D97706", label="Missing")
+]
+
+ax.legend(
+    handles=legend_elements,
+    loc="upper center",
+    bbox_to_anchor=(0.5, -0.16),
+    ncol=2,
+    frameon=False
+)
+
+plt.tight_layout()
+plt.show()
+```
+
+```{python}
+#| label: tbl-missing-summary
+#| tbl-cap: "Summary of medical section completeness"
+
+missing_summary = pd.DataFrame({
+    "Metric": [
+        "Total possible sections",
+        "Available sections",
+        "Missing sections",
+        "Complete label records",
+        "Incomplete label records",
+        "Overall availability (%)"
+    ],
+    "Value": [
+        presence_matrix.size,
+        presence_matrix.sum().sum(),
+        (presence_matrix == 0).sum().sum(),
+        (presence_matrix.sum(axis=1) == 5).sum(),
+        (presence_matrix.sum(axis=1) < 5).sum(),
+        round(
+            presence_matrix.to_numpy().mean() * 100,
+            2
+        )
+    ]
+})
+
+display(
+    missing_summary.style.hide(axis="index")
+    .format({"Value": "{:g}"})
+)
+```
+### Interpretation
+
+The missing section analysis revealed that 33 of the
+50 FDA drug-label records (66%) contained all five
+selected medical sections, while 17 records (34%)
+were missing at least one section.
+
+Of the 250 possible medical sections, 229 were
+available and 21 were missing, resulting in an
+overall section availability rate of 91.6%.
+
+Warnings and cautions accounted for 16 of the 21
+missing sections (76.2%), followed by drug
+interactions with four missing sections and
+contraindications with one missing section.
+
+The heatmap demonstrates that missing sections
+are unevenly distributed across medical section
+categories and individual label records.
+
+These findings are important for benchmark
+development because each evaluation question
+must have supporting evidence in the processed
+dataset. Questions targeting unavailable sections
+could unfairly penalize retrieval performance.
+
+However, missing sections in the processed dataset
+do not necessarily indicate that the information
+is absent from the original FDA drug labels.
+Further inspection of the raw records is required
+to determine the cause of missing sections.
+
+## Descriptive Statistics
+
+Descriptive statistics were calculated to examine
+the distribution and variability of word counts
+across the processed FDA drug-label sections.
+
+Understanding text length is important for selecting
+appropriate chunk sizes and evaluating how different
+chunking strategies influence retrieval performance.
+
+```{python}
+#| label: tbl-descriptive-statistics
+#| tbl-cap: "Descriptive statistics of medical section word counts"
+
+word_counts = df["word_count"]
+
+descriptive_stats = pd.DataFrame({
+    "Statistic": [
+        "Number of Medical Sections",
+        "Total Word Count",
+        "Mean",
+        "Standard Deviation",
+        "Minimum",
+        "First Quartile (25%)",
+        "Median (50%)",
+        "Third Quartile (75%)",
+        "Maximum",
+        "Interquartile Range (IQR)",
+        "Skewness"
+    ],
+    "Value": [
+        word_counts.count(),
+        word_counts.sum(),
+        word_counts.mean(),
+        word_counts.std(),
+        word_counts.min(),
+        word_counts.quantile(0.25),
+        word_counts.median(),
+        word_counts.quantile(0.75),
+        word_counts.max(),
+        word_counts.quantile(0.75) -
+        word_counts.quantile(0.25),
+        word_counts.skew()
+    ]
+})
+
+display(
+    descriptive_stats.style.hide(axis="index")
+    .format({
+    "Value": lambda x: (
+        f"{x:,.0f}" if float(x).is_integer()
+        else f"{x:,.2f}"
+    )
+})
+)
+```
+### Interpretation
+
+The descriptive statistics reveal substantial
+variation in the length of medical sections across
+the processed FDA drug-label dataset.
+
+The 229 medical sections contain a total of
+150,074 words, with an average section length of
+655.34 words and a median of 229 words.
+
+The standard deviation of 981.98 words indicates
+considerable variability in section length.
+The shortest section contains only 3 words,
+while the longest contains 6,108 words.
+
+The first and third quartiles are 73 and 797 words,
+respectively, resulting in an interquartile range
+of 724 words.
+
+The skewness value of 2.71 indicates a strongly
+right-skewed distribution. The mean being
+substantially greater than the median further
+suggests that a relatively small proportion of
+long medical sections increases the average
+word count.
+
+These findings support the experimental comparison
+of chunk sizes of 250, 500, and 1,000 words.
+Smaller chunks may provide more focused retrieval,
+while larger chunks may preserve additional
+medical context.
+
+However, the effectiveness of each chunk size
+must be determined through retrieval experiments
+rather than descriptive statistics alone.
+
+## Average Word Count by Section
+
+The average word count was examined across the five
+medical section categories to identify differences
+in text length and information density.
+
+Understanding these differences is important because
+longer medical sections may require more text chunks,
+while shorter sections may be represented by a
+single chunk.
+
+```{python}
+#| label: tbl-section-word-count
+#| tbl-cap: "Word-count statistics by medical section"
+
+section_stats = (
+    df.groupby("section")["word_count"]
+    .agg(
+        Count="count",
+        Mean="mean",
+        Median="median",
+        Std="std",
+        Minimum="min",
+        Maximum="max"
+    )
+    .reset_index()
+)
+
+section_stats["section"] = (
+    section_stats["section"]
+    .str.replace("_", " ")
+    .str.title()
+)
+
+section_stats = section_stats.rename(
+    columns={
+        "section": "Medical Section",
+        "Std": "Standard Deviation"
+    }
+)
+
+section_stats = section_stats.sort_values(
+    "Mean", ascending=False
+).reset_index(drop=True)
+
+display(
+    section_stats.style.hide(axis="index")
+    .format({
+        "Count": "{:,.0f}",
+        "Mean": "{:,.2f}",
+        "Median": "{:,.2f}",
+        "Standard Deviation": "{:,.2f}",
+        "Minimum": "{:,.0f}",
+        "Maximum": "{:,.0f}"
+    })
+)
+```
+
+```{python}
+#| label: fig-average-word-count
+#| fig-cap: "Average word count by medical section category"
+
+fig, ax = plt.subplots(figsize=(8, 4.5))
+
+bars = ax.barh(
+    section_stats["Medical Section"],
+    section_stats["Mean"],
+    color="#087F8C",
+    height=0.65
+)
+
+ax.bar_label(
+    bars,
+    labels=[
+        f"{value:,.2f}"
+        for value in section_stats["Mean"]
+    ],
+    padding=6,
+    fontsize=10,
+    color="#102D46",
+    fontweight="bold"
+)
+
+ax.axvline(
+    df["word_count"].mean(),
+    color="#D97706",
+    linestyle="--",
+    linewidth=2,
+    label="Overall Mean"
+)
+
+ax.set_title(
+    "Average Word Count by Medical Section",
+    fontsize=14,
+    fontweight="bold",
+    color="#102D46",
+    pad=20
+)
+
+ax.set_xlabel("Average Word Count")
+ax.set_xlim(0, section_stats["Mean"].max() * 1.25)
+ax.invert_yaxis()
+
+ax.spines[["top", "right", "left"]].set_visible(False)
+ax.set_axisbelow(True)
+ax.grid(axis="x", alpha=0.15)
+
+ax.legend(
+    loc="lower center",
+    bbox_to_anchor=(0.5, -0.25),
+    frameon=False
+)
+
+plt.tight_layout()
+plt.show()
+```
+### Interpretation
+
+Warnings and cautions had the highest average
+word count (1,568.91), followed by adverse
+reactions (1,187.92). Contraindications had the
+lowest average word count (75.84).
+
+These differences demonstrate substantial variation
+in text length across medical section categories.
+Longer sections may require multiple chunks,
+while shorter sections may fit within a single
+chunk.
+
+These findings support comparing different chunk
+sizes to determine their impact on retrieval
+performance.
+
+## Chunk-count Analysis
+
+Three chunk sizes of 250, 500, and 1,000 words
+were examined to understand how text segmentation
+affects the number of searchable passages.
+
+A fixed overlap of 30 words was maintained across
+all configurations to preserve context between
+adjacent chunks and ensure consistent experimental
+conditions.
+
+```{python}
+#| label: tbl-chunk-counts
+#| tbl-cap: "Number of generated chunks by chunk size"
+
+from src.chunking import chunk_sections
+
+chunk_sizes = [250, 500, 1000]
+overlap = 30
+
+chunk_results = []
+
+for size in chunk_sizes:
+
+    chunks = chunk_sections(
+        df,
+        size,
+        overlap=overlap
+    )
+
+    chunk_results.append({
+        "Chunk Size": size,
+        "Overlap": overlap,
+        "Total Chunks": len(chunks)
+    })
+
+chunk_summary = pd.DataFrame(chunk_results)
+
+display(
+    chunk_summary.style.hide(axis="index")
+    .format("{:,.0f}")
+)
+```
+
+```{python}
+#| label: fig-chunk-counts
+#| fig-cap: "Comparison of generated chunks across chunk sizes"
+
+fig, ax = plt.subplots(figsize=(8, 4.5))
+
+bars = ax.bar(
+    chunk_summary["Chunk Size"].astype(str),
+    chunk_summary["Total Chunks"],
+    color=["#102D46", "#14566B", "#087F8C"],
+    width=0.55
+)
+
+ax.bar_label(
+    bars,
+    padding=6,
+    fontsize=12,
+    fontweight="bold",
+    color="#102D46"
+)
+
+ax.set_title(
+    "Number of Chunks by Chunk Size",
+    fontsize=15,
+    fontweight="bold",
+    color="#102D46",
+    pad=20
+)
+
+ax.set_xlabel("Chunk Size (Words)")
+ax.set_ylabel("Total Chunks")
+
+ax.set_ylim(
+    0,
+    chunk_summary["Total Chunks"].max() * 1.2
+)
+
+ax.spines[["top", "right"]].set_visible(False)
+ax.set_axisbelow(True)
+ax.grid(axis="y", alpha=0.15)
+
+plt.tight_layout()
+plt.show()
+```
+### Interpretation
+
+The chunk-count analysis demonstrates that smaller
+chunk sizes generate more searchable passages.
+
+A chunk size of 250 words produced 793 chunks,
+while chunk sizes of 500 and 1,000 words produced
+460 and 314 chunks, respectively.
+
+Increasing the chunk size from 250 to 1,000 words
+reduced the total number of chunks by approximately
+60.4%.
+
+Smaller chunks may provide more focused retrieval,
+whereas larger chunks may preserve broader medical
+context. However, the effectiveness of each
+configuration will be determined through retrieval
+performance experiments.
+
+## Summary of EDA Findings
+
+The exploratory data analysis established the
+structure, completeness, and text characteristics
+of the processed FDA drug-label dataset.
+
+The main findings include:
+
+- The dataset contains 50 FDA label records,
+  49 unique drug names, and 229 medical sections.
+- Overall medical section availability is 91.6%.
+- The processed dataset contains no null values
+  or duplicate label-section pairs.
+- Warnings and cautions have the lowest section
+  availability at 68%.
+- Medical section lengths range from 3 to
+  6,108 words.
+- The word-count distribution is strongly
+  right-skewed, with a skewness of 2.71.
+- Chunk sizes of 250, 500, and 1,000 words
+  generate 793, 460, and 314 chunks, respectively.
+
+These findings provide a foundation for benchmark
+development, chunk-size selection, and the
+comparative evaluation of TF-IDF and semantic
+retrieval methods.
+
+# Benchmark Design and Ground Truth
+The benchmark was designed to evaluate the ability of
+TF-IDF and semantic retrieval methods to identify
+relevant medical information from FDA drug labels.
+
+The initial pilot benchmark consisted of 15 questions
+covering three drugs. Following the preliminary
+experiments and feedback, the benchmark was expanded
+to 100 questions covering 20 distinct drugs and five
+medical section categories.
+
+## Benchmark Development
+
+The benchmark was constructed using a semi-automated
+approach. Questions, reference answers, and supporting
+passages were drafted using the original FDA source
+text with AI assistance.
+
+Each question was subsequently reviewed through a
+custom Streamlit benchmark verification interface
+to assess question clarity, reference answer
+correctness, and supporting evidence.
+
+All 100 questions were marked as approved following
+the source-consistency review process.
+
+```{python}
+#| label: tbl-benchmark-summary
+#| tbl-cap: "Final benchmark characteristics"
+
+benchmark = pd.read_csv(
+    "data/benchmark_reviewed.csv"
+)
+
+benchmark_summary = pd.DataFrame({
+    "Characteristic": [
+        "Total Benchmark Questions",
+        "Unique Drugs",
+        "Medical Categories",
+        "Manually Approved Questions",
+        "Development Questions",
+        "Held-Out Test Questions"
+    ],
+    "Value": [
+        len(benchmark),
+        benchmark["drug_name"].nunique(),
+        benchmark["relevant_section"].nunique(),
+        (benchmark["verified"] == "YES").sum(),
+        (benchmark["split"] == "development").sum(),
+        (benchmark["split"] == "test").sum()
+    ]
+})
+
+display(
+    benchmark_summary.style.hide(axis="index")
+)
+```
+
+## Benchmark Distribution
+
+The benchmark was designed to maintain a balanced
+distribution across the five selected medical
+section categories.
+
+```{python}
+#| label: tbl-benchmark-distribution
+#| tbl-cap: "Benchmark distribution by medical section and evaluation group"
+
+benchmark_distribution = pd.crosstab(
+    benchmark["relevant_section"],
+    benchmark["split"]
+)
+
+benchmark_distribution["Total"] = (
+    benchmark_distribution.sum(axis=1)
+)
+
+benchmark_distribution.index = (
+    benchmark_distribution.index
+    .str.replace("_", " ")
+    .str.title()
+)
+
+benchmark_distribution.columns = (
+    benchmark_distribution.columns.str.title()
+)
+
+benchmark_distribution.index.name = "Medical Section"
+benchmark_distribution.columns.name = None
+
+display(
+    benchmark_distribution.reset_index()
+    .style.hide(axis="index")
+)
+```
+
+## Ground Truth and Retrieval Relevance
+
+Two levels of retrieval relevance were defined.
+
+**Section-level relevance:** A retrieved chunk is
+considered relevant if its FDA label identifier and
+medical section match the benchmark annotation.
+
+**Evidence-level relevance:** A retrieved chunk must
+match the FDA label identifier and medical section
+and contain the designated supporting passage.
+
+Supporting passages were matched using normalized
+whitespace and case-insensitive text comparison.
+
+Evidence-level relevance provides a more specific
+evaluation of retrieval effectiveness because
+retrieving the correct medical section does not
+necessarily guarantee that the retrieved chunk
+contains the information required to answer the
+question.
+
+## Benchmark Validation
+
+Automated validation was conducted to confirm
+that each supporting passage exists in its
+corresponding FDA source section.
+
+Additional validation examined whether the
+supporting passages were fully contained within
+at least one chunk for each experimental
+chunk-size configuration.
+
+```{python}
+#| label: tbl-benchmark-validation
+#| tbl-cap: "Final benchmark evidence validation"
+
+validation = pd.read_csv(
+    "outputs/results/benchmark_reviewed_validation.csv"
+)
+
+validation_summary = pd.DataFrame({
+    "Validation Check": [
+        "Total Questions",
+        "Valid Source Records",
+        "Valid Supporting Passages",
+        "Evidence Coverage (250 Words)",
+        "Evidence Coverage (500 Words)",
+        "Evidence Coverage (1,000 Words)"
+    ],
+    "Passed": [
+        len(validation),
+        validation["source_found"].sum(),
+        validation["evidence_found"].sum(),
+        validation["chunk_250_contains_evidence"].sum(),
+        validation["chunk_500_contains_evidence"].sum(),
+        validation["chunk_1000_contains_evidence"].sum()
+    ]
+})
+
+display(
+    validation_summary.style.hide(axis="index")
+)
+```
+
+All 100 designated supporting passages were
+successfully validated against the processed
+FDA dataset and were fully contained within
+at least one chunk across all three chunk sizes.
+
+This establishes evidence availability before
+retrieval. It does not guarantee successful
+retrieval or that the entire passage is represented
+within the semantic model's token limit.
+
+The manual verification process establishes
+consistency with the source documents rather
+than independent clinical validation.
+
+# Experimental Methodology
+
+The experimental design compares lexical retrieval
+using TF-IDF with semantic retrieval using sentence
+embeddings.
+
+Both retrieval methods were evaluated using the same
+FDA document collection, benchmark questions, chunk
+sizes, and overlap settings.
+
+## Retrieval Methods
+
+### TF-IDF Retrieval
+
+TF-IDF (Term Frequency-Inverse Document Frequency)
+represents documents using weighted term frequencies.
+Retrieval is based on lexical similarity between
+the user's question and the indexed medical text.
+
+### Semantic Retrieval
+
+Semantic retrieval uses the all-MiniLM-L6-v2
+sentence-transformer model to represent medical
+text and questions as 384-dimensional embeddings.
+
+Cosine similarity is used to rank medical chunks
+according to their semantic similarity to the
+query.
+
+## Experimental Configuration
+
+```{python}
+#| label: tbl-experimental-configuration
+#| tbl-cap: "Retrieval experimental configuration"
+
+experiment_config = pd.DataFrame({
+    "Parameter": [
+        "Retrieval Methods",
+        "Chunk Sizes",
+        "Chunk Overlap",
+        "Top-K Values",
+        "Development Questions",
+        "Test Questions",
+        "Development Configurations",
+        "Development Trial Rows",
+        "Test Trial Rows",
+        "Embedding Model",
+        "Embedding Dimensions"
+    ],
+    "Configuration": [
+        "TF-IDF and Semantic",
+        "250, 500, and 1,000 words",
+        "30 words",
+        "3, 5, and 10",
+        "70",
+        "30",
+        "18",
+        "1,260",
+        "60",
+        "all-MiniLM-L6-v2",
+        "384"
+    ]
+})
+
+display(
+    experiment_config.style.hide(axis="index")
+)
+```
+
+The development benchmark was evaluated across
+18 configurations, representing two retrieval
+methods, three chunk sizes, and three Top-K values.
+
+The configuration achieving the highest evidence
+hit rate for both methods used 1,000-word chunks
+and a Top-K value of 10.
+
+This configuration was selected before evaluating
+the held-out test group.
+
+## Evaluation Metrics
+
+The following metrics were used to evaluate
+retrieval effectiveness and efficiency.
+
+**Hit@K:** Indicates whether at least one relevant
+chunk appears among the top K retrieved results.
+
+**Recall@K:** Measures the proportion of designated
+relevant chunks retrieved among the top K results.
+
+**Precision@K:** Measures the proportion of the
+top K retrieved chunks that satisfy the relevance
+criteria.
+
+**Mean Reciprocal Rank (MRR):** Measures the ranking
+position of the first relevant retrieved chunk.
+
+**Latency:** Measures the execution time of a
+Top-10 retrieval query in milliseconds, excluding
+index construction and the warm-up query.
+
+Latency measurements are shared across Top-K
+settings and do not represent separate searches
+for each K value.
+
+## Data Leakage Prevention
+
+The benchmark was divided into a development group
+of 70 questions covering 14 drugs and a held-out
+test group of 30 questions covering six drugs.
+
+The split was performed at the drug level to prevent
+the same drug from appearing in both evaluation
+groups.
+
+No overlapping normalized drug names, FDA label
+identifiers, or identical questions were identified
+between the two groups.
+
+The full FDA document collection remained searchable
+throughout the experiments.
+
+A TF-IDF cosine similarity screening was also
+conducted to identify highly similar medical
+sections across the two groups.
+
+```{python}
+#| label: tbl-leakage-screening
+#| tbl-cap: "Cross-group text similarity screening results"
+
+leakage = pd.read_csv(
+    "outputs/results/leakage_check.csv"
+)
+
+leakage_summary = pd.DataFrame({
+    "Metric": [
+        "Total Section Comparisons",
+        "Average Cosine Similarity",
+        "Maximum Cosine Similarity",
+        "Screening Threshold",
+        "Flagged Section Pairs"
+    ],
+    "Value": [
+        f"{len(leakage):,}",
+        f"{leakage['cosine_similarity'].mean():.4f}",
+        f"{leakage['cosine_similarity'].max():.4f}",
+        "0.85",
+        str(leakage["flagged"].sum())
+    ]
+})
+
+display(
+    leakage_summary.style.hide(axis="index")
+)
+```
+
+One section pair exceeded the proposed similarity
+threshold of 0.85. Further inspection revealed
+that the contraindications sections of Mekinist
+and Lacosamide contained nearly identical
+standardized statements indicating that no formal
+contraindications were listed.
+
+These records were retained because the similarity
+resulted from shared labeling language rather than
+extensive duplicated medical content.
+
+Nevertheless, identical or highly similar evidence
+may introduce ambiguity in drug-specific retrieval.
+The similarity screening reduces concerns about
+cross-group duplication but does not establish
+that all possible leakage has been eliminated.
+
+# Retrieval Performance Results
+
+The retrieval experiments were conducted to compare
+the effectiveness and efficiency of TF-IDF and
+semantic retrieval across different chunk sizes
+and Top-K configurations.
+
+The development group was used for configuration
+selection, while the held-out test group was used
+for final performance evaluation.
+
+## Development Results
+
+The development experiments evaluated 70 benchmark
+questions across 18 experimental configurations,
+producing a total of 1,260 evaluation rows.
+
+```{python}
+#| label: tbl-development-results
+#| tbl-cap: "Development retrieval performance across experimental configurations"
+
+development_results = pd.read_csv(
+    "outputs/results/final_retrieval_summary_development_both.csv"
+)
+
+development_table = development_results[
+    [
+        "method",
+        "chunk_size",
+        "top_k",
+        "evidence_hit_rate",
+        "evidence_recall",
+        "evidence_precision",
+        "evidence_mrr",
+        "mean_latency_ms"
+    ]
+].copy()
+
+development_table["method"] = (
+    development_table["method"].map({
+        "tfidf": "TF-IDF",
+        "semantic": "Semantic"
+    })
+)
+
+development_table.columns = [
+    "Method",
+    "Chunk Size",
+    "Top-K",
+    "Hit Rate",
+    "Recall",
+    "Precision",
+    "MRR",
+    "Latency (ms)"
+]
+
+display(
+    development_table.style.hide(axis="index")
+    .format({
+        "Hit Rate": "{:.4f}",
+        "Recall": "{:.4f}",
+        "Precision": "{:.4f}",
+        "MRR": "{:.4f}",
+        "Latency (ms)": "{:.4f}"
+    })
+)
+```
+
+## Impact of Chunk Size and Top-K
+
+```{python}
+#| label: fig-development-comparison
+#| fig-cap: "Evidence retrieval hit rates across chunk sizes and Top-K configurations"
+
+fig, axes = plt.subplots(
+    1, 3,
+    figsize=(11, 3.8),
+    sharey=True
+)
+
+colors = {
+    "tfidf": "#102D46",
+    "semantic": "#087F8C"
+}
+
+labels = {
+    "tfidf": "TF-IDF",
+    "semantic": "Semantic"
+}
+
+for ax, k in zip(axes, [3, 5, 10]):
+
+    subset = development_results[
+        development_results["top_k"] == k
+    ]
+
+    for method in ["tfidf", "semantic"]:
+
+        values = subset[
+            subset["method"] == method
+        ].sort_values("chunk_size")
+
+        ax.plot(
+            values["chunk_size"],
+            values["evidence_hit_rate"],
+            marker="o",
+            linewidth=2.5,
+            markersize=6,
+            color=colors[method],
+            label=labels[method]
+        )
+
+    ax.set_title(
+        f"Top-K = {k}",
+        fontweight="bold",
+        color="#102D46"
+    )
+
+    ax.set_xticks([250, 500, 1000])
+    ax.set_xlabel("Chunk Size (Words)")
+    ax.set_ylim(0.5, 1.03)
+    ax.grid(alpha=0.15)
+
+    ax.spines[["top", "right"]].set_visible(False)
+
+axes[0].set_ylabel("Evidence Hit Rate")
+
+handles, legend_labels = (
+    axes[0].get_legend_handles_labels()
+)
+
+fig.legend(
+    handles,
+    legend_labels,
+    loc="lower center",
+    ncol=2,
+    frameon=False
+)
+
+fig.suptitle(
+    "Evidence Retrieval Performance",
+    fontsize=15,
+    fontweight="bold",
+    color="#102D46"
+)
+
+plt.tight_layout(rect=[0, 0.10, 1, 0.92])
+plt.show()
+```
+
+### Interpretation
+
+Semantic retrieval achieved a higher evidence hit
+rate than TF-IDF across all nine matched
+development configurations.
+
+Both methods demonstrated improved evidence
+retrieval performance as chunk size and Top-K
+increased.
+
+The highest evidence hit rates were achieved
+using 1,000-word chunks and a Top-K value of 10.
+Semantic retrieval achieved a hit rate of
+0.9714, compared with 0.9429 for TF-IDF.
+
+However, TF-IDF consistently demonstrated lower
+mean retrieval latency across the three chunk
+sizes.
+
+Based on these development results, the
+1,000-word and Top-K = 10 configuration was
+selected for final held-out test evaluation.
+
+## Held-Out Test Results
+
+The final evaluation was conducted using 30 verified
+benchmark questions covering six drugs that were
+not included in the development benchmark.
+
+Both retrieval methods were evaluated using the
+selected configuration of 1,000-word chunks,
+a 30-word overlap, and a Top-K value of 10.
+
+```{python}
+#| label: tbl-final-test-results
+#| tbl-cap: "Final held-out test retrieval performance"
+
+test_results = pd.read_csv(
+    "outputs/results/final_retrieval_summary_test_both_size1000_k10.csv"
+)
+
+metric_names = {
+    "section_hit_rate": "Section Hit Rate",
+    "section_recall": "Section Recall",
+    "section_precision": "Section Precision",
+    "section_mrr": "Section MRR",
+    "evidence_hit_rate": "Evidence Hit Rate",
+    "evidence_recall": "Evidence Recall",
+    "evidence_precision": "Evidence Precision",
+    "evidence_mrr": "Evidence MRR",
+    "mean_latency_ms": "Latency (ms)"
+}
+
+test_comparison = (
+    test_results.set_index("method")[
+        list(metric_names.keys())
+    ].T
+)
+
+test_comparison = test_comparison.rename(
+    index=metric_names,
+    columns={
+        "tfidf": "TF-IDF",
+        "semantic": "Semantic"
+    }
+)
+
+test_comparison = test_comparison[
+    ["TF-IDF", "Semantic"]
+]
+
+test_comparison.index.name = "Evaluation Metric"
+test_comparison.columns.name = None
+
+display(
+    test_comparison.reset_index()
+    .style.hide(axis="index")
+    .format({
+        "TF-IDF": "{:.4f}",
+        "Semantic": "{:.4f}"
+    })
+)
+```
+
+## Evidence Retrieval Performance
+
+```{python}
+#| label: fig-test-performance
+#| fig-cap: "Comparison of evidence-level retrieval performance on the held-out test benchmark"
+
+import numpy as np
+
+metrics = [
+    "evidence_hit_rate",
+    "evidence_recall",
+    "evidence_precision",
+    "evidence_mrr"
+]
+
+metric_labels = [
+    "Hit Rate",
+    "Recall",
+    "Precision",
+    "MRR"
+]
+
+indexed = test_results.set_index("method")
+
+tfidf_values = indexed.loc["tfidf", metrics].astype(float)
+semantic_values = indexed.loc["semantic", metrics].astype(float)
+
+x = np.arange(len(metrics))
+width = 0.34
+
+fig, ax = plt.subplots(figsize=(8, 4.5))
+
+bars1 = ax.bar(
+    x - width / 2,
+    tfidf_values,
+    width,
+    label="TF-IDF",
+    color="#102D46"
+)
+
+bars2 = ax.bar(
+    x + width / 2,
+    semantic_values,
+    width,
+    label="Semantic",
+    color="#087F8C"
+)
+
+ax.bar_label(bars1, fmt="%.4f", padding=4, fontsize=9)
+ax.bar_label(bars2, fmt="%.4f", padding=4, fontsize=9)
+
+ax.set_title(
+    "Held-Out Test Retrieval Performance",
+    fontsize=14,
+    fontweight="bold",
+    color="#102D46",
+    pad=20
+)
+
+ax.set_xticks(x)
+ax.set_xticklabels(metric_labels)
+ax.set_ylabel("Evaluation Score")
+ax.set_ylim(0, 1.15)
+
+ax.legend(
+    loc="lower center",
+    bbox_to_anchor=(0.5, -0.23),
+    ncol=2,
+    frameon=False
+)
+
+ax.spines[["top", "right"]].set_visible(False)
+ax.set_axisbelow(True)
+ax.grid(axis="y", alpha=0.15)
+
+plt.tight_layout()
+plt.show()
+```
+
+### Interpretation
+
+Both TF-IDF and semantic retrieval achieved an
+evidence hit rate of 0.9667, successfully retrieving
+the designated supporting evidence for 29 of
+the 30 held-out test questions.
+
+Both methods also achieved identical evidence
+recall and precision scores.
+
+However, semantic retrieval achieved a higher
+evidence MRR of 0.7975 compared with 0.7368
+for TF-IDF. This indicates that semantic retrieval
+ranked relevant evidence higher on average.
+
+These findings suggest that semantic retrieval
+may improve ranking quality without necessarily
+increasing the probability of successful evidence
+retrieval under the selected configuration.
+
+## Retrieval Efficiency
+
+```{python}
+#| label: fig-test-latency
+#| fig-cap: "Mean retrieval latency on the held-out test benchmark"
+
+latency = indexed.loc[
+    ["tfidf", "semantic"],
+    "mean_latency_ms"
+]
+
+fig, ax = plt.subplots(figsize=(8, 3.5))
+
+bars = ax.barh(
+    ["TF-IDF", "Semantic"],
+    latency,
+    color=["#102D46", "#087F8C"],
+    height=0.5
+)
+
+ax.bar_label(
+    bars,
+    labels=[f"{v:.4f} ms" for v in latency],
+    padding=7,
+    fontweight="bold"
+)
+
+ax.set_title(
+    "Mean Retrieval Latency",
+    fontsize=14,
+    fontweight="bold",
+    color="#102D46",
+    pad=20
+)
+
+ax.set_xlabel("Latency (Milliseconds)")
+ax.set_xlim(0, latency.max() * 1.30)
+ax.invert_yaxis()
+
+ax.spines[["top", "right", "left"]].set_visible(False)
+ax.set_axisbelow(True)
+ax.grid(axis="x", alpha=0.15)
+
+plt.tight_layout()
+plt.show()
+```
+
+### Interpretation
+
+TF-IDF achieved a mean retrieval latency of
+1.2454 milliseconds, while semantic retrieval
+required 4.5918 milliseconds.
+
+Semantic retrieval therefore required approximately
+3.69 times the query processing time of TF-IDF
+under the selected experimental configuration.
+
+The results demonstrate a trade-off between
+retrieval ranking quality and computational
+efficiency. Semantic retrieval achieved higher
+ranking scores, while TF-IDF provided faster
+retrieval.
+
+The statistical significance of these observed
+differences is examined in the following section.
+
+# Statistical Analysis
+Statistical analysis was conducted to determine
+whether the observed differences between TF-IDF
+and semantic retrieval were statistically significant.
+
+The analysis used 30 paired benchmark questions
+covering six drugs from the held-out test group.
+A significance level of 0.05 was selected.
+
+## Statistical Methods
+
+Three statistical comparisons were conducted:
+
+- Exact McNemar's test for evidence retrieval success.
+- Drug-grouped paired permutation test for evidence MRR.
+- Drug-grouped paired permutation test for retrieval latency.
+
+The grouped permutation approach accounts for
+questions associated with the same drug.
+
+Given the small number of drug groups, the
+statistical findings are considered exploratory.
+
+## Statistical Results
+
+```{python}
+#| label: tbl-statistical-results
+#| tbl-cap: "Statistical comparison of retrieval methods"
+
+statistical_results = pd.read_csv(
+    "outputs/results/statistical_results.csv"
+)
+
+statistical_table = statistical_results[
+    [
+        "metric",
+        "tfidf_mean",
+        "semantic_mean",
+        "difference",
+        "p_value",
+        "significant"
+    ]
+].copy()
+
+statistical_table["significant"] = (
+    statistical_table["significant"]
+    .map({True: "Yes", False: "No"})
+)
+
+statistical_table.columns = [
+    "Metric",
+    "TF-IDF",
+    "Semantic",
+    "Difference",
+    "P-value",
+    "Significant"
+]
+
+display(
+    statistical_table.style.hide(axis="index")
+    .format({
+        "TF-IDF": "{:.4f}",
+        "Semantic": "{:.4f}",
+        "Difference": "{:.4f}",
+        "P-value": "{:.4f}"
+    })
+)
+```
+
+## Paired Retrieval Outcomes
+
+```{python}
+#| label: fig-paired-outcomes
+#| fig-cap: "Paired evidence retrieval outcomes across the held-out benchmark"
+
+test_trials = pd.read_csv(
+    "outputs/results/final_retrieval_trials_test_both_size1000_k10.csv"
+)
+
+paired = test_trials.pivot(
+    index="question_id",
+    columns="method",
+    values="evidence_hit_at_k"
+)
+
+outcomes = {
+    "Both Successful": (
+        (paired["tfidf"] == 1) &
+        (paired["semantic"] == 1)
+    ).sum(),
+
+    "TF-IDF Only": (
+        (paired["tfidf"] == 1) &
+        (paired["semantic"] == 0)
+    ).sum(),
+
+    "Semantic Only": (
+        (paired["tfidf"] == 0) &
+        (paired["semantic"] == 1)
+    ).sum(),
+
+    "Both Unsuccessful": (
+        (paired["tfidf"] == 0) &
+        (paired["semantic"] == 0)
+    ).sum()
+}
+
+fig, ax = plt.subplots(figsize=(8, 4))
+
+bars = ax.barh(
+    list(outcomes.keys()),
+    list(outcomes.values()),
+    color=[
+        "#087F8C",
+        "#102D46",
+        "#14566B",
+        "#D97706"
+    ],
+    height=0.55
+)
+
+ax.bar_label(
+    bars,
+    padding=5,
+    fontsize=11,
+    fontweight="bold"
+)
+
+ax.set_title(
+    "Paired Evidence Retrieval Outcomes",
+    fontsize=14,
+    fontweight="bold",
+    color="#102D46",
+    pad=20
+)
+
+ax.set_xlabel("Number of Questions")
+ax.set_xlim(0, len(paired) * 1.15)
+ax.invert_yaxis()
+
+ax.spines[
+    ["top", "right", "left"]
+].set_visible(False)
+
+ax.set_axisbelow(True)
+ax.grid(axis="x", alpha=0.15)
+
+plt.tight_layout()
+plt.show()
+```
+
+Both retrieval methods successfully retrieved
+the designated supporting evidence for 28 of
+the 30 test questions.
+
+Each method independently succeeded on one
+question that the other method failed to retrieve.
+
+No question was unsuccessful under both methods.
+These findings suggest that lexical and semantic
+retrieval may provide complementary strengths.
+
+## Interpretation of Statistical Findings
+
+### Retrieval Success
+
+The exact McNemar test produced a p-value of
+1.0000. Both methods achieved an evidence hit
+rate of 0.9667.
+
+No statistically significant difference in
+evidence retrieval success was detected.
+
+### Ranking Performance
+
+Semantic retrieval achieved a higher evidence
+MRR of 0.7975 compared with 0.7368 for TF-IDF.
+
+However, the grouped permutation test produced
+a p-value of 0.6875, indicating insufficient
+statistical evidence of a difference in ranking
+performance.
+
+### Retrieval Efficiency
+
+TF-IDF achieved lower mean retrieval latency
+than semantic retrieval, with values of
+1.2454 and 4.5918 milliseconds, respectively.
+
+The grouped permutation test produced a
+p-value of 0.03125, indicating statistical
+significance at the unadjusted 0.05 level.
+
+However, this result would not remain significant
+after applying a Bonferroni correction for the
+three statistical comparisons.
+
+## Statistical Limitations
+
+The statistical results should be interpreted
+cautiously due to the relatively small test
+benchmark of 30 questions across six drugs.
+
+McNemar's test assumes independent question
+pairs, which may not fully hold because multiple
+questions are associated with the same drug.
+
+The reported p-values are unadjusted for
+multiple comparisons.
+
+Failure to detect a statistically significant
+difference does not establish equivalence
+between the retrieval methods.
+
+# RAG Application
+
+A Streamlit-based medical evidence retrieval
+prototype was developed to demonstrate the
+practical application of the retrieval methods
+evaluated in this study.
+
+The application allows users to enter medical
+questions and retrieve relevant passages from
+the processed FDA drug-label dataset.
+
+## Application Functionality
+
+The application provides the following features:
+
+- Medical question input.
+- Selection between TF-IDF and semantic retrieval.
+- Configurable chunk sizes of 250, 500, and 1,000 words.
+- Configurable Top-K values of 3, 5, and 10.
+- Ranked FDA medical passages with similarity scores.
+- Source attribution using FDA label and chunk identifiers.
+
+The application reuses the same chunking and
+retrieval functions implemented in the experimental
+evaluation, ensuring consistency between the
+research experiments and the demonstration.
+
+## Application Demonstration
+
+The application was demonstrated using semantic
+retrieval, a chunk size of 1,000 words, and
+a Top-K value of 10.
+
+![FDA drug-label evidence retrieval prototype](outputs/figures/rag_application_demo.png){#fig-rag-demo width=100%}
+
+The demonstration illustrates how users can
+retrieve medical source passages and inspect
+their relevance to a submitted question.
+
+In the example query concerning Naproxen
+contraindications, the highest-ranked result
+was from the adverse reactions section.
+
+This illustrates a practical limitation of
+semantic retrieval: a high similarity score
+does not necessarily guarantee that the retrieved
+passage directly answers the question.
+
+## Application Limitations
+
+The application implements the retrieval component
+of a retrieval-augmented generation architecture.
+
+Large language model integration and automated
+answer generation were not implemented or evaluated
+in this study.
+
+The prototype is intended for research and
+educational purposes and should not be used
+for medical decision-making.
+
+Future development could integrate a language
+model to generate evidence-grounded answers with
+source citations and evaluate their factual
+accuracy and clinical reliability.
+
+# Discussion and Limitations
+## Discussion of Findings
+
+The results demonstrate that both TF-IDF and
+semantic retrieval are effective approaches for
+retrieving medical evidence from FDA drug labels.
+
+During development, semantic retrieval achieved
+higher evidence hit rates across all nine matched
+experimental configurations.
+
+However, the held-out test results showed that
+both methods achieved an evidence hit rate of
+0.9667, successfully retrieving the designated
+supporting evidence for 29 of 30 questions.
+
+Semantic retrieval demonstrated better ranking
+performance, achieving an evidence MRR of 0.7975
+compared with 0.7368 for TF-IDF. However, this
+difference was not statistically significant.
+
+TF-IDF demonstrated greater computational
+efficiency, with a mean retrieval latency of
+1.2454 milliseconds compared with 4.5918
+milliseconds for semantic retrieval.
+
+The latency difference was statistically
+significant at the unadjusted 0.05 level,
+but not after correction for multiple comparisons.
+
+These findings suggest that the selection of
+a retrieval method should consider both ranking
+quality and computational efficiency.
+
+## Impact of Chunk Size and Top-K
+
+The development experiments demonstrated that
+chunk size and Top-K influence retrieval
+performance.
+
+Larger chunks and higher Top-K values generally
+improved evidence hit rates in the development
+benchmark.
+
+However, retrieving more chunks can introduce
+additional irrelevant information, reducing
+precision and potentially increasing the amount
+of context supplied to a future language model.
+
+The optimal configuration therefore depends
+on the intended application and the balance
+between retrieval coverage and relevance.
+
+## Research Limitations
+
+### Dataset Size and Coverage
+
+Although the dataset was expanded from the
+initial pilot collection to 50 FDA label
+records, it represents only a small subset
+of the available FDA drug-label collection.
+
+The findings may not generalize to larger
+medical datasets, other document types,
+or different pharmaceutical products.
+
+### Benchmark Limitations
+
+The benchmark contains 100 manually approved
+questions covering 20 distinct drugs.
+
+Although the benchmark was expanded and
+balanced across five medical categories,
+the held-out evaluation included only
+30 questions covering six drugs.
+
+The questions were drafted with AI assistance
+and manually checked against the source text.
+This process establishes source consistency
+rather than independent clinical validation.
+
+### Semantic Model Truncation
+
+The all-MiniLM-L6-v2 embedding model has a
+maximum input length of 256 tokens.
+
+The truncation analysis revealed that 80.58%
+of 250-word chunks, 73.91% of 500-word chunks,
+and 68.79% of 1,000-word chunks exceeded
+this input limit.
+
+Consequently, some medical information may
+not have been represented in the semantic
+embeddings.
+
+TF-IDF does not have the same token-length
+restriction, creating a methodological
+difference between the two retrieval approaches.
+
+The extent to which truncation affected
+individual benchmark outcomes was not evaluated.
+
+### Ground Truth and Data Leakage
+
+Evidence-level relevance was defined using
+designated supporting passages, FDA label
+identifiers, and medical section annotations.
+
+Although this approach provides reproducible
+evaluation criteria, alternative passages
+containing valid medical evidence may not
+have been recognized as relevant.
+
+The drug-level benchmark split and text
+similarity screening reduced the risk of
+cross-group leakage.
+
+However, shared standardized labeling language
+and other forms of similarity cannot be
+completely eliminated.
+
+### Statistical Limitations
+
+The relatively small number of held-out drugs
+limits statistical power and the generalizability
+of the statistical findings.
+
+The reported statistical comparisons are
+exploratory, and the p-values are unadjusted
+for multiple comparisons.
+
+A failure to detect statistical significance
+does not establish equivalence between the
+retrieval methods.
+
+### Retrieval Versus Answer Generation
+
+This research evaluates the retrieval component
+of a retrieval-augmented generation architecture.
+
+Successful evidence retrieval does not guarantee
+that a language model would generate an accurate,
+complete, or clinically appropriate response.
+
+The Streamlit prototype retrieves and displays
+FDA source passages but does not generate
+automated medical answers.
+
+Therefore, the findings should not be interpreted
+as evidence of clinical reliability or the
+accuracy of generated medical responses.
+
+# Conclusion and Future Work
+
+## Conclusion
+
+This study investigated the effectiveness and
+efficiency of TF-IDF and semantic retrieval for
+retrieving medical evidence from FDA drug labels.
+
+The dataset consisted of 50 FDA label records
+containing 229 medical sections and 150,074 words.
+A benchmark of 100 manually approved questions
+covering 20 distinct drugs was developed to
+evaluate retrieval performance.
+
+The experiments compared three chunk sizes
+of 250, 500, and 1,000 words and three Top-K
+values of 3, 5, and 10.
+
+During development, semantic retrieval achieved
+higher evidence hit rates than TF-IDF across
+all nine matched experimental configurations.
+
+However, the held-out test evaluation demonstrated
+that both methods achieved an evidence hit rate
+of 0.9667, successfully retrieving supporting
+evidence for 29 of 30 questions.
+
+Semantic retrieval achieved a higher evidence
+MRR of 0.7975 compared with 0.7368 for TF-IDF,
+although the difference was not statistically
+significant.
+
+TF-IDF demonstrated lower retrieval latency,
+requiring an average of 1.2454 milliseconds,
+compared with 4.5918 milliseconds for semantic
+retrieval.
+
+The results demonstrate that neither retrieval
+method is universally superior. Semantic
+retrieval demonstrated stronger ranking
+performance descriptively, while TF-IDF
+provided greater computational efficiency.
+
+A Streamlit-based evidence retrieval prototype
+was also developed to demonstrate the practical
+application of both retrieval approaches.
+
+Overall, this research provides a reproducible
+framework for evaluating medical information
+retrieval and establishes a foundation for
+future retrieval-augmented generation systems.
+
+## Future Work
+
+Future research could improve the proposed
+framework in several ways:
+
+- Expand the FDA dataset to include a larger
+  and more diverse collection of drug labels.
+
+- Develop a larger benchmark with independent
+  review by healthcare professionals.
+
+- Investigate token-based chunking and embedding
+  models with longer input sequence limits.
+
+- Explore hybrid retrieval approaches that
+  combine TF-IDF and semantic retrieval.
+
+- Improve ground truth annotations by
+  identifying multiple valid supporting
+  passages for each benchmark question.
+
+- Integrate a large language model to generate
+  evidence-grounded medical responses with
+  source citations.
+
+- Evaluate generated answers for factual
+  accuracy, completeness, hallucination,
+  and consistency with the retrieved evidence.
+
+These improvements could contribute to the
+development of more reliable medical
+retrieval-augmented generation systems.
+
+# References
+
+Karpukhin, V., Oguz, B., Min, S., Lewis, P.,
+Wu, L., Edunov, S., Chen, D., & Yih, W. (2020).
+Dense passage retrieval for open-domain question
+answering. *Proceedings of the 2020 Conference
+on Empirical Methods in Natural Language
+Processing*, 6769–6781.
+https://doi.org/10.18653/v1/2020.emnlp-main.550
+
+Lewis, P., Perez, E., Piktus, A., Petroni, F.,
+Karpukhin, V., Goyal, N., Küttler, H., Lewis, M.,
+Yih, W., Rocktäschel, T., Riedel, S., & Kiela, D.
+(2020). Retrieval-augmented generation for
+knowledge-intensive NLP tasks. *Advances in
+Neural Information Processing Systems, 33*,
+9459–9474.
+https://arxiv.org/abs/2005.11401
+
+Manning, C. D., Raghavan, P., & Schütze, H.
+(2008). *Introduction to information retrieval*.
+Cambridge University Press.
+https://nlp.stanford.edu/IR-book/
+
+Reimers, N., & Gurevych, I. (2019).
+Sentence-BERT: Sentence embeddings using
+Siamese BERT-networks. *Proceedings of the
+2019 Conference on Empirical Methods in Natural
+Language Processing and the 9th International
+Joint Conference on Natural Language Processing*,
+3982–3992.
+https://doi.org/10.18653/v1/D19-1410
+
+Sentence Transformers. (n.d.).
+*all-MiniLM-L6-v2 model documentation*.
+Hugging Face.
+https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2
+
+U.S. Food and Drug Administration. (n.d.).
+*openFDA: Drug labeling overview*.
+https://open.fda.gov/apis/drug/label/
+
+Xiong, G., Jin, Q., Lu, Z., & Zhang, A. (2024).
+Benchmarking retrieval-augmented generation
+for medicine. *Findings of the Association
+for Computational Linguistics: ACL 2024*,
+6233–6251.
+https://doi.org/10.18653/v1/2024.findings-acl.372

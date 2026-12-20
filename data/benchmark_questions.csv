@@ -1,0 +1,16 @@
+question_id,question,label_id,relevant_section,verified
+Q001,What does the indications and usage section say about Naproxen?,8c45ef1f-f708-485b-bc20-60aa87ce6289,indications_and_usage,YES
+Q002,What does the contraindications section say about Naproxen?,8c45ef1f-f708-485b-bc20-60aa87ce6289,contraindications,YES
+Q003,What does the warnings and cautions section say about Naproxen?,8c45ef1f-f708-485b-bc20-60aa87ce6289,warnings_and_cautions,YES
+Q004,What does the adverse reactions section say about Naproxen?,8c45ef1f-f708-485b-bc20-60aa87ce6289,adverse_reactions,YES
+Q005,What does the drug interactions section say about Naproxen?,8c45ef1f-f708-485b-bc20-60aa87ce6289,drug_interactions,YES
+Q006,What does the indications and usage section say about Mekinist?,235e3bc1-099b-4587-9d72-b02fcc3387d1,indications_and_usage,YES
+Q007,What does the contraindications section say about Mekinist?,235e3bc1-099b-4587-9d72-b02fcc3387d1,contraindications,YES
+Q008,What does the warnings and cautions section say about Mekinist?,235e3bc1-099b-4587-9d72-b02fcc3387d1,warnings_and_cautions,YES
+Q009,What does the adverse reactions section say about Mekinist?,235e3bc1-099b-4587-9d72-b02fcc3387d1,adverse_reactions,YES
+Q010,What does the drug interactions section say about Mekinist?,235e3bc1-099b-4587-9d72-b02fcc3387d1,drug_interactions,YES
+Q011,What does the indications and usage section say about Glimepiride?,26cca05b-82f8-e191-e063-6394a90a56bd,indications_and_usage,YES
+Q012,What does the contraindications section say about Glimepiride?,26cca05b-82f8-e191-e063-6394a90a56bd,contraindications,YES
+Q013,What does the warnings and cautions section say about Glimepiride?,26cca05b-82f8-e191-e063-6394a90a56bd,warnings_and_cautions,YES
+Q014,What does the adverse reactions section say about Glimepiride?,26cca05b-82f8-e191-e063-6394a90a56bd,adverse_reactions,YES
+Q015,What does the drug interactions section say about Glimepiride?,26cca05b-82f8-e191-e063-6394a90a56bd,drug_interactions,YES

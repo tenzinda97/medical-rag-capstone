@@ -1,0 +1,101 @@
+question_id,drug_name,split,source_found,evidence_found,passage_word_count,chunk_250_contains_evidence,chunk_500_contains_evidence,chunk_1000_contains_evidence
+F001,Naproxen,development,True,True,21,True,True,True
+F002,Naproxen,development,True,True,10,True,True,True
+F003,Naproxen,development,True,True,18,True,True,True
+F004,Naproxen,development,True,True,16,True,True,True
+F005,Naproxen,development,True,True,34,True,True,True
+F006,Mekinist,development,True,True,34,True,True,True
+F007,Mekinist,development,True,True,3,True,True,True
+F008,Mekinist,development,True,True,20,True,True,True
+F009,Mekinist,development,True,True,17,True,True,True
+F010,Mekinist,development,True,True,25,True,True,True
+F011,Glimepiride,development,True,True,22,True,True,True
+F012,Glimepiride,development,True,True,17,True,True,True
+F013,Glimepiride,development,True,True,19,True,True,True
+F014,Glimepiride,development,True,True,17,True,True,True
+F015,Glimepiride,development,True,True,12,True,True,True
+F016,Allopurinol,development,True,True,11,True,True,True
+F017,Allopurinol,development,True,True,23,True,True,True
+F018,Allopurinol,development,True,True,16,True,True,True
+F019,Allopurinol,development,True,True,11,True,True,True
+F020,Allopurinol,development,True,True,17,True,True,True
+F021,Amlodipine Besylate,development,True,True,31,True,True,True
+F022,Amlodipine Besylate,development,True,True,12,True,True,True
+F023,Amlodipine Besylate,development,True,True,11,True,True,True
+F024,Amlodipine Besylate,development,True,True,15,True,True,True
+F025,Amlodipine Besylate,development,True,True,19,True,True,True
+F026,Azithromycin,development,True,True,25,True,True,True
+F027,Azithromycin,development,True,True,19,True,True,True
+F028,Azithromycin,development,True,True,10,True,True,True
+F029,Azithromycin,development,True,True,23,True,True,True
+F030,Azithromycin,development,True,True,11,True,True,True
+F031,Calcium Acetate,development,True,True,19,True,True,True
+F032,Calcium Acetate,development,True,True,3,True,True,True
+F033,Calcium Acetate,development,True,True,11,True,True,True
+F034,Calcium Acetate,development,True,True,11,True,True,True
+F035,Calcium Acetate,development,True,True,13,True,True,True
+F036,ENTRESTO,development,True,True,22,True,True,True
+F037,ENTRESTO,development,True,True,14,True,True,True
+F038,ENTRESTO,development,True,True,8,True,True,True
+F039,ENTRESTO,development,True,True,17,True,True,True
+F040,ENTRESTO,development,True,True,6,True,True,True
+F041,Duloxetine Delayed-Release,development,True,True,14,True,True,True
+F042,Duloxetine Delayed-Release,development,True,True,34,True,True,True
+F043,Duloxetine Delayed-Release,development,True,True,17,True,True,True
+F044,Duloxetine Delayed-Release,development,True,True,11,True,True,True
+F045,Duloxetine Delayed-Release,development,True,True,7,True,True,True
+F046,Lamotrigine,development,True,True,25,True,True,True
+F047,Lamotrigine,development,True,True,24,True,True,True
+F048,Lamotrigine,development,True,True,21,True,True,True
+F049,Lamotrigine,development,True,True,23,True,True,True
+F050,Lamotrigine,development,True,True,14,True,True,True
+F051,Leflunomide,development,True,True,15,True,True,True
+F052,Leflunomide,development,True,True,12,True,True,True
+F053,Leflunomide,development,True,True,24,True,True,True
+F054,Leflunomide,development,True,True,24,True,True,True
+F055,Leflunomide,development,True,True,21,True,True,True
+F056,Lubiprostone,development,True,True,12,True,True,True
+F057,Lubiprostone,development,True,True,12,True,True,True
+F058,Lubiprostone,development,True,True,14,True,True,True
+F059,Lubiprostone,development,True,True,4,True,True,True
+F060,Lubiprostone,development,True,True,18,True,True,True
+F061,Varenicline,development,True,True,13,True,True,True
+F062,Varenicline,development,True,True,20,True,True,True
+F063,Varenicline,development,True,True,11,True,True,True
+F064,Varenicline,development,True,True,29,True,True,True
+F065,Varenicline,development,True,True,17,True,True,True
+F066,tamsulosin hydrochloride,development,True,True,11,True,True,True
+F067,tamsulosin hydrochloride,development,True,True,21,True,True,True
+F068,tamsulosin hydrochloride,development,True,True,22,True,True,True
+F069,tamsulosin hydrochloride,development,True,True,31,True,True,True
+F070,tamsulosin hydrochloride,development,True,True,12,True,True,True
+F071,ATROPINE SULFATE,test,True,True,8,True,True,True
+F072,ATROPINE SULFATE,test,True,True,3,True,True,True
+F073,ATROPINE SULFATE,test,True,True,12,True,True,True
+F074,ATROPINE SULFATE,test,True,True,25,True,True,True
+F075,ATROPINE SULFATE,test,True,True,15,True,True,True
+F076,LACOSAMIDE,test,True,True,18,True,True,True
+F077,LACOSAMIDE,test,True,True,4,True,True,True
+F078,LACOSAMIDE,test,True,True,13,True,True,True
+F079,LACOSAMIDE,test,True,True,20,True,True,True
+F080,LACOSAMIDE,test,True,True,32,True,True,True
+F081,Olanzapine,test,True,True,19,True,True,True
+F082,Olanzapine,test,True,True,4,True,True,True
+F083,Olanzapine,test,True,True,21,True,True,True
+F084,Olanzapine,test,True,True,18,True,True,True
+F085,Olanzapine,test,True,True,5,True,True,True
+F086,Oseltamivir Phosphate,test,True,True,26,True,True,True
+F087,Oseltamivir Phosphate,test,True,True,21,True,True,True
+F088,Oseltamivir Phosphate,test,True,True,35,True,True,True
+F089,Oseltamivir Phosphate,test,True,True,6,True,True,True
+F090,Oseltamivir Phosphate,test,True,True,21,True,True,True
+F091,Lorbrena,test,True,True,28,True,True,True
+F092,Lorbrena,test,True,True,16,True,True,True
+F093,Lorbrena,test,True,True,20,True,True,True
+F094,Lorbrena,test,True,True,29,True,True,True
+F095,Lorbrena,test,True,True,16,True,True,True
+F096,TRAMADOL HYDROCHLORIDE,test,True,True,31,True,True,True
+F097,TRAMADOL HYDROCHLORIDE,test,True,True,15,True,True,True
+F098,TRAMADOL HYDROCHLORIDE,test,True,True,21,True,True,True
+F099,TRAMADOL HYDROCHLORIDE,test,True,True,21,True,True,True
+F100,TRAMADOL HYDROCHLORIDE,test,True,True,31,True,True,True

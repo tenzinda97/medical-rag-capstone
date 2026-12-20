@@ -1,0 +1,4 @@
+metric,test,tfidf_mean,semantic_mean,difference,p_value,significant
+Evidence Hit@10,Exact McNemar (exploratory),0.9666666666666667,0.9666666666666667,0.0,1.0,False
+Evidence MRR,Drug-grouped paired permutation,0.7367592592592592,0.7975396825396825,0.060780423280423275,0.6875,False
+Latency (ms),Drug-grouped paired permutation,1.2453566667318228,4.591836666744105,3.3464800000122827,0.03125,True

@@ -1,0 +1,1261 @@
+question_id,drug_name,split,relevant_section,method,chunk_size,top_k,section_hit_at_k,section_recall_at_k,section_precision_at_k,section_mrr_at_k,evidence_hit_at_k,evidence_recall_at_k,evidence_precision_at_k,evidence_mrr_at_k,latency_ms_top10_query
+F001,Naproxen,development,indications_and_usage,tfidf,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,2.1706000006815884
+F001,Naproxen,development,indications_and_usage,tfidf,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,2.1706000006815884
+F001,Naproxen,development,indications_and_usage,tfidf,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,2.1706000006815884
+F002,Naproxen,development,contraindications,tfidf,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,2.093000000968459
+F002,Naproxen,development,contraindications,tfidf,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,2.093000000968459
+F002,Naproxen,development,contraindications,tfidf,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,2.093000000968459
+F003,Naproxen,development,warnings_and_cautions,tfidf,250,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,2.0651000013458543
+F003,Naproxen,development,warnings_and_cautions,tfidf,250,5,1,0.07692307692307693,0.2,0.2,1,1.0,0.2,0.2,2.0651000013458543
+F003,Naproxen,development,warnings_and_cautions,tfidf,250,10,1,0.07692307692307693,0.1,0.2,1,1.0,0.1,0.2,2.0651000013458543
+F004,Naproxen,development,adverse_reactions,tfidf,250,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.9713000001502223
+F004,Naproxen,development,adverse_reactions,tfidf,250,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.9713000001502223
+F004,Naproxen,development,adverse_reactions,tfidf,250,10,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.9713000001502223
+F005,Naproxen,development,drug_interactions,tfidf,250,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,2.0114999988436466
+F005,Naproxen,development,drug_interactions,tfidf,250,5,1,0.14285714285714285,0.2,0.25,1,1.0,0.2,0.25,2.0114999988436466
+F005,Naproxen,development,drug_interactions,tfidf,250,10,1,0.2857142857142857,0.2,0.25,1,1.0,0.1,0.25,2.0114999988436466
+F006,Mekinist,development,indications_and_usage,tfidf,250,3,1,1.0,1.0,1.0,1,1.0,0.3333333333333333,1.0,2.0803000006708317
+F006,Mekinist,development,indications_and_usage,tfidf,250,5,1,1.0,0.6,1.0,1,1.0,0.2,1.0,2.0803000006708317
+F006,Mekinist,development,indications_and_usage,tfidf,250,10,1,1.0,0.3,1.0,1,1.0,0.1,1.0,2.0803000006708317
+F007,Mekinist,development,contraindications,tfidf,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,2.0423000005393988
+F007,Mekinist,development,contraindications,tfidf,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,2.0423000005393988
+F007,Mekinist,development,contraindications,tfidf,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,2.0423000005393988
+F008,Mekinist,development,warnings_and_cautions,tfidf,250,3,1,0.1,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,1.9986999996035593
+F008,Mekinist,development,warnings_and_cautions,tfidf,250,5,1,0.2,0.4,0.3333333333333333,1,1.0,0.2,0.3333333333333333,1.9986999996035593
+F008,Mekinist,development,warnings_and_cautions,tfidf,250,10,1,0.3,0.3,0.3333333333333333,1,1.0,0.1,0.3333333333333333,1.9986999996035593
+F009,Mekinist,development,adverse_reactions,tfidf,250,3,1,0.03571428571428571,0.3333333333333333,0.3333333333333333,0,0.0,0.0,0.0,1.9831999998132233
+F009,Mekinist,development,adverse_reactions,tfidf,250,5,1,0.07142857142857142,0.4,0.3333333333333333,0,0.0,0.0,0.0,1.9831999998132233
+F009,Mekinist,development,adverse_reactions,tfidf,250,10,1,0.17857142857142858,0.5,0.3333333333333333,0,0.0,0.0,0.0,1.9831999998132233
+F010,Mekinist,development,drug_interactions,tfidf,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.9709999996848637
+F010,Mekinist,development,drug_interactions,tfidf,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.9709999996848637
+F010,Mekinist,development,drug_interactions,tfidf,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.9709999996848637
+F011,Glimepiride,development,indications_and_usage,tfidf,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.9405000002734596
+F011,Glimepiride,development,indications_and_usage,tfidf,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.9405000002734596
+F011,Glimepiride,development,indications_and_usage,tfidf,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.9405000002734596
+F012,Glimepiride,development,contraindications,tfidf,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.9904000000678934
+F012,Glimepiride,development,contraindications,tfidf,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.9904000000678934
+F012,Glimepiride,development,contraindications,tfidf,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.9904000000678934
+F013,Glimepiride,development,warnings_and_cautions,tfidf,250,3,1,0.25,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,2.0034999997733394
+F013,Glimepiride,development,warnings_and_cautions,tfidf,250,5,1,0.25,0.2,0.5,1,1.0,0.2,0.5,2.0034999997733394
+F013,Glimepiride,development,warnings_and_cautions,tfidf,250,10,1,0.5,0.2,0.5,1,1.0,0.1,0.5,2.0034999997733394
+F014,Glimepiride,development,adverse_reactions,tfidf,250,3,1,0.5,0.6666666666666666,1.0,1,1.0,0.3333333333333333,0.5,1.9815000014204998
+F014,Glimepiride,development,adverse_reactions,tfidf,250,5,1,0.75,0.6,1.0,1,1.0,0.2,0.5,1.9815000014204998
+F014,Glimepiride,development,adverse_reactions,tfidf,250,10,1,0.75,0.3,1.0,1,1.0,0.1,0.5,1.9815000014204998
+F015,Glimepiride,development,drug_interactions,tfidf,250,3,1,0.6666666666666666,0.6666666666666666,1.0,1,1.0,0.3333333333333333,0.5,2.006799999435316
+F015,Glimepiride,development,drug_interactions,tfidf,250,5,1,1.0,0.6,1.0,1,1.0,0.2,0.5,2.006799999435316
+F015,Glimepiride,development,drug_interactions,tfidf,250,10,1,1.0,0.3,1.0,1,1.0,0.1,0.5,2.006799999435316
+F016,Allopurinol,development,indications_and_usage,tfidf,250,3,1,1.0,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,1.9904000000678934
+F016,Allopurinol,development,indications_and_usage,tfidf,250,5,1,1.0,0.2,0.5,1,1.0,0.2,0.5,1.9904000000678934
+F016,Allopurinol,development,indications_and_usage,tfidf,250,10,1,1.0,0.1,0.5,1,1.0,0.1,0.5,1.9904000000678934
+F017,Allopurinol,development,contraindications,tfidf,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.9926999993913341
+F017,Allopurinol,development,contraindications,tfidf,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.9926999993913341
+F017,Allopurinol,development,contraindications,tfidf,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.9926999993913341
+F018,Allopurinol,development,warnings_and_cautions,tfidf,250,3,1,0.2,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.9666000007418916
+F018,Allopurinol,development,warnings_and_cautions,tfidf,250,5,1,0.6,0.6,1.0,1,1.0,0.2,1.0,1.9666000007418916
+F018,Allopurinol,development,warnings_and_cautions,tfidf,250,10,1,1.0,0.5,1.0,1,1.0,0.1,1.0,1.9666000007418916
+F019,Allopurinol,development,adverse_reactions,tfidf,250,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,2.0284000001993263
+F019,Allopurinol,development,adverse_reactions,tfidf,250,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,2.0284000001993263
+F019,Allopurinol,development,adverse_reactions,tfidf,250,10,0,0.0,0.0,0.0,0,0.0,0.0,0.0,2.0284000001993263
+F020,Allopurinol,development,drug_interactions,tfidf,250,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,2.122199999575969
+F020,Allopurinol,development,drug_interactions,tfidf,250,5,1,0.25,0.2,0.2,0,0.0,0.0,0.0,2.122199999575969
+F020,Allopurinol,development,drug_interactions,tfidf,250,10,1,0.75,0.3,0.2,1,1.0,0.1,0.14285714285714285,2.122199999575969
+F021,Amlodipine Besylate,development,indications_and_usage,tfidf,250,3,1,0.6666666666666666,0.6666666666666666,1.0,1,1.0,0.3333333333333333,1.0,2.05900000037218
+F021,Amlodipine Besylate,development,indications_and_usage,tfidf,250,5,1,1.0,0.6,1.0,1,1.0,0.2,1.0,2.05900000037218
+F021,Amlodipine Besylate,development,indications_and_usage,tfidf,250,10,1,1.0,0.3,1.0,1,1.0,0.1,1.0,2.05900000037218
+F022,Amlodipine Besylate,development,contraindications,tfidf,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,2.0337999994808342
+F022,Amlodipine Besylate,development,contraindications,tfidf,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,2.0337999994808342
+F022,Amlodipine Besylate,development,contraindications,tfidf,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,2.0337999994808342
+F023,Amlodipine Besylate,development,warnings_and_cautions,tfidf,250,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,2.038200000242796
+F023,Amlodipine Besylate,development,warnings_and_cautions,tfidf,250,5,1,1.0,0.2,0.2,1,1.0,0.2,0.2,2.038200000242796
+F023,Amlodipine Besylate,development,warnings_and_cautions,tfidf,250,10,1,1.0,0.1,0.2,1,1.0,0.1,0.2,2.038200000242796
+F024,Amlodipine Besylate,development,adverse_reactions,tfidf,250,3,1,0.25,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,2.0232000006217277
+F024,Amlodipine Besylate,development,adverse_reactions,tfidf,250,5,1,0.5,0.4,1.0,1,1.0,0.2,1.0,2.0232000006217277
+F024,Amlodipine Besylate,development,adverse_reactions,tfidf,250,10,1,0.75,0.3,1.0,1,1.0,0.1,1.0,2.0232000006217277
+F025,Amlodipine Besylate,development,drug_interactions,tfidf,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,2.0119999990129145
+F025,Amlodipine Besylate,development,drug_interactions,tfidf,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,2.0119999990129145
+F025,Amlodipine Besylate,development,drug_interactions,tfidf,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,2.0119999990129145
+F026,Azithromycin,development,indications_and_usage,tfidf,250,3,1,0.3333333333333333,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,2.076900000247406
+F026,Azithromycin,development,indications_and_usage,tfidf,250,5,1,0.3333333333333333,0.2,1.0,1,1.0,0.2,1.0,2.076900000247406
+F026,Azithromycin,development,indications_and_usage,tfidf,250,10,1,0.6666666666666666,0.2,1.0,1,1.0,0.1,1.0,2.076900000247406
+F027,Azithromycin,development,contraindications,tfidf,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,2.357999999730964
+F027,Azithromycin,development,contraindications,tfidf,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,2.357999999730964
+F027,Azithromycin,development,contraindications,tfidf,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,2.357999999730964
+F028,Azithromycin,development,warnings_and_cautions,tfidf,250,3,1,0.2,0.3333333333333333,0.3333333333333333,1,0.5,0.3333333333333333,0.3333333333333333,2.80669999847305
+F028,Azithromycin,development,warnings_and_cautions,tfidf,250,5,1,0.6,0.6,0.3333333333333333,1,1.0,0.4,0.3333333333333333,2.80669999847305
+F028,Azithromycin,development,warnings_and_cautions,tfidf,250,10,1,0.8,0.4,0.3333333333333333,1,1.0,0.2,0.3333333333333333,2.80669999847305
+F029,Azithromycin,development,adverse_reactions,tfidf,250,3,1,0.14285714285714285,0.3333333333333333,0.5,0,0.0,0.0,0.0,2.790999998978805
+F029,Azithromycin,development,adverse_reactions,tfidf,250,5,1,0.14285714285714285,0.2,0.5,0,0.0,0.0,0.0,2.790999998978805
+F029,Azithromycin,development,adverse_reactions,tfidf,250,10,1,0.42857142857142855,0.3,0.5,1,1.0,0.1,0.14285714285714285,2.790999998978805
+F030,Azithromycin,development,drug_interactions,tfidf,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,2.020900001298287
+F030,Azithromycin,development,drug_interactions,tfidf,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,2.020900001298287
+F030,Azithromycin,development,drug_interactions,tfidf,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,2.020900001298287
+F031,Calcium Acetate,development,indications_and_usage,tfidf,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.9587999995565042
+F031,Calcium Acetate,development,indications_and_usage,tfidf,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.9587999995565042
+F031,Calcium Acetate,development,indications_and_usage,tfidf,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.9587999995565042
+F032,Calcium Acetate,development,contraindications,tfidf,250,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.9654000006994465
+F032,Calcium Acetate,development,contraindications,tfidf,250,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.9654000006994465
+F032,Calcium Acetate,development,contraindications,tfidf,250,10,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.9654000006994465
+F033,Calcium Acetate,development,warnings_and_cautions,tfidf,250,3,1,0.5,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,2.0063000010850374
+F033,Calcium Acetate,development,warnings_and_cautions,tfidf,250,5,1,1.0,0.4,1.0,1,1.0,0.2,1.0,2.0063000010850374
+F033,Calcium Acetate,development,warnings_and_cautions,tfidf,250,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,2.0063000010850374
+F034,Calcium Acetate,development,adverse_reactions,tfidf,250,3,1,0.5,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,1.9978000000264728
+F034,Calcium Acetate,development,adverse_reactions,tfidf,250,5,1,1.0,0.4,0.5,1,1.0,0.2,0.5,1.9978000000264728
+F034,Calcium Acetate,development,adverse_reactions,tfidf,250,10,1,1.0,0.2,0.5,1,1.0,0.1,0.5,1.9978000000264728
+F035,Calcium Acetate,development,drug_interactions,tfidf,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.967599999261438
+F035,Calcium Acetate,development,drug_interactions,tfidf,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.967599999261438
+F035,Calcium Acetate,development,drug_interactions,tfidf,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.967599999261438
+F036,ENTRESTO,development,indications_and_usage,tfidf,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.96210000103747
+F036,ENTRESTO,development,indications_and_usage,tfidf,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.96210000103747
+F036,ENTRESTO,development,indications_and_usage,tfidf,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.96210000103747
+F037,ENTRESTO,development,contraindications,tfidf,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.9303000008221716
+F037,ENTRESTO,development,contraindications,tfidf,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.9303000008221716
+F037,ENTRESTO,development,contraindications,tfidf,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.9303000008221716
+F038,ENTRESTO,development,warnings_and_cautions,tfidf,250,3,1,0.6666666666666666,0.6666666666666666,1.0,0,0.0,0.0,0.0,1.9415000006119953
+F038,ENTRESTO,development,warnings_and_cautions,tfidf,250,5,1,1.0,0.6,1.0,1,1.0,0.2,0.2,1.9415000006119953
+F038,ENTRESTO,development,warnings_and_cautions,tfidf,250,10,1,1.0,0.3,1.0,1,1.0,0.1,0.2,1.9415000006119953
+F039,ENTRESTO,development,adverse_reactions,tfidf,250,3,1,0.5,0.6666666666666666,1.0,0,0.0,0.0,0.0,1.9701000001077773
+F039,ENTRESTO,development,adverse_reactions,tfidf,250,5,1,0.5,0.4,1.0,0,0.0,0.0,0.0,1.9701000001077773
+F039,ENTRESTO,development,adverse_reactions,tfidf,250,10,1,0.75,0.3,1.0,1,1.0,0.1,0.16666666666666666,1.9701000001077773
+F040,ENTRESTO,development,drug_interactions,tfidf,250,3,1,1.0,0.6666666666666666,1.0,1,1.0,0.3333333333333333,0.3333333333333333,1.9637999994301936
+F040,ENTRESTO,development,drug_interactions,tfidf,250,5,1,1.0,0.4,1.0,1,1.0,0.2,0.3333333333333333,1.9637999994301936
+F040,ENTRESTO,development,drug_interactions,tfidf,250,10,1,1.0,0.2,1.0,1,1.0,0.1,0.3333333333333333,1.9637999994301936
+F041,Duloxetine Delayed-Release,development,indications_and_usage,tfidf,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.9703999987541465
+F041,Duloxetine Delayed-Release,development,indications_and_usage,tfidf,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.9703999987541465
+F041,Duloxetine Delayed-Release,development,indications_and_usage,tfidf,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.9703999987541465
+F042,Duloxetine Delayed-Release,development,contraindications,tfidf,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.944999999977881
+F042,Duloxetine Delayed-Release,development,contraindications,tfidf,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.944999999977881
+F042,Duloxetine Delayed-Release,development,contraindications,tfidf,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.944999999977881
+F043,Duloxetine Delayed-Release,development,warnings_and_cautions,tfidf,250,3,1,0.1111111111111111,0.6666666666666666,1.0,0,0.0,0.0,0.0,1.9671000009111594
+F043,Duloxetine Delayed-Release,development,warnings_and_cautions,tfidf,250,5,1,0.2222222222222222,0.8,1.0,0,0.0,0.0,0.0,1.9671000009111594
+F043,Duloxetine Delayed-Release,development,warnings_and_cautions,tfidf,250,10,1,0.3888888888888889,0.7,1.0,0,0.0,0.0,0.0,1.9671000009111594
+F044,Duloxetine Delayed-Release,development,adverse_reactions,tfidf,250,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.9613999993453035
+F044,Duloxetine Delayed-Release,development,adverse_reactions,tfidf,250,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.9613999993453035
+F044,Duloxetine Delayed-Release,development,adverse_reactions,tfidf,250,10,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.9613999993453035
+F045,Duloxetine Delayed-Release,development,drug_interactions,tfidf,250,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.9363999999768566
+F045,Duloxetine Delayed-Release,development,drug_interactions,tfidf,250,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.9363999999768566
+F045,Duloxetine Delayed-Release,development,drug_interactions,tfidf,250,10,1,0.5,0.3,0.16666666666666666,1,1.0,0.1,0.1111111111111111,1.9363999999768566
+F046,Lamotrigine,development,indications_and_usage,tfidf,250,3,1,0.5,0.3333333333333333,1.0,0,0.0,0.0,0.0,1.9540000012057135
+F046,Lamotrigine,development,indications_and_usage,tfidf,250,5,1,0.5,0.2,1.0,0,0.0,0.0,0.0,1.9540000012057135
+F046,Lamotrigine,development,indications_and_usage,tfidf,250,10,1,1.0,0.2,1.0,1,1.0,0.1,0.125,1.9540000012057135
+F047,Lamotrigine,development,contraindications,tfidf,250,3,1,1.0,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,1.9505000000208383
+F047,Lamotrigine,development,contraindications,tfidf,250,5,1,1.0,0.2,0.3333333333333333,1,1.0,0.2,0.3333333333333333,1.9505000000208383
+F047,Lamotrigine,development,contraindications,tfidf,250,10,1,1.0,0.1,0.3333333333333333,1,1.0,0.1,0.3333333333333333,1.9505000000208383
+F048,Lamotrigine,development,warnings_and_cautions,tfidf,250,3,1,0.07142857142857142,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,1.9695999999385094
+F048,Lamotrigine,development,warnings_and_cautions,tfidf,250,5,1,0.21428571428571427,0.6,0.3333333333333333,1,1.0,0.2,0.3333333333333333,1.9695999999385094
+F048,Lamotrigine,development,warnings_and_cautions,tfidf,250,10,1,0.42857142857142855,0.6,0.3333333333333333,1,1.0,0.1,0.3333333333333333,1.9695999999385094
+F049,Lamotrigine,development,adverse_reactions,tfidf,250,3,1,0.13333333333333333,0.6666666666666666,1.0,0,0.0,0.0,0.0,1.9694000002346002
+F049,Lamotrigine,development,adverse_reactions,tfidf,250,5,1,0.2,0.6,1.0,0,0.0,0.0,0.0,1.9694000002346002
+F049,Lamotrigine,development,adverse_reactions,tfidf,250,10,1,0.4666666666666667,0.7,1.0,0,0.0,0.0,0.0,1.9694000002346002
+F050,Lamotrigine,development,drug_interactions,tfidf,250,3,1,1.0,0.6666666666666666,1.0,1,1.0,0.3333333333333333,1.0,2.462500000547152
+F050,Lamotrigine,development,drug_interactions,tfidf,250,5,1,1.0,0.4,1.0,1,1.0,0.2,1.0,2.462500000547152
+F050,Lamotrigine,development,drug_interactions,tfidf,250,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,2.462500000547152
+F051,Leflunomide,development,indications_and_usage,tfidf,250,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,2.449499999784166
+F051,Leflunomide,development,indications_and_usage,tfidf,250,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,2.449499999784166
+F051,Leflunomide,development,indications_and_usage,tfidf,250,10,0,0.0,0.0,0.0,0,0.0,0.0,0.0,2.449499999784166
+F052,Leflunomide,development,contraindications,tfidf,250,3,1,1.0,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,2.7109000002383254
+F052,Leflunomide,development,contraindications,tfidf,250,5,1,1.0,0.2,0.5,1,1.0,0.2,0.5,2.7109000002383254
+F052,Leflunomide,development,contraindications,tfidf,250,10,1,1.0,0.1,0.5,1,1.0,0.1,0.5,2.7109000002383254
+F053,Leflunomide,development,warnings_and_cautions,tfidf,250,3,1,0.375,1.0,1.0,1,1.0,0.3333333333333333,0.3333333333333333,2.473900000040885
+F053,Leflunomide,development,warnings_and_cautions,tfidf,250,5,1,0.5,0.8,1.0,1,1.0,0.2,0.3333333333333333,2.473900000040885
+F053,Leflunomide,development,warnings_and_cautions,tfidf,250,10,1,1.0,0.8,1.0,1,1.0,0.1,0.3333333333333333,2.473900000040885
+F054,Leflunomide,development,adverse_reactions,tfidf,250,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,2.656399999978021
+F054,Leflunomide,development,adverse_reactions,tfidf,250,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,2.656399999978021
+F054,Leflunomide,development,adverse_reactions,tfidf,250,10,1,0.16666666666666666,0.1,0.16666666666666666,1,1.0,0.1,0.16666666666666666,2.656399999978021
+F055,Leflunomide,development,drug_interactions,tfidf,250,3,1,0.3333333333333333,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,2.6046999992104247
+F055,Leflunomide,development,drug_interactions,tfidf,250,5,1,0.3333333333333333,0.2,1.0,1,1.0,0.2,1.0,2.6046999992104247
+F055,Leflunomide,development,drug_interactions,tfidf,250,10,1,0.6666666666666666,0.2,1.0,1,1.0,0.1,1.0,2.6046999992104247
+F056,Lubiprostone,development,indications_and_usage,tfidf,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,2.1735000009357464
+F056,Lubiprostone,development,indications_and_usage,tfidf,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,2.1735000009357464
+F056,Lubiprostone,development,indications_and_usage,tfidf,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,2.1735000009357464
+F057,Lubiprostone,development,contraindications,tfidf,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,2.0786999994015787
+F057,Lubiprostone,development,contraindications,tfidf,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,2.0786999994015787
+F057,Lubiprostone,development,contraindications,tfidf,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,2.0786999994015787
+F058,Lubiprostone,development,warnings_and_cautions,tfidf,250,3,1,0.3333333333333333,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,2.179200000682613
+F058,Lubiprostone,development,warnings_and_cautions,tfidf,250,5,1,0.3333333333333333,0.2,1.0,1,1.0,0.2,1.0,2.179200000682613
+F058,Lubiprostone,development,warnings_and_cautions,tfidf,250,10,1,0.6666666666666666,0.2,1.0,1,1.0,0.1,1.0,2.179200000682613
+F059,Lubiprostone,development,adverse_reactions,tfidf,250,3,1,0.3333333333333333,0.6666666666666666,0.5,0,0.0,0.0,0.0,2.075200000035693
+F059,Lubiprostone,development,adverse_reactions,tfidf,250,5,1,0.3333333333333333,0.4,0.5,0,0.0,0.0,0.0,2.075200000035693
+F059,Lubiprostone,development,adverse_reactions,tfidf,250,10,1,0.6666666666666666,0.4,0.5,0,0.0,0.0,0.0,2.075200000035693
+F060,Lubiprostone,development,drug_interactions,tfidf,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,2.0487000001594424
+F060,Lubiprostone,development,drug_interactions,tfidf,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,2.0487000001594424
+F060,Lubiprostone,development,drug_interactions,tfidf,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,2.0487000001594424
+F061,Varenicline,development,indications_and_usage,tfidf,250,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,2.0636999997805106
+F061,Varenicline,development,indications_and_usage,tfidf,250,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,2.0636999997805106
+F061,Varenicline,development,indications_and_usage,tfidf,250,10,0,0.0,0.0,0.0,0,0.0,0.0,0.0,2.0636999997805106
+F062,Varenicline,development,contraindications,tfidf,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,2.1575999999186024
+F062,Varenicline,development,contraindications,tfidf,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,2.1575999999186024
+F062,Varenicline,development,contraindications,tfidf,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,2.1575999999186024
+F063,Varenicline,development,warnings_and_cautions,tfidf,250,3,1,0.125,0.3333333333333333,1.0,0,0.0,0.0,0.0,2.432200000839657
+F063,Varenicline,development,warnings_and_cautions,tfidf,250,5,1,0.25,0.4,1.0,1,1.0,0.2,0.2,2.432200000839657
+F063,Varenicline,development,warnings_and_cautions,tfidf,250,10,1,0.5,0.4,1.0,1,1.0,0.1,0.2,2.432200000839657
+F064,Varenicline,development,adverse_reactions,tfidf,250,3,1,0.2727272727272727,1.0,1.0,0,0.0,0.0,0.0,2.3218999995151535
+F064,Varenicline,development,adverse_reactions,tfidf,250,5,1,0.36363636363636365,0.8,1.0,1,1.0,0.2,0.2,2.3218999995151535
+F064,Varenicline,development,adverse_reactions,tfidf,250,10,1,0.5454545454545454,0.6,1.0,1,1.0,0.1,0.2,2.3218999995151535
+F065,Varenicline,development,drug_interactions,tfidf,250,3,1,0.5,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,2.3854999999457505
+F065,Varenicline,development,drug_interactions,tfidf,250,5,1,0.5,0.2,1.0,1,1.0,0.2,1.0,2.3854999999457505
+F065,Varenicline,development,drug_interactions,tfidf,250,10,1,0.5,0.1,1.0,1,1.0,0.1,1.0,2.3854999999457505
+F066,tamsulosin hydrochloride,development,indications_and_usage,tfidf,250,3,1,1.0,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,2.196600000388571
+F066,tamsulosin hydrochloride,development,indications_and_usage,tfidf,250,5,1,1.0,0.2,0.3333333333333333,1,1.0,0.2,0.3333333333333333,2.196600000388571
+F066,tamsulosin hydrochloride,development,indications_and_usage,tfidf,250,10,1,1.0,0.1,0.3333333333333333,1,1.0,0.1,0.3333333333333333,2.196600000388571
+F067,tamsulosin hydrochloride,development,contraindications,tfidf,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,2.058000000033644
+F067,tamsulosin hydrochloride,development,contraindications,tfidf,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,2.058000000033644
+F067,tamsulosin hydrochloride,development,contraindications,tfidf,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,2.058000000033644
+F068,tamsulosin hydrochloride,development,warnings_and_cautions,tfidf,250,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,2.0772999996552244
+F068,tamsulosin hydrochloride,development,warnings_and_cautions,tfidf,250,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,2.0772999996552244
+F068,tamsulosin hydrochloride,development,warnings_and_cautions,tfidf,250,10,1,0.25,0.1,0.14285714285714285,0,0.0,0.0,0.0,2.0772999996552244
+F069,tamsulosin hydrochloride,development,adverse_reactions,tfidf,250,3,1,0.3333333333333333,0.6666666666666666,1.0,0,0.0,0.0,0.0,2.4619999985588947
+F069,tamsulosin hydrochloride,development,adverse_reactions,tfidf,250,5,1,0.5,0.6,1.0,1,1.0,0.2,0.25,2.4619999985588947
+F069,tamsulosin hydrochloride,development,adverse_reactions,tfidf,250,10,1,0.5,0.3,1.0,1,1.0,0.1,0.25,2.4619999985588947
+F070,tamsulosin hydrochloride,development,drug_interactions,tfidf,250,3,1,0.6666666666666666,0.6666666666666666,1.0,1,1.0,0.3333333333333333,0.3333333333333333,2.6907999999821186
+F070,tamsulosin hydrochloride,development,drug_interactions,tfidf,250,5,1,1.0,0.6,1.0,1,1.0,0.2,0.3333333333333333,2.6907999999821186
+F070,tamsulosin hydrochloride,development,drug_interactions,tfidf,250,10,1,1.0,0.3,1.0,1,1.0,0.1,0.3333333333333333,2.6907999999821186
+F001,Naproxen,development,indications_and_usage,semantic,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.423299998961738
+F001,Naproxen,development,indications_and_usage,semantic,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.423299998961738
+F001,Naproxen,development,indications_and_usage,semantic,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.423299998961738
+F002,Naproxen,development,contraindications,semantic,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.27760000093258
+F002,Naproxen,development,contraindications,semantic,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.27760000093258
+F002,Naproxen,development,contraindications,semantic,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.27760000093258
+F003,Naproxen,development,warnings_and_cautions,semantic,250,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,4.129300001295633
+F003,Naproxen,development,warnings_and_cautions,semantic,250,5,1,0.07692307692307693,0.2,0.2,1,1.0,0.2,0.2,4.129300001295633
+F003,Naproxen,development,warnings_and_cautions,semantic,250,10,1,0.3076923076923077,0.4,0.2,1,1.0,0.1,0.2,4.129300001295633
+F004,Naproxen,development,adverse_reactions,semantic,250,3,1,0.5,0.6666666666666666,1.0,1,1.0,0.3333333333333333,1.0,4.734299998744973
+F004,Naproxen,development,adverse_reactions,semantic,250,5,1,0.5,0.4,1.0,1,1.0,0.2,1.0,4.734299998744973
+F004,Naproxen,development,adverse_reactions,semantic,250,10,1,0.5,0.2,1.0,1,1.0,0.1,1.0,4.734299998744973
+F005,Naproxen,development,drug_interactions,semantic,250,3,1,0.14285714285714285,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,5.554100000153994
+F005,Naproxen,development,drug_interactions,semantic,250,5,1,0.14285714285714285,0.2,1.0,1,1.0,0.2,1.0,5.554100000153994
+F005,Naproxen,development,drug_interactions,semantic,250,10,1,0.2857142857142857,0.2,1.0,1,1.0,0.1,1.0,5.554100000153994
+F006,Mekinist,development,indications_and_usage,semantic,250,3,1,0.6666666666666666,0.6666666666666666,1.0,1,1.0,0.3333333333333333,0.5,4.857099998844205
+F006,Mekinist,development,indications_and_usage,semantic,250,5,1,1.0,0.6,1.0,1,1.0,0.2,0.5,4.857099998844205
+F006,Mekinist,development,indications_and_usage,semantic,250,10,1,1.0,0.3,1.0,1,1.0,0.1,0.5,4.857099998844205
+F007,Mekinist,development,contraindications,semantic,250,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,3.9935000004334142
+F007,Mekinist,development,contraindications,semantic,250,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,3.9935000004334142
+F007,Mekinist,development,contraindications,semantic,250,10,1,1.0,0.1,0.16666666666666666,1,1.0,0.1,0.16666666666666666,3.9935000004334142
+F008,Mekinist,development,warnings_and_cautions,semantic,250,3,1,0.2,0.6666666666666666,1.0,1,1.0,0.3333333333333333,0.5,4.499000000578235
+F008,Mekinist,development,warnings_and_cautions,semantic,250,5,1,0.2,0.4,1.0,1,1.0,0.2,0.5,4.499000000578235
+F008,Mekinist,development,warnings_and_cautions,semantic,250,10,1,0.3,0.3,1.0,1,1.0,0.1,0.5,4.499000000578235
+F009,Mekinist,development,adverse_reactions,semantic,250,3,1,0.10714285714285714,1.0,1.0,0,0.0,0.0,0.0,3.8635999990219716
+F009,Mekinist,development,adverse_reactions,semantic,250,5,1,0.17857142857142858,1.0,1.0,0,0.0,0.0,0.0,3.8635999990219716
+F009,Mekinist,development,adverse_reactions,semantic,250,10,1,0.35714285714285715,1.0,1.0,1,1.0,0.1,0.1111111111111111,3.8635999990219716
+F010,Mekinist,development,drug_interactions,semantic,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.220299999360577
+F010,Mekinist,development,drug_interactions,semantic,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.220299999360577
+F010,Mekinist,development,drug_interactions,semantic,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.220299999360577
+F011,Glimepiride,development,indications_and_usage,semantic,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.353700000137906
+F011,Glimepiride,development,indications_and_usage,semantic,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.353700000137906
+F011,Glimepiride,development,indications_and_usage,semantic,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.353700000137906
+F012,Glimepiride,development,contraindications,semantic,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.416899999341695
+F012,Glimepiride,development,contraindications,semantic,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.416899999341695
+F012,Glimepiride,development,contraindications,semantic,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.416899999341695
+F013,Glimepiride,development,warnings_and_cautions,semantic,250,3,1,0.25,0.3333333333333333,0.5,0,0.0,0.0,0.0,4.175999998551561
+F013,Glimepiride,development,warnings_and_cautions,semantic,250,5,1,0.75,0.6,0.5,1,1.0,0.2,0.2,4.175999998551561
+F013,Glimepiride,development,warnings_and_cautions,semantic,250,10,1,0.75,0.3,0.5,1,1.0,0.1,0.2,4.175999998551561
+F014,Glimepiride,development,adverse_reactions,semantic,250,3,1,0.75,1.0,1.0,1,1.0,0.3333333333333333,0.5,3.918800000974443
+F014,Glimepiride,development,adverse_reactions,semantic,250,5,1,0.75,0.6,1.0,1,1.0,0.2,0.5,3.918800000974443
+F014,Glimepiride,development,adverse_reactions,semantic,250,10,1,0.75,0.3,1.0,1,1.0,0.1,0.5,3.918800000974443
+F015,Glimepiride,development,drug_interactions,semantic,250,3,1,0.3333333333333333,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,4.508800000621704
+F015,Glimepiride,development,drug_interactions,semantic,250,5,1,0.3333333333333333,0.2,0.5,1,1.0,0.2,0.5,4.508800000621704
+F015,Glimepiride,development,drug_interactions,semantic,250,10,1,0.6666666666666666,0.2,0.5,1,1.0,0.1,0.5,4.508800000621704
+F016,Allopurinol,development,indications_and_usage,semantic,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.188799999610637
+F016,Allopurinol,development,indications_and_usage,semantic,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.188799999610637
+F016,Allopurinol,development,indications_and_usage,semantic,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.188799999610637
+F017,Allopurinol,development,contraindications,semantic,250,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,3.843300000880845
+F017,Allopurinol,development,contraindications,semantic,250,5,1,1.0,0.2,0.25,1,1.0,0.2,0.25,3.843300000880845
+F017,Allopurinol,development,contraindications,semantic,250,10,1,1.0,0.1,0.25,1,1.0,0.1,0.25,3.843300000880845
+F018,Allopurinol,development,warnings_and_cautions,semantic,250,3,1,0.4,0.6666666666666666,0.5,1,1.0,0.3333333333333333,0.5,4.293899999538553
+F018,Allopurinol,development,warnings_and_cautions,semantic,250,5,1,0.6,0.6,0.5,1,1.0,0.2,0.5,4.293899999538553
+F018,Allopurinol,development,warnings_and_cautions,semantic,250,10,1,0.6,0.3,0.5,1,1.0,0.1,0.5,4.293899999538553
+F019,Allopurinol,development,adverse_reactions,semantic,250,3,1,0.5,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.602599999998347
+F019,Allopurinol,development,adverse_reactions,semantic,250,5,1,0.5,0.2,1.0,1,1.0,0.2,1.0,4.602599999998347
+F019,Allopurinol,development,adverse_reactions,semantic,250,10,1,0.5,0.1,1.0,1,1.0,0.1,1.0,4.602599999998347
+F020,Allopurinol,development,drug_interactions,semantic,250,3,1,0.25,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,4.472799999348354
+F020,Allopurinol,development,drug_interactions,semantic,250,5,1,0.25,0.2,0.3333333333333333,1,1.0,0.2,0.3333333333333333,4.472799999348354
+F020,Allopurinol,development,drug_interactions,semantic,250,10,1,0.5,0.2,0.3333333333333333,1,1.0,0.1,0.3333333333333333,4.472799999348354
+F021,Amlodipine Besylate,development,indications_and_usage,semantic,250,3,1,0.6666666666666666,0.6666666666666666,1.0,1,1.0,0.3333333333333333,1.0,4.23179999961576
+F021,Amlodipine Besylate,development,indications_and_usage,semantic,250,5,1,1.0,0.6,1.0,1,1.0,0.2,1.0,4.23179999961576
+F021,Amlodipine Besylate,development,indications_and_usage,semantic,250,10,1,1.0,0.3,1.0,1,1.0,0.1,1.0,4.23179999961576
+F022,Amlodipine Besylate,development,contraindications,semantic,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,5.3210000005492475
+F022,Amlodipine Besylate,development,contraindications,semantic,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,5.3210000005492475
+F022,Amlodipine Besylate,development,contraindications,semantic,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,5.3210000005492475
+F023,Amlodipine Besylate,development,warnings_and_cautions,semantic,250,3,1,1.0,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,5.729099999371101
+F023,Amlodipine Besylate,development,warnings_and_cautions,semantic,250,5,1,1.0,0.2,0.5,1,1.0,0.2,0.5,5.729099999371101
+F023,Amlodipine Besylate,development,warnings_and_cautions,semantic,250,10,1,1.0,0.1,0.5,1,1.0,0.1,0.5,5.729099999371101
+F024,Amlodipine Besylate,development,adverse_reactions,semantic,250,3,1,0.75,1.0,1.0,1,1.0,0.3333333333333333,1.0,4.757799999424606
+F024,Amlodipine Besylate,development,adverse_reactions,semantic,250,5,1,0.75,0.6,1.0,1,1.0,0.2,1.0,4.757799999424606
+F024,Amlodipine Besylate,development,adverse_reactions,semantic,250,10,1,0.75,0.3,1.0,1,1.0,0.1,1.0,4.757799999424606
+F025,Amlodipine Besylate,development,drug_interactions,semantic,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.4396999999444233
+F025,Amlodipine Besylate,development,drug_interactions,semantic,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.4396999999444233
+F025,Amlodipine Besylate,development,drug_interactions,semantic,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.4396999999444233
+F026,Azithromycin,development,indications_and_usage,semantic,250,3,1,0.6666666666666666,0.6666666666666666,1.0,1,1.0,0.3333333333333333,1.0,4.557599999316153
+F026,Azithromycin,development,indications_and_usage,semantic,250,5,1,0.6666666666666666,0.4,1.0,1,1.0,0.2,1.0,4.557599999316153
+F026,Azithromycin,development,indications_and_usage,semantic,250,10,1,0.6666666666666666,0.2,1.0,1,1.0,0.1,1.0,4.557599999316153
+F027,Azithromycin,development,contraindications,semantic,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,5.648999998811632
+F027,Azithromycin,development,contraindications,semantic,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,5.648999998811632
+F027,Azithromycin,development,contraindications,semantic,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,5.648999998811632
+F028,Azithromycin,development,warnings_and_cautions,semantic,250,3,1,0.2,0.3333333333333333,1.0,1,0.5,0.3333333333333333,1.0,4.981899999620509
+F028,Azithromycin,development,warnings_and_cautions,semantic,250,5,1,0.4,0.4,1.0,1,1.0,0.4,1.0,4.981899999620509
+F028,Azithromycin,development,warnings_and_cautions,semantic,250,10,1,0.4,0.2,1.0,1,1.0,0.2,1.0,4.981899999620509
+F029,Azithromycin,development,adverse_reactions,semantic,250,3,1,0.42857142857142855,1.0,1.0,0,0.0,0.0,0.0,4.704299999502837
+F029,Azithromycin,development,adverse_reactions,semantic,250,5,1,0.5714285714285714,0.8,1.0,0,0.0,0.0,0.0,4.704299999502837
+F029,Azithromycin,development,adverse_reactions,semantic,250,10,1,0.5714285714285714,0.4,1.0,0,0.0,0.0,0.0,4.704299999502837
+F030,Azithromycin,development,drug_interactions,semantic,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.25820000054955
+F030,Azithromycin,development,drug_interactions,semantic,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.25820000054955
+F030,Azithromycin,development,drug_interactions,semantic,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.25820000054955
+F031,Calcium Acetate,development,indications_and_usage,semantic,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.0769000006548595
+F031,Calcium Acetate,development,indications_and_usage,semantic,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.0769000006548595
+F031,Calcium Acetate,development,indications_and_usage,semantic,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.0769000006548595
+F032,Calcium Acetate,development,contraindications,semantic,250,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,3.8366000007954426
+F032,Calcium Acetate,development,contraindications,semantic,250,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,3.8366000007954426
+F032,Calcium Acetate,development,contraindications,semantic,250,10,1,1.0,0.1,0.1111111111111111,1,1.0,0.1,0.1111111111111111,3.8366000007954426
+F033,Calcium Acetate,development,warnings_and_cautions,semantic,250,3,1,1.0,0.6666666666666666,1.0,1,1.0,0.3333333333333333,1.0,4.3304999999236315
+F033,Calcium Acetate,development,warnings_and_cautions,semantic,250,5,1,1.0,0.4,1.0,1,1.0,0.2,1.0,4.3304999999236315
+F033,Calcium Acetate,development,warnings_and_cautions,semantic,250,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,4.3304999999236315
+F034,Calcium Acetate,development,adverse_reactions,semantic,250,3,1,1.0,0.6666666666666666,1.0,1,1.0,0.3333333333333333,1.0,4.278000000340398
+F034,Calcium Acetate,development,adverse_reactions,semantic,250,5,1,1.0,0.4,1.0,1,1.0,0.2,1.0,4.278000000340398
+F034,Calcium Acetate,development,adverse_reactions,semantic,250,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,4.278000000340398
+F035,Calcium Acetate,development,drug_interactions,semantic,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.950799999074661
+F035,Calcium Acetate,development,drug_interactions,semantic,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.950799999074661
+F035,Calcium Acetate,development,drug_interactions,semantic,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.950799999074661
+F036,ENTRESTO,development,indications_and_usage,semantic,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.3660000008239876
+F036,ENTRESTO,development,indications_and_usage,semantic,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.3660000008239876
+F036,ENTRESTO,development,indications_and_usage,semantic,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.3660000008239876
+F037,ENTRESTO,development,contraindications,semantic,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.62200000017765
+F037,ENTRESTO,development,contraindications,semantic,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.62200000017765
+F037,ENTRESTO,development,contraindications,semantic,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.62200000017765
+F038,ENTRESTO,development,warnings_and_cautions,semantic,250,3,1,0.3333333333333333,0.3333333333333333,1.0,0,0.0,0.0,0.0,4.546500000287779
+F038,ENTRESTO,development,warnings_and_cautions,semantic,250,5,1,0.3333333333333333,0.2,1.0,0,0.0,0.0,0.0,4.546500000287779
+F038,ENTRESTO,development,warnings_and_cautions,semantic,250,10,1,0.3333333333333333,0.1,1.0,0,0.0,0.0,0.0,4.546500000287779
+F039,ENTRESTO,development,adverse_reactions,semantic,250,3,1,0.25,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.339600000093924
+F039,ENTRESTO,development,adverse_reactions,semantic,250,5,1,0.5,0.4,1.0,1,1.0,0.2,1.0,4.339600000093924
+F039,ENTRESTO,development,adverse_reactions,semantic,250,10,1,0.75,0.3,1.0,1,1.0,0.1,1.0,4.339600000093924
+F040,ENTRESTO,development,drug_interactions,semantic,250,3,1,0.5,0.3333333333333333,1.0,0,0.0,0.0,0.0,3.738299999895389
+F040,ENTRESTO,development,drug_interactions,semantic,250,5,1,0.5,0.2,1.0,0,0.0,0.0,0.0,3.738299999895389
+F040,ENTRESTO,development,drug_interactions,semantic,250,10,1,1.0,0.2,1.0,1,1.0,0.1,0.1111111111111111,3.738299999895389
+F041,Duloxetine Delayed-Release,development,indications_and_usage,semantic,250,3,1,1.0,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,4.385500000353204
+F041,Duloxetine Delayed-Release,development,indications_and_usage,semantic,250,5,1,1.0,0.2,0.3333333333333333,1,1.0,0.2,0.3333333333333333,4.385500000353204
+F041,Duloxetine Delayed-Release,development,indications_and_usage,semantic,250,10,1,1.0,0.1,0.3333333333333333,1,1.0,0.1,0.3333333333333333,4.385500000353204
+F042,Duloxetine Delayed-Release,development,contraindications,semantic,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.334699999162694
+F042,Duloxetine Delayed-Release,development,contraindications,semantic,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.334699999162694
+F042,Duloxetine Delayed-Release,development,contraindications,semantic,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.334699999162694
+F043,Duloxetine Delayed-Release,development,warnings_and_cautions,semantic,250,3,1,0.1111111111111111,0.6666666666666666,0.5,1,1.0,0.3333333333333333,0.3333333333333333,5.055200001152116
+F043,Duloxetine Delayed-Release,development,warnings_and_cautions,semantic,250,5,1,0.16666666666666666,0.6,0.5,1,1.0,0.2,0.3333333333333333,5.055200001152116
+F043,Duloxetine Delayed-Release,development,warnings_and_cautions,semantic,250,10,1,0.3333333333333333,0.6,0.5,1,1.0,0.1,0.3333333333333333,5.055200001152116
+F044,Duloxetine Delayed-Release,development,adverse_reactions,semantic,250,3,1,0.15789473684210525,1.0,1.0,0,0.0,0.0,0.0,4.939200000080746
+F044,Duloxetine Delayed-Release,development,adverse_reactions,semantic,250,5,1,0.2631578947368421,1.0,1.0,0,0.0,0.0,0.0,4.939200000080746
+F044,Duloxetine Delayed-Release,development,adverse_reactions,semantic,250,10,1,0.3157894736842105,0.6,1.0,0,0.0,0.0,0.0,4.939200000080746
+F045,Duloxetine Delayed-Release,development,drug_interactions,semantic,250,3,1,0.16666666666666666,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,4.840800000238232
+F045,Duloxetine Delayed-Release,development,drug_interactions,semantic,250,5,1,0.3333333333333333,0.4,0.3333333333333333,1,1.0,0.2,0.3333333333333333,4.840800000238232
+F045,Duloxetine Delayed-Release,development,drug_interactions,semantic,250,10,1,0.5,0.3,0.3333333333333333,1,1.0,0.1,0.3333333333333333,4.840800000238232
+F046,Lamotrigine,development,indications_and_usage,semantic,250,3,1,0.5,0.3333333333333333,0.5,0,0.0,0.0,0.0,4.853099999309052
+F046,Lamotrigine,development,indications_and_usage,semantic,250,5,1,0.5,0.2,0.5,0,0.0,0.0,0.0,4.853099999309052
+F046,Lamotrigine,development,indications_and_usage,semantic,250,10,1,1.0,0.2,0.5,1,1.0,0.1,0.16666666666666666,4.853099999309052
+F047,Lamotrigine,development,contraindications,semantic,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.030299998703413
+F047,Lamotrigine,development,contraindications,semantic,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.030299998703413
+F047,Lamotrigine,development,contraindications,semantic,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.030299998703413
+F048,Lamotrigine,development,warnings_and_cautions,semantic,250,3,1,0.21428571428571427,1.0,1.0,1,1.0,0.3333333333333333,0.5,4.111000000193599
+F048,Lamotrigine,development,warnings_and_cautions,semantic,250,5,1,0.2857142857142857,0.8,1.0,1,1.0,0.2,0.5,4.111000000193599
+F048,Lamotrigine,development,warnings_and_cautions,semantic,250,10,1,0.35714285714285715,0.5,1.0,1,1.0,0.1,0.5,4.111000000193599
+F049,Lamotrigine,development,adverse_reactions,semantic,250,3,1,0.13333333333333333,0.6666666666666666,1.0,0,0.0,0.0,0.0,4.2567000000417465
+F049,Lamotrigine,development,adverse_reactions,semantic,250,5,1,0.26666666666666666,0.8,1.0,0,0.0,0.0,0.0,4.2567000000417465
+F049,Lamotrigine,development,adverse_reactions,semantic,250,10,1,0.4666666666666667,0.7,1.0,0,0.0,0.0,0.0,4.2567000000417465
+F050,Lamotrigine,development,drug_interactions,semantic,250,3,1,1.0,0.6666666666666666,1.0,1,1.0,0.3333333333333333,1.0,4.017699999167235
+F050,Lamotrigine,development,drug_interactions,semantic,250,5,1,1.0,0.4,1.0,1,1.0,0.2,1.0,4.017699999167235
+F050,Lamotrigine,development,drug_interactions,semantic,250,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,4.017699999167235
+F051,Leflunomide,development,indications_and_usage,semantic,250,3,1,1.0,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,3.7682000001950655
+F051,Leflunomide,development,indications_and_usage,semantic,250,5,1,1.0,0.2,0.5,1,1.0,0.2,0.5,3.7682000001950655
+F051,Leflunomide,development,indications_and_usage,semantic,250,10,1,1.0,0.1,0.5,1,1.0,0.1,0.5,3.7682000001950655
+F052,Leflunomide,development,contraindications,semantic,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.8034999997762498
+F052,Leflunomide,development,contraindications,semantic,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.8034999997762498
+F052,Leflunomide,development,contraindications,semantic,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.8034999997762498
+F053,Leflunomide,development,warnings_and_cautions,semantic,250,3,1,0.375,1.0,1.0,1,1.0,0.3333333333333333,1.0,4.468099999940023
+F053,Leflunomide,development,warnings_and_cautions,semantic,250,5,1,0.5,0.8,1.0,1,1.0,0.2,1.0,4.468099999940023
+F053,Leflunomide,development,warnings_and_cautions,semantic,250,10,1,0.875,0.7,1.0,1,1.0,0.1,1.0,4.468099999940023
+F054,Leflunomide,development,adverse_reactions,semantic,250,3,1,0.5,1.0,1.0,1,1.0,0.3333333333333333,1.0,4.04530000014347
+F054,Leflunomide,development,adverse_reactions,semantic,250,5,1,0.5,0.6,1.0,1,1.0,0.2,1.0,4.04530000014347
+F054,Leflunomide,development,adverse_reactions,semantic,250,10,1,0.5,0.3,1.0,1,1.0,0.1,1.0,4.04530000014347
+F055,Leflunomide,development,drug_interactions,semantic,250,3,1,0.3333333333333333,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.1193999986717245
+F055,Leflunomide,development,drug_interactions,semantic,250,5,1,0.3333333333333333,0.2,1.0,1,1.0,0.2,1.0,4.1193999986717245
+F055,Leflunomide,development,drug_interactions,semantic,250,10,1,1.0,0.3,1.0,1,1.0,0.1,1.0,4.1193999986717245
+F056,Lubiprostone,development,indications_and_usage,semantic,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.336600000897306
+F056,Lubiprostone,development,indications_and_usage,semantic,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.336600000897306
+F056,Lubiprostone,development,indications_and_usage,semantic,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.336600000897306
+F057,Lubiprostone,development,contraindications,semantic,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.8246999993134523
+F057,Lubiprostone,development,contraindications,semantic,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.8246999993134523
+F057,Lubiprostone,development,contraindications,semantic,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.8246999993134523
+F058,Lubiprostone,development,warnings_and_cautions,semantic,250,3,1,0.3333333333333333,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,3.7806999989697943
+F058,Lubiprostone,development,warnings_and_cautions,semantic,250,5,1,0.3333333333333333,0.2,0.5,1,1.0,0.2,0.5,3.7806999989697943
+F058,Lubiprostone,development,warnings_and_cautions,semantic,250,10,1,0.6666666666666666,0.2,0.5,1,1.0,0.1,0.5,3.7806999989697943
+F059,Lubiprostone,development,adverse_reactions,semantic,250,3,1,0.16666666666666666,0.3333333333333333,0.5,0,0.0,0.0,0.0,4.190199999356992
+F059,Lubiprostone,development,adverse_reactions,semantic,250,5,1,0.5,0.6,0.5,1,1.0,0.2,0.2,4.190199999356992
+F059,Lubiprostone,development,adverse_reactions,semantic,250,10,1,0.8333333333333334,0.5,0.5,1,1.0,0.1,0.2,4.190199999356992
+F060,Lubiprostone,development,drug_interactions,semantic,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.031500000564847
+F060,Lubiprostone,development,drug_interactions,semantic,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.031500000564847
+F060,Lubiprostone,development,drug_interactions,semantic,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.031500000564847
+F061,Varenicline,development,indications_and_usage,semantic,250,3,1,1.0,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,3.924999999071588
+F061,Varenicline,development,indications_and_usage,semantic,250,5,1,1.0,0.2,0.5,1,1.0,0.2,0.5,3.924999999071588
+F061,Varenicline,development,indications_and_usage,semantic,250,10,1,1.0,0.1,0.5,1,1.0,0.1,0.5,3.924999999071588
+F062,Varenicline,development,contraindications,semantic,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.9042000007611932
+F062,Varenicline,development,contraindications,semantic,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.9042000007611932
+F062,Varenicline,development,contraindications,semantic,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.9042000007611932
+F063,Varenicline,development,warnings_and_cautions,semantic,250,3,1,0.25,0.6666666666666666,0.5,1,1.0,0.3333333333333333,0.5,3.792999999859603
+F063,Varenicline,development,warnings_and_cautions,semantic,250,5,1,0.25,0.4,0.5,1,1.0,0.2,0.5,3.792999999859603
+F063,Varenicline,development,warnings_and_cautions,semantic,250,10,1,0.75,0.6,0.5,1,1.0,0.1,0.5,3.792999999859603
+F064,Varenicline,development,adverse_reactions,semantic,250,3,1,0.2727272727272727,1.0,1.0,1,1.0,0.3333333333333333,0.3333333333333333,4.007200001069577
+F064,Varenicline,development,adverse_reactions,semantic,250,5,1,0.45454545454545453,1.0,1.0,1,1.0,0.2,0.3333333333333333,4.007200001069577
+F064,Varenicline,development,adverse_reactions,semantic,250,10,1,0.6363636363636364,0.7,1.0,1,1.0,0.1,0.3333333333333333,4.007200001069577
+F065,Varenicline,development,drug_interactions,semantic,250,3,1,1.0,0.6666666666666666,1.0,1,1.0,0.3333333333333333,1.0,4.020700000182842
+F065,Varenicline,development,drug_interactions,semantic,250,5,1,1.0,0.4,1.0,1,1.0,0.2,1.0,4.020700000182842
+F065,Varenicline,development,drug_interactions,semantic,250,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,4.020700000182842
+F066,tamsulosin hydrochloride,development,indications_and_usage,semantic,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.914999999324209
+F066,tamsulosin hydrochloride,development,indications_and_usage,semantic,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.914999999324209
+F066,tamsulosin hydrochloride,development,indications_and_usage,semantic,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.914999999324209
+F067,tamsulosin hydrochloride,development,contraindications,semantic,250,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.067400001076749
+F067,tamsulosin hydrochloride,development,contraindications,semantic,250,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.067400001076749
+F067,tamsulosin hydrochloride,development,contraindications,semantic,250,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.067400001076749
+F068,tamsulosin hydrochloride,development,warnings_and_cautions,semantic,250,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,4.555299999992712
+F068,tamsulosin hydrochloride,development,warnings_and_cautions,semantic,250,5,1,0.25,0.2,0.25,0,0.0,0.0,0.0,4.555299999992712
+F068,tamsulosin hydrochloride,development,warnings_and_cautions,semantic,250,10,1,0.5,0.2,0.25,0,0.0,0.0,0.0,4.555299999992712
+F069,tamsulosin hydrochloride,development,adverse_reactions,semantic,250,3,1,0.3333333333333333,0.6666666666666666,1.0,0,0.0,0.0,0.0,7.395200000246405
+F069,tamsulosin hydrochloride,development,adverse_reactions,semantic,250,5,1,0.3333333333333333,0.4,1.0,0,0.0,0.0,0.0,7.395200000246405
+F069,tamsulosin hydrochloride,development,adverse_reactions,semantic,250,10,1,0.6666666666666666,0.4,1.0,1,1.0,0.1,0.14285714285714285,7.395200000246405
+F070,tamsulosin hydrochloride,development,drug_interactions,semantic,250,3,1,0.6666666666666666,0.6666666666666666,0.5,0,0.0,0.0,0.0,4.002199999376899
+F070,tamsulosin hydrochloride,development,drug_interactions,semantic,250,5,1,1.0,0.6,0.5,1,1.0,0.2,0.25,4.002199999376899
+F070,tamsulosin hydrochloride,development,drug_interactions,semantic,250,10,1,1.0,0.3,0.5,1,1.0,0.1,0.25,4.002199999376899
+F001,Naproxen,development,indications_and_usage,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.8681000001379289
+F001,Naproxen,development,indications_and_usage,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.8681000001379289
+F001,Naproxen,development,indications_and_usage,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.8681000001379289
+F002,Naproxen,development,contraindications,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,2.3950000013428507
+F002,Naproxen,development,contraindications,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,2.3950000013428507
+F002,Naproxen,development,contraindications,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,2.3950000013428507
+F003,Naproxen,development,warnings_and_cautions,tfidf,500,3,1,0.16666666666666666,0.3333333333333333,0.3333333333333333,0,0.0,0.0,0.0,2.2231000002648216
+F003,Naproxen,development,warnings_and_cautions,tfidf,500,5,1,0.16666666666666666,0.2,0.3333333333333333,0,0.0,0.0,0.0,2.2231000002648216
+F003,Naproxen,development,warnings_and_cautions,tfidf,500,10,1,0.5,0.3,0.3333333333333333,0,0.0,0.0,0.0,2.2231000002648216
+F004,Naproxen,development,adverse_reactions,tfidf,500,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.9717000013770303
+F004,Naproxen,development,adverse_reactions,tfidf,500,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.9717000013770303
+F004,Naproxen,development,adverse_reactions,tfidf,500,10,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.9717000013770303
+F005,Naproxen,development,drug_interactions,tfidf,500,3,1,0.25,0.3333333333333333,0.5,0,0.0,0.0,0.0,1.9123000001854962
+F005,Naproxen,development,drug_interactions,tfidf,500,5,1,0.25,0.2,0.5,0,0.0,0.0,0.0,1.9123000001854962
+F005,Naproxen,development,drug_interactions,tfidf,500,10,1,0.5,0.2,0.5,1,1.0,0.1,0.14285714285714285,1.9123000001854962
+F006,Mekinist,development,indications_and_usage,tfidf,500,3,1,1.0,0.6666666666666666,1.0,1,1.0,0.3333333333333333,1.0,1.8889000002673129
+F006,Mekinist,development,indications_and_usage,tfidf,500,5,1,1.0,0.4,1.0,1,1.0,0.2,1.0,1.8889000002673129
+F006,Mekinist,development,indications_and_usage,tfidf,500,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,1.8889000002673129
+F007,Mekinist,development,contraindications,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.7597000005480368
+F007,Mekinist,development,contraindications,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.7597000005480368
+F007,Mekinist,development,contraindications,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.7597000005480368
+F008,Mekinist,development,warnings_and_cautions,tfidf,500,3,1,0.2,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,1.7540999997436302
+F008,Mekinist,development,warnings_and_cautions,tfidf,500,5,1,0.4,0.4,0.3333333333333333,1,1.0,0.2,0.3333333333333333,1.7540999997436302
+F008,Mekinist,development,warnings_and_cautions,tfidf,500,10,1,0.8,0.4,0.3333333333333333,1,1.0,0.1,0.3333333333333333,1.7540999997436302
+F009,Mekinist,development,adverse_reactions,tfidf,500,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.7750999995769234
+F009,Mekinist,development,adverse_reactions,tfidf,500,5,1,0.07692307692307693,0.2,0.2,0,0.0,0.0,0.0,1.7750999995769234
+F009,Mekinist,development,adverse_reactions,tfidf,500,10,1,0.38461538461538464,0.5,0.2,0,0.0,0.0,0.0,1.7750999995769234
+F010,Mekinist,development,drug_interactions,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.9537999996828148
+F010,Mekinist,development,drug_interactions,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.9537999996828148
+F010,Mekinist,development,drug_interactions,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.9537999996828148
+F011,Glimepiride,development,indications_and_usage,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.797800001440919
+F011,Glimepiride,development,indications_and_usage,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.797800001440919
+F011,Glimepiride,development,indications_and_usage,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.797800001440919
+F012,Glimepiride,development,contraindications,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.7666999992798083
+F012,Glimepiride,development,contraindications,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.7666999992798083
+F012,Glimepiride,development,contraindications,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.7666999992798083
+F013,Glimepiride,development,warnings_and_cautions,tfidf,500,3,1,0.5,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,1.7739999984769383
+F013,Glimepiride,development,warnings_and_cautions,tfidf,500,5,1,0.5,0.2,0.5,1,1.0,0.2,0.5,1.7739999984769383
+F013,Glimepiride,development,warnings_and_cautions,tfidf,500,10,1,0.5,0.1,0.5,1,1.0,0.1,0.5,1.7739999984769383
+F014,Glimepiride,development,adverse_reactions,tfidf,500,3,1,1.0,0.6666666666666666,1.0,1,1.0,0.3333333333333333,1.0,1.7678999993222533
+F014,Glimepiride,development,adverse_reactions,tfidf,500,5,1,1.0,0.4,1.0,1,1.0,0.2,1.0,1.7678999993222533
+F014,Glimepiride,development,adverse_reactions,tfidf,500,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,1.7678999993222533
+F015,Glimepiride,development,drug_interactions,tfidf,500,3,1,0.5,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.7535000006319024
+F015,Glimepiride,development,drug_interactions,tfidf,500,5,1,1.0,0.4,1.0,1,1.0,0.2,1.0,1.7535000006319024
+F015,Glimepiride,development,drug_interactions,tfidf,500,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,1.7535000006319024
+F016,Allopurinol,development,indications_and_usage,tfidf,500,3,1,1.0,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,1.7227999996975996
+F016,Allopurinol,development,indications_and_usage,tfidf,500,5,1,1.0,0.2,0.5,1,1.0,0.2,0.5,1.7227999996975996
+F016,Allopurinol,development,indications_and_usage,tfidf,500,10,1,1.0,0.1,0.5,1,1.0,0.1,0.5,1.7227999996975996
+F017,Allopurinol,development,contraindications,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.8538999993324978
+F017,Allopurinol,development,contraindications,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.8538999993324978
+F017,Allopurinol,development,contraindications,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.8538999993324978
+F018,Allopurinol,development,warnings_and_cautions,tfidf,500,3,1,0.3333333333333333,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.8462999996700091
+F018,Allopurinol,development,warnings_and_cautions,tfidf,500,5,1,1.0,0.6,1.0,1,1.0,0.2,1.0,1.8462999996700091
+F018,Allopurinol,development,warnings_and_cautions,tfidf,500,10,1,1.0,0.3,1.0,1,1.0,0.1,1.0,1.8462999996700091
+F019,Allopurinol,development,adverse_reactions,tfidf,500,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.983799998924951
+F019,Allopurinol,development,adverse_reactions,tfidf,500,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.983799998924951
+F019,Allopurinol,development,adverse_reactions,tfidf,500,10,1,1.0,0.1,0.125,1,1.0,0.1,0.125,1.983799998924951
+F020,Allopurinol,development,drug_interactions,tfidf,500,3,1,0.5,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,1.7776999993657228
+F020,Allopurinol,development,drug_interactions,tfidf,500,5,1,0.5,0.2,0.3333333333333333,1,1.0,0.2,0.3333333333333333,1.7776999993657228
+F020,Allopurinol,development,drug_interactions,tfidf,500,10,1,1.0,0.2,0.3333333333333333,1,1.0,0.1,0.3333333333333333,1.7776999993657228
+F021,Amlodipine Besylate,development,indications_and_usage,tfidf,500,3,1,1.0,0.6666666666666666,1.0,1,1.0,0.3333333333333333,1.0,1.6933000006247312
+F021,Amlodipine Besylate,development,indications_and_usage,tfidf,500,5,1,1.0,0.4,1.0,1,1.0,0.2,1.0,1.6933000006247312
+F021,Amlodipine Besylate,development,indications_and_usage,tfidf,500,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,1.6933000006247312
+F022,Amlodipine Besylate,development,contraindications,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.706499999272637
+F022,Amlodipine Besylate,development,contraindications,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.706499999272637
+F022,Amlodipine Besylate,development,contraindications,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.706499999272637
+F023,Amlodipine Besylate,development,warnings_and_cautions,tfidf,500,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.7012999996950384
+F023,Amlodipine Besylate,development,warnings_and_cautions,tfidf,500,5,1,1.0,0.2,0.25,1,1.0,0.2,0.25,1.7012999996950384
+F023,Amlodipine Besylate,development,warnings_and_cautions,tfidf,500,10,1,1.0,0.1,0.25,1,1.0,0.1,0.25,1.7012999996950384
+F024,Amlodipine Besylate,development,adverse_reactions,tfidf,500,3,1,0.5,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,1.690999999482301
+F024,Amlodipine Besylate,development,adverse_reactions,tfidf,500,5,1,1.0,0.4,0.3333333333333333,1,1.0,0.2,0.3333333333333333,1.690999999482301
+F024,Amlodipine Besylate,development,adverse_reactions,tfidf,500,10,1,1.0,0.2,0.3333333333333333,1,1.0,0.1,0.3333333333333333,1.690999999482301
+F025,Amlodipine Besylate,development,drug_interactions,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.7100999993999721
+F025,Amlodipine Besylate,development,drug_interactions,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.7100999993999721
+F025,Amlodipine Besylate,development,drug_interactions,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.7100999993999721
+F026,Azithromycin,development,indications_and_usage,tfidf,500,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.7112000004999572
+F026,Azithromycin,development,indications_and_usage,tfidf,500,5,1,0.5,0.2,0.25,1,1.0,0.2,0.25,1.7112000004999572
+F026,Azithromycin,development,indications_and_usage,tfidf,500,10,1,1.0,0.2,0.25,1,1.0,0.1,0.25,1.7112000004999572
+F027,Azithromycin,development,contraindications,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.7380999997840263
+F027,Azithromycin,development,contraindications,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.7380999997840263
+F027,Azithromycin,development,contraindications,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.7380999997840263
+F028,Azithromycin,development,warnings_and_cautions,tfidf,500,3,1,0.3333333333333333,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,1.7172999996546423
+F028,Azithromycin,development,warnings_and_cautions,tfidf,500,5,1,0.6666666666666666,0.4,0.5,1,1.0,0.2,0.5,1.7172999996546423
+F028,Azithromycin,development,warnings_and_cautions,tfidf,500,10,1,1.0,0.3,0.5,1,1.0,0.1,0.5,1.7172999996546423
+F029,Azithromycin,development,adverse_reactions,tfidf,500,3,1,0.3333333333333333,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,1.7167999994853744
+F029,Azithromycin,development,adverse_reactions,tfidf,500,5,1,0.3333333333333333,0.2,0.5,1,1.0,0.2,0.5,1.7167999994853744
+F029,Azithromycin,development,adverse_reactions,tfidf,500,10,1,0.6666666666666666,0.2,0.5,1,1.0,0.1,0.5,1.7167999994853744
+F030,Azithromycin,development,drug_interactions,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.7327999994449783
+F030,Azithromycin,development,drug_interactions,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.7327999994449783
+F030,Azithromycin,development,drug_interactions,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.7327999994449783
+F031,Calcium Acetate,development,indications_and_usage,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.6888999998627696
+F031,Calcium Acetate,development,indications_and_usage,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.6888999998627696
+F031,Calcium Acetate,development,indications_and_usage,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.6888999998627696
+F032,Calcium Acetate,development,contraindications,tfidf,500,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.6960999982984504
+F032,Calcium Acetate,development,contraindications,tfidf,500,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.6960999982984504
+F032,Calcium Acetate,development,contraindications,tfidf,500,10,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.6960999982984504
+F033,Calcium Acetate,development,warnings_and_cautions,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.687300000412506
+F033,Calcium Acetate,development,warnings_and_cautions,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.687300000412506
+F033,Calcium Acetate,development,warnings_and_cautions,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.687300000412506
+F034,Calcium Acetate,development,adverse_reactions,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.6985000002023298
+F034,Calcium Acetate,development,adverse_reactions,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.6985000002023298
+F034,Calcium Acetate,development,adverse_reactions,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.6985000002023298
+F035,Calcium Acetate,development,drug_interactions,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.6732000003685243
+F035,Calcium Acetate,development,drug_interactions,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.6732000003685243
+F035,Calcium Acetate,development,drug_interactions,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.6732000003685243
+F036,ENTRESTO,development,indications_and_usage,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.8017000002146233
+F036,ENTRESTO,development,indications_and_usage,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.8017000002146233
+F036,ENTRESTO,development,indications_and_usage,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.8017000002146233
+F037,ENTRESTO,development,contraindications,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.7215000007126946
+F037,ENTRESTO,development,contraindications,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.7215000007126946
+F037,ENTRESTO,development,contraindications,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.7215000007126946
+F038,ENTRESTO,development,warnings_and_cautions,tfidf,500,3,1,1.0,0.6666666666666666,1.0,1,1.0,0.3333333333333333,1.0,1.6912999999476597
+F038,ENTRESTO,development,warnings_and_cautions,tfidf,500,5,1,1.0,0.4,1.0,1,1.0,0.2,1.0,1.6912999999476597
+F038,ENTRESTO,development,warnings_and_cautions,tfidf,500,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,1.6912999999476597
+F039,ENTRESTO,development,adverse_reactions,tfidf,500,3,1,1.0,0.6666666666666666,0.5,1,1.0,0.3333333333333333,0.5,1.723699999274686
+F039,ENTRESTO,development,adverse_reactions,tfidf,500,5,1,1.0,0.4,0.5,1,1.0,0.2,0.5,1.723699999274686
+F039,ENTRESTO,development,adverse_reactions,tfidf,500,10,1,1.0,0.2,0.5,1,1.0,0.1,0.5,1.723699999274686
+F040,ENTRESTO,development,drug_interactions,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.6842999993968988
+F040,ENTRESTO,development,drug_interactions,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.6842999993968988
+F040,ENTRESTO,development,drug_interactions,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.6842999993968988
+F041,Duloxetine Delayed-Release,development,indications_and_usage,tfidf,500,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.7127999999502208
+F041,Duloxetine Delayed-Release,development,indications_and_usage,tfidf,500,5,1,1.0,0.2,0.2,1,1.0,0.2,0.2,1.7127999999502208
+F041,Duloxetine Delayed-Release,development,indications_and_usage,tfidf,500,10,1,1.0,0.1,0.2,1,1.0,0.1,0.2,1.7127999999502208
+F042,Duloxetine Delayed-Release,development,contraindications,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.690999999482301
+F042,Duloxetine Delayed-Release,development,contraindications,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.690999999482301
+F042,Duloxetine Delayed-Release,development,contraindications,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.690999999482301
+F043,Duloxetine Delayed-Release,development,warnings_and_cautions,tfidf,500,3,1,0.3333333333333333,1.0,1.0,0,0.0,0.0,0.0,1.6740999999456108
+F043,Duloxetine Delayed-Release,development,warnings_and_cautions,tfidf,500,5,1,0.4444444444444444,0.8,1.0,0,0.0,0.0,0.0,1.6740999999456108
+F043,Duloxetine Delayed-Release,development,warnings_and_cautions,tfidf,500,10,1,0.5555555555555556,0.5,1.0,0,0.0,0.0,0.0,1.6740999999456108
+F044,Duloxetine Delayed-Release,development,adverse_reactions,tfidf,500,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.7143000004580244
+F044,Duloxetine Delayed-Release,development,adverse_reactions,tfidf,500,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.7143000004580244
+F044,Duloxetine Delayed-Release,development,adverse_reactions,tfidf,500,10,1,0.1111111111111111,0.1,0.16666666666666666,0,0.0,0.0,0.0,1.7143000004580244
+F045,Duloxetine Delayed-Release,development,drug_interactions,tfidf,500,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.712299999780953
+F045,Duloxetine Delayed-Release,development,drug_interactions,tfidf,500,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.712299999780953
+F045,Duloxetine Delayed-Release,development,drug_interactions,tfidf,500,10,1,1.0,0.3,0.16666666666666666,1,1.0,0.1,0.16666666666666666,1.712299999780953
+F046,Lamotrigine,development,indications_and_usage,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.687300000412506
+F046,Lamotrigine,development,indications_and_usage,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.687300000412506
+F046,Lamotrigine,development,indications_and_usage,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.687300000412506
+F047,Lamotrigine,development,contraindications,tfidf,500,3,1,1.0,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,1.7000999996525934
+F047,Lamotrigine,development,contraindications,tfidf,500,5,1,1.0,0.2,0.3333333333333333,1,1.0,0.2,0.3333333333333333,1.7000999996525934
+F047,Lamotrigine,development,contraindications,tfidf,500,10,1,1.0,0.1,0.3333333333333333,1,1.0,0.1,0.3333333333333333,1.7000999996525934
+F048,Lamotrigine,development,warnings_and_cautions,tfidf,500,3,1,0.2857142857142857,0.6666666666666666,0.5,1,1.0,0.3333333333333333,0.5,1.690999999482301
+F048,Lamotrigine,development,warnings_and_cautions,tfidf,500,5,1,0.5714285714285714,0.8,0.5,1,1.0,0.2,0.5,1.690999999482301
+F048,Lamotrigine,development,warnings_and_cautions,tfidf,500,10,1,0.8571428571428571,0.6,0.5,1,1.0,0.1,0.5,1.690999999482301
+F049,Lamotrigine,development,adverse_reactions,tfidf,500,3,1,0.2857142857142857,0.6666666666666666,1.0,1,1.0,0.3333333333333333,0.5,1.6854999994393438
+F049,Lamotrigine,development,adverse_reactions,tfidf,500,5,1,0.42857142857142855,0.6,1.0,1,1.0,0.2,0.5,1.6854999994393438
+F049,Lamotrigine,development,adverse_reactions,tfidf,500,10,1,0.8571428571428571,0.6,1.0,1,1.0,0.1,0.5,1.6854999994393438
+F050,Lamotrigine,development,drug_interactions,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.7021999992721248
+F050,Lamotrigine,development,drug_interactions,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.7021999992721248
+F050,Lamotrigine,development,drug_interactions,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.7021999992721248
+F051,Leflunomide,development,indications_and_usage,tfidf,500,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.7019000006257556
+F051,Leflunomide,development,indications_and_usage,tfidf,500,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.7019000006257556
+F051,Leflunomide,development,indications_and_usage,tfidf,500,10,1,1.0,0.1,0.125,1,1.0,0.1,0.125,1.7019000006257556
+F052,Leflunomide,development,contraindications,tfidf,500,3,1,1.0,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,1.677199999903678
+F052,Leflunomide,development,contraindications,tfidf,500,5,1,1.0,0.2,0.3333333333333333,1,1.0,0.2,0.3333333333333333,1.677199999903678
+F052,Leflunomide,development,contraindications,tfidf,500,10,1,1.0,0.1,0.3333333333333333,1,1.0,0.1,0.3333333333333333,1.677199999903678
+F053,Leflunomide,development,warnings_and_cautions,tfidf,500,3,1,0.75,1.0,1.0,1,1.0,0.3333333333333333,1.0,1.819900000555208
+F053,Leflunomide,development,warnings_and_cautions,tfidf,500,5,1,1.0,0.8,1.0,1,1.0,0.2,1.0,1.819900000555208
+F053,Leflunomide,development,warnings_and_cautions,tfidf,500,10,1,1.0,0.4,1.0,1,1.0,0.1,1.0,1.819900000555208
+F054,Leflunomide,development,adverse_reactions,tfidf,500,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.8947999997180887
+F054,Leflunomide,development,adverse_reactions,tfidf,500,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.8947999997180887
+F054,Leflunomide,development,adverse_reactions,tfidf,500,10,1,0.6666666666666666,0.2,0.14285714285714285,1,1.0,0.1,0.1111111111111111,1.8947999997180887
+F055,Leflunomide,development,drug_interactions,tfidf,500,3,1,0.5,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.7459999999118736
+F055,Leflunomide,development,drug_interactions,tfidf,500,5,1,0.5,0.2,1.0,1,1.0,0.2,1.0,1.7459999999118736
+F055,Leflunomide,development,drug_interactions,tfidf,500,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,1.7459999999118736
+F056,Lubiprostone,development,indications_and_usage,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.7523000005894573
+F056,Lubiprostone,development,indications_and_usage,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.7523000005894573
+F056,Lubiprostone,development,indications_and_usage,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.7523000005894573
+F057,Lubiprostone,development,contraindications,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.7127999999502208
+F057,Lubiprostone,development,contraindications,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.7127999999502208
+F057,Lubiprostone,development,contraindications,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.7127999999502208
+F058,Lubiprostone,development,warnings_and_cautions,tfidf,500,3,1,0.5,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.6809999997349223
+F058,Lubiprostone,development,warnings_and_cautions,tfidf,500,5,1,0.5,0.2,1.0,1,1.0,0.2,1.0,1.6809999997349223
+F058,Lubiprostone,development,warnings_and_cautions,tfidf,500,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,1.6809999997349223
+F059,Lubiprostone,development,adverse_reactions,tfidf,500,3,1,0.6666666666666666,0.6666666666666666,0.5,0,0.0,0.0,0.0,1.70810000054189
+F059,Lubiprostone,development,adverse_reactions,tfidf,500,5,1,1.0,0.6,0.5,1,1.0,0.2,0.2,1.70810000054189
+F059,Lubiprostone,development,adverse_reactions,tfidf,500,10,1,1.0,0.3,0.5,1,1.0,0.1,0.2,1.70810000054189
+F060,Lubiprostone,development,drug_interactions,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.706900000499445
+F060,Lubiprostone,development,drug_interactions,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.706900000499445
+F060,Lubiprostone,development,drug_interactions,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.706900000499445
+F061,Varenicline,development,indications_and_usage,tfidf,500,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.6859000006661518
+F061,Varenicline,development,indications_and_usage,tfidf,500,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.6859000006661518
+F061,Varenicline,development,indications_and_usage,tfidf,500,10,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.6859000006661518
+F062,Varenicline,development,contraindications,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.9690000008267816
+F062,Varenicline,development,contraindications,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.9690000008267816
+F062,Varenicline,development,contraindications,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.9690000008267816
+F063,Varenicline,development,warnings_and_cautions,tfidf,500,3,1,0.5,0.6666666666666666,1.0,0,0.0,0.0,0.0,1.9879999999830034
+F063,Varenicline,development,warnings_and_cautions,tfidf,500,5,1,0.75,0.6,1.0,1,1.0,0.2,0.25,1.9879999999830034
+F063,Varenicline,development,warnings_and_cautions,tfidf,500,10,1,1.0,0.4,1.0,1,1.0,0.1,0.25,1.9879999999830034
+F064,Varenicline,development,adverse_reactions,tfidf,500,3,1,0.3333333333333333,0.6666666666666666,1.0,1,1.0,0.3333333333333333,0.5,1.8989000000146916
+F064,Varenicline,development,adverse_reactions,tfidf,500,5,1,0.5,0.6,1.0,1,1.0,0.2,0.5,1.8989000000146916
+F064,Varenicline,development,adverse_reactions,tfidf,500,10,1,0.6666666666666666,0.4,1.0,1,1.0,0.1,0.5,1.8989000000146916
+F065,Varenicline,development,drug_interactions,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.73960000029183
+F065,Varenicline,development,drug_interactions,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.73960000029183
+F065,Varenicline,development,drug_interactions,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.73960000029183
+F066,tamsulosin hydrochloride,development,indications_and_usage,tfidf,500,3,1,1.0,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,1.7047000001184642
+F066,tamsulosin hydrochloride,development,indications_and_usage,tfidf,500,5,1,1.0,0.2,0.3333333333333333,1,1.0,0.2,0.3333333333333333,1.7047000001184642
+F066,tamsulosin hydrochloride,development,indications_and_usage,tfidf,500,10,1,1.0,0.1,0.3333333333333333,1,1.0,0.1,0.3333333333333333,1.7047000001184642
+F067,tamsulosin hydrochloride,development,contraindications,tfidf,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.689700000497396
+F067,tamsulosin hydrochloride,development,contraindications,tfidf,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.689700000497396
+F067,tamsulosin hydrochloride,development,contraindications,tfidf,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.689700000497396
+F068,tamsulosin hydrochloride,development,warnings_and_cautions,tfidf,500,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.706999999441905
+F068,tamsulosin hydrochloride,development,warnings_and_cautions,tfidf,500,5,1,0.5,0.2,0.2,1,1.0,0.2,0.2,1.706999999441905
+F068,tamsulosin hydrochloride,development,warnings_and_cautions,tfidf,500,10,1,0.5,0.1,0.2,1,1.0,0.1,0.2,1.706999999441905
+F069,tamsulosin hydrochloride,development,adverse_reactions,tfidf,500,3,1,0.6666666666666666,0.6666666666666666,1.0,1,1.0,0.3333333333333333,0.5,1.7038999994838377
+F069,tamsulosin hydrochloride,development,adverse_reactions,tfidf,500,5,1,0.6666666666666666,0.4,1.0,1,1.0,0.2,0.5,1.7038999994838377
+F069,tamsulosin hydrochloride,development,adverse_reactions,tfidf,500,10,1,0.6666666666666666,0.2,1.0,1,1.0,0.1,0.5,1.7038999994838377
+F070,tamsulosin hydrochloride,development,drug_interactions,tfidf,500,3,1,1.0,0.6666666666666666,1.0,1,1.0,0.3333333333333333,1.0,1.7387999996572034
+F070,tamsulosin hydrochloride,development,drug_interactions,tfidf,500,5,1,1.0,0.4,1.0,1,1.0,0.2,1.0,1.7387999996572034
+F070,tamsulosin hydrochloride,development,drug_interactions,tfidf,500,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,1.7387999996572034
+F001,Naproxen,development,indications_and_usage,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.8811000013083685
+F001,Naproxen,development,indications_and_usage,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.8811000013083685
+F001,Naproxen,development,indications_and_usage,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.8811000013083685
+F002,Naproxen,development,contraindications,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,5.713499998819316
+F002,Naproxen,development,contraindications,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,5.713499998819316
+F002,Naproxen,development,contraindications,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,5.713499998819316
+F003,Naproxen,development,warnings_and_cautions,semantic,500,3,1,0.16666666666666666,0.3333333333333333,0.3333333333333333,0,0.0,0.0,0.0,3.822500000751461
+F003,Naproxen,development,warnings_and_cautions,semantic,500,5,1,0.16666666666666666,0.2,0.3333333333333333,0,0.0,0.0,0.0,3.822500000751461
+F003,Naproxen,development,warnings_and_cautions,semantic,500,10,1,0.3333333333333333,0.2,0.3333333333333333,1,1.0,0.1,0.14285714285714285,3.822500000751461
+F004,Naproxen,development,adverse_reactions,semantic,500,3,1,1.0,0.6666666666666666,1.0,1,1.0,0.3333333333333333,1.0,3.9956000000529457
+F004,Naproxen,development,adverse_reactions,semantic,500,5,1,1.0,0.4,1.0,1,1.0,0.2,1.0,3.9956000000529457
+F004,Naproxen,development,adverse_reactions,semantic,500,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,3.9956000000529457
+F005,Naproxen,development,drug_interactions,semantic,500,3,1,0.25,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.065999999511405
+F005,Naproxen,development,drug_interactions,semantic,500,5,1,0.25,0.2,1.0,1,1.0,0.2,1.0,4.065999999511405
+F005,Naproxen,development,drug_interactions,semantic,500,10,1,0.25,0.1,1.0,1,1.0,0.1,1.0,4.065999999511405
+F006,Mekinist,development,indications_and_usage,semantic,500,3,1,1.0,0.6666666666666666,1.0,1,1.0,0.3333333333333333,1.0,4.797399999006302
+F006,Mekinist,development,indications_and_usage,semantic,500,5,1,1.0,0.4,1.0,1,1.0,0.2,1.0,4.797399999006302
+F006,Mekinist,development,indications_and_usage,semantic,500,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,4.797399999006302
+F007,Mekinist,development,contraindications,semantic,500,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,3.760199999305769
+F007,Mekinist,development,contraindications,semantic,500,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,3.760199999305769
+F007,Mekinist,development,contraindications,semantic,500,10,1,1.0,0.1,0.14285714285714285,1,1.0,0.1,0.14285714285714285,3.760199999305769
+F008,Mekinist,development,warnings_and_cautions,semantic,500,3,1,0.4,0.6666666666666666,1.0,1,1.0,0.3333333333333333,0.5,4.203399999823887
+F008,Mekinist,development,warnings_and_cautions,semantic,500,5,1,0.4,0.4,1.0,1,1.0,0.2,0.5,4.203399999823887
+F008,Mekinist,development,warnings_and_cautions,semantic,500,10,1,0.4,0.2,1.0,1,1.0,0.1,0.5,4.203399999823887
+F009,Mekinist,development,adverse_reactions,semantic,500,3,1,0.23076923076923078,1.0,1.0,0,0.0,0.0,0.0,4.121500000110245
+F009,Mekinist,development,adverse_reactions,semantic,500,5,1,0.38461538461538464,1.0,1.0,0,0.0,0.0,0.0,4.121500000110245
+F009,Mekinist,development,adverse_reactions,semantic,500,10,1,0.5384615384615384,0.7,1.0,1,1.0,0.1,0.16666666666666666,4.121500000110245
+F010,Mekinist,development,drug_interactions,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.025700000056531
+F010,Mekinist,development,drug_interactions,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.025700000056531
+F010,Mekinist,development,drug_interactions,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.025700000056531
+F011,Glimepiride,development,indications_and_usage,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.008899999462301
+F011,Glimepiride,development,indications_and_usage,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.008899999462301
+F011,Glimepiride,development,indications_and_usage,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.008899999462301
+F012,Glimepiride,development,contraindications,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.361499999504304
+F012,Glimepiride,development,contraindications,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.361499999504304
+F012,Glimepiride,development,contraindications,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.361499999504304
+F013,Glimepiride,development,warnings_and_cautions,semantic,500,3,1,0.5,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,4.291200000807294
+F013,Glimepiride,development,warnings_and_cautions,semantic,500,5,1,0.5,0.2,0.3333333333333333,1,1.0,0.2,0.3333333333333333,4.291200000807294
+F013,Glimepiride,development,warnings_and_cautions,semantic,500,10,1,1.0,0.2,0.3333333333333333,1,1.0,0.1,0.3333333333333333,4.291200000807294
+F014,Glimepiride,development,adverse_reactions,semantic,500,3,1,1.0,0.6666666666666666,1.0,1,1.0,0.3333333333333333,0.5,3.858899999613641
+F014,Glimepiride,development,adverse_reactions,semantic,500,5,1,1.0,0.4,1.0,1,1.0,0.2,0.5,3.858899999613641
+F014,Glimepiride,development,adverse_reactions,semantic,500,10,1,1.0,0.2,1.0,1,1.0,0.1,0.5,3.858899999613641
+F015,Glimepiride,development,drug_interactions,semantic,500,3,1,0.5,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.9526999989902833
+F015,Glimepiride,development,drug_interactions,semantic,500,5,1,0.5,0.2,1.0,1,1.0,0.2,1.0,3.9526999989902833
+F015,Glimepiride,development,drug_interactions,semantic,500,10,1,0.5,0.1,1.0,1,1.0,0.1,1.0,3.9526999989902833
+F016,Allopurinol,development,indications_and_usage,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.9419999993697274
+F016,Allopurinol,development,indications_and_usage,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.9419999993697274
+F016,Allopurinol,development,indications_and_usage,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.9419999993697274
+F017,Allopurinol,development,contraindications,semantic,500,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,3.7618999995174818
+F017,Allopurinol,development,contraindications,semantic,500,5,1,1.0,0.2,0.25,1,1.0,0.2,0.25,3.7618999995174818
+F017,Allopurinol,development,contraindications,semantic,500,10,1,1.0,0.1,0.25,1,1.0,0.1,0.25,3.7618999995174818
+F018,Allopurinol,development,warnings_and_cautions,semantic,500,3,1,0.3333333333333333,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,3.8002000001142733
+F018,Allopurinol,development,warnings_and_cautions,semantic,500,5,1,0.3333333333333333,0.2,0.5,1,1.0,0.2,0.5,3.8002000001142733
+F018,Allopurinol,development,warnings_and_cautions,semantic,500,10,1,0.3333333333333333,0.1,0.5,1,1.0,0.1,0.5,3.8002000001142733
+F019,Allopurinol,development,adverse_reactions,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.5422000000835396
+F019,Allopurinol,development,adverse_reactions,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.5422000000835396
+F019,Allopurinol,development,adverse_reactions,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.5422000000835396
+F020,Allopurinol,development,drug_interactions,semantic,500,3,1,0.5,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,3.8242999999056337
+F020,Allopurinol,development,drug_interactions,semantic,500,5,1,0.5,0.2,0.3333333333333333,1,1.0,0.2,0.3333333333333333,3.8242999999056337
+F020,Allopurinol,development,drug_interactions,semantic,500,10,1,1.0,0.2,0.3333333333333333,1,1.0,0.1,0.3333333333333333,3.8242999999056337
+F021,Amlodipine Besylate,development,indications_and_usage,semantic,500,3,1,1.0,0.6666666666666666,1.0,1,1.0,0.3333333333333333,1.0,3.4117000013793586
+F021,Amlodipine Besylate,development,indications_and_usage,semantic,500,5,1,1.0,0.4,1.0,1,1.0,0.2,1.0,3.4117000013793586
+F021,Amlodipine Besylate,development,indications_and_usage,semantic,500,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,3.4117000013793586
+F022,Amlodipine Besylate,development,contraindications,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.366600001754705
+F022,Amlodipine Besylate,development,contraindications,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.366600001754705
+F022,Amlodipine Besylate,development,contraindications,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.366600001754705
+F023,Amlodipine Besylate,development,warnings_and_cautions,semantic,500,3,1,1.0,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,3.4004000008280855
+F023,Amlodipine Besylate,development,warnings_and_cautions,semantic,500,5,1,1.0,0.2,0.5,1,1.0,0.2,0.5,3.4004000008280855
+F023,Amlodipine Besylate,development,warnings_and_cautions,semantic,500,10,1,1.0,0.1,0.5,1,1.0,0.1,0.5,3.4004000008280855
+F024,Amlodipine Besylate,development,adverse_reactions,semantic,500,3,1,0.5,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.0626999996457016
+F024,Amlodipine Besylate,development,adverse_reactions,semantic,500,5,1,0.5,0.2,1.0,1,1.0,0.2,1.0,3.0626999996457016
+F024,Amlodipine Besylate,development,adverse_reactions,semantic,500,10,1,0.5,0.1,1.0,1,1.0,0.1,1.0,3.0626999996457016
+F025,Amlodipine Besylate,development,drug_interactions,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.607200000260491
+F025,Amlodipine Besylate,development,drug_interactions,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.607200000260491
+F025,Amlodipine Besylate,development,drug_interactions,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.607200000260491
+F026,Azithromycin,development,indications_and_usage,semantic,500,3,1,1.0,0.6666666666666666,1.0,1,1.0,0.3333333333333333,0.5,3.6445999994612066
+F026,Azithromycin,development,indications_and_usage,semantic,500,5,1,1.0,0.4,1.0,1,1.0,0.2,0.5,3.6445999994612066
+F026,Azithromycin,development,indications_and_usage,semantic,500,10,1,1.0,0.2,1.0,1,1.0,0.1,0.5,3.6445999994612066
+F027,Azithromycin,development,contraindications,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.132699999900069
+F027,Azithromycin,development,contraindications,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.132699999900069
+F027,Azithromycin,development,contraindications,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.132699999900069
+F028,Azithromycin,development,warnings_and_cautions,semantic,500,3,1,0.3333333333333333,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,4.136800000196672
+F028,Azithromycin,development,warnings_and_cautions,semantic,500,5,1,0.3333333333333333,0.2,0.3333333333333333,1,1.0,0.2,0.3333333333333333,4.136800000196672
+F028,Azithromycin,development,warnings_and_cautions,semantic,500,10,1,1.0,0.3,0.3333333333333333,1,1.0,0.1,0.3333333333333333,4.136800000196672
+F029,Azithromycin,development,adverse_reactions,semantic,500,3,1,0.3333333333333333,0.3333333333333333,1.0,0,0.0,0.0,0.0,3.7276999992172932
+F029,Azithromycin,development,adverse_reactions,semantic,500,5,1,0.3333333333333333,0.2,1.0,0,0.0,0.0,0.0,3.7276999992172932
+F029,Azithromycin,development,adverse_reactions,semantic,500,10,1,0.6666666666666666,0.2,1.0,1,1.0,0.1,0.1,3.7276999992172932
+F030,Azithromycin,development,drug_interactions,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.3218000007764203
+F030,Azithromycin,development,drug_interactions,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.3218000007764203
+F030,Azithromycin,development,drug_interactions,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.3218000007764203
+F031,Calcium Acetate,development,indications_and_usage,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.1858000002102926
+F031,Calcium Acetate,development,indications_and_usage,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.1858000002102926
+F031,Calcium Acetate,development,indications_and_usage,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.1858000002102926
+F032,Calcium Acetate,development,contraindications,semantic,500,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,3.047599999263184
+F032,Calcium Acetate,development,contraindications,semantic,500,5,1,1.0,0.2,0.2,1,1.0,0.2,0.2,3.047599999263184
+F032,Calcium Acetate,development,contraindications,semantic,500,10,1,1.0,0.1,0.2,1,1.0,0.1,0.2,3.047599999263184
+F033,Calcium Acetate,development,warnings_and_cautions,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.240100000766688
+F033,Calcium Acetate,development,warnings_and_cautions,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.240100000766688
+F033,Calcium Acetate,development,warnings_and_cautions,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.240100000766688
+F034,Calcium Acetate,development,adverse_reactions,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.376299999421462
+F034,Calcium Acetate,development,adverse_reactions,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.376299999421462
+F034,Calcium Acetate,development,adverse_reactions,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.376299999421462
+F035,Calcium Acetate,development,drug_interactions,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.957199998694705
+F035,Calcium Acetate,development,drug_interactions,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.957199998694705
+F035,Calcium Acetate,development,drug_interactions,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.957199998694705
+F036,ENTRESTO,development,indications_and_usage,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.103999999642838
+F036,ENTRESTO,development,indications_and_usage,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.103999999642838
+F036,ENTRESTO,development,indications_and_usage,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.103999999642838
+F037,ENTRESTO,development,contraindications,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.577399999107001
+F037,ENTRESTO,development,contraindications,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.577399999107001
+F037,ENTRESTO,development,contraindications,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.577399999107001
+F038,ENTRESTO,development,warnings_and_cautions,semantic,500,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,4.093300000022282
+F038,ENTRESTO,development,warnings_and_cautions,semantic,500,5,1,0.5,0.2,0.25,0,0.0,0.0,0.0,4.093300000022282
+F038,ENTRESTO,development,warnings_and_cautions,semantic,500,10,1,0.5,0.1,0.25,0,0.0,0.0,0.0,4.093300000022282
+F039,ENTRESTO,development,adverse_reactions,semantic,500,3,1,0.5,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.7854000001971144
+F039,ENTRESTO,development,adverse_reactions,semantic,500,5,1,0.5,0.2,1.0,1,1.0,0.2,1.0,3.7854000001971144
+F039,ENTRESTO,development,adverse_reactions,semantic,500,10,1,0.5,0.1,1.0,1,1.0,0.1,1.0,3.7854000001971144
+F040,ENTRESTO,development,drug_interactions,semantic,500,3,1,1.0,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,4.028299999845331
+F040,ENTRESTO,development,drug_interactions,semantic,500,5,1,1.0,0.2,0.3333333333333333,1,1.0,0.2,0.3333333333333333,4.028299999845331
+F040,ENTRESTO,development,drug_interactions,semantic,500,10,1,1.0,0.1,0.3333333333333333,1,1.0,0.1,0.3333333333333333,4.028299999845331
+F041,Duloxetine Delayed-Release,development,indications_and_usage,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,5.063499998868792
+F041,Duloxetine Delayed-Release,development,indications_and_usage,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,5.063499998868792
+F041,Duloxetine Delayed-Release,development,indications_and_usage,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,5.063499998868792
+F042,Duloxetine Delayed-Release,development,contraindications,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,5.089399999633315
+F042,Duloxetine Delayed-Release,development,contraindications,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,5.089399999633315
+F042,Duloxetine Delayed-Release,development,contraindications,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,5.089399999633315
+F043,Duloxetine Delayed-Release,development,warnings_and_cautions,semantic,500,3,1,0.2222222222222222,0.6666666666666666,0.5,1,1.0,0.3333333333333333,0.3333333333333333,4.890199999863398
+F043,Duloxetine Delayed-Release,development,warnings_and_cautions,semantic,500,5,1,0.2222222222222222,0.4,0.5,1,1.0,0.2,0.3333333333333333,4.890199999863398
+F043,Duloxetine Delayed-Release,development,warnings_and_cautions,semantic,500,10,1,0.4444444444444444,0.4,0.5,1,1.0,0.1,0.3333333333333333,4.890199999863398
+F044,Duloxetine Delayed-Release,development,adverse_reactions,semantic,500,3,1,0.2222222222222222,0.6666666666666666,1.0,0,0.0,0.0,0.0,4.762099999425118
+F044,Duloxetine Delayed-Release,development,adverse_reactions,semantic,500,5,1,0.2222222222222222,0.4,1.0,0,0.0,0.0,0.0,4.762099999425118
+F044,Duloxetine Delayed-Release,development,adverse_reactions,semantic,500,10,1,0.4444444444444444,0.4,1.0,0,0.0,0.0,0.0,4.762099999425118
+F045,Duloxetine Delayed-Release,development,drug_interactions,semantic,500,3,1,1.0,1.0,1.0,1,1.0,0.3333333333333333,1.0,4.22679999974207
+F045,Duloxetine Delayed-Release,development,drug_interactions,semantic,500,5,1,1.0,0.6,1.0,1,1.0,0.2,1.0,4.22679999974207
+F045,Duloxetine Delayed-Release,development,drug_interactions,semantic,500,10,1,1.0,0.3,1.0,1,1.0,0.1,1.0,4.22679999974207
+F046,Lamotrigine,development,indications_and_usage,semantic,500,3,1,1.0,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,4.191300000456977
+F046,Lamotrigine,development,indications_and_usage,semantic,500,5,1,1.0,0.2,0.5,1,1.0,0.2,0.5,4.191300000456977
+F046,Lamotrigine,development,indications_and_usage,semantic,500,10,1,1.0,0.1,0.5,1,1.0,0.1,0.5,4.191300000456977
+F047,Lamotrigine,development,contraindications,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.773399999772664
+F047,Lamotrigine,development,contraindications,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.773399999772664
+F047,Lamotrigine,development,contraindications,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.773399999772664
+F048,Lamotrigine,development,warnings_and_cautions,semantic,500,3,1,0.2857142857142857,0.6666666666666666,1.0,1,1.0,0.3333333333333333,1.0,4.0120000012393575
+F048,Lamotrigine,development,warnings_and_cautions,semantic,500,5,1,0.2857142857142857,0.4,1.0,1,1.0,0.2,1.0,4.0120000012393575
+F048,Lamotrigine,development,warnings_and_cautions,semantic,500,10,1,0.7142857142857143,0.5,1.0,1,1.0,0.1,1.0,4.0120000012393575
+F049,Lamotrigine,development,adverse_reactions,semantic,500,3,1,0.2857142857142857,0.6666666666666666,1.0,0,0.0,0.0,0.0,4.643600001145387
+F049,Lamotrigine,development,adverse_reactions,semantic,500,5,1,0.5714285714285714,0.8,1.0,0,0.0,0.0,0.0,4.643600001145387
+F049,Lamotrigine,development,adverse_reactions,semantic,500,10,1,0.7142857142857143,0.5,1.0,0,0.0,0.0,0.0,4.643600001145387
+F050,Lamotrigine,development,drug_interactions,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.93099999948754
+F050,Lamotrigine,development,drug_interactions,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.93099999948754
+F050,Lamotrigine,development,drug_interactions,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.93099999948754
+F051,Leflunomide,development,indications_and_usage,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.537200000413577
+F051,Leflunomide,development,indications_and_usage,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.537200000413577
+F051,Leflunomide,development,indications_and_usage,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.537200000413577
+F052,Leflunomide,development,contraindications,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.724299998997594
+F052,Leflunomide,development,contraindications,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.724299998997594
+F052,Leflunomide,development,contraindications,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.724299998997594
+F053,Leflunomide,development,warnings_and_cautions,semantic,500,3,1,0.5,0.6666666666666666,1.0,1,1.0,0.3333333333333333,0.5,4.236099999616272
+F053,Leflunomide,development,warnings_and_cautions,semantic,500,5,1,0.75,0.6,1.0,1,1.0,0.2,0.5,4.236099999616272
+F053,Leflunomide,development,warnings_and_cautions,semantic,500,10,1,1.0,0.4,1.0,1,1.0,0.1,0.5,4.236099999616272
+F054,Leflunomide,development,adverse_reactions,semantic,500,3,1,1.0,1.0,1.0,1,1.0,0.3333333333333333,1.0,3.9539999997941777
+F054,Leflunomide,development,adverse_reactions,semantic,500,5,1,1.0,0.6,1.0,1,1.0,0.2,1.0,3.9539999997941777
+F054,Leflunomide,development,adverse_reactions,semantic,500,10,1,1.0,0.3,1.0,1,1.0,0.1,1.0,3.9539999997941777
+F055,Leflunomide,development,drug_interactions,semantic,500,3,1,1.0,0.6666666666666666,1.0,1,1.0,0.3333333333333333,1.0,4.118599999856087
+F055,Leflunomide,development,drug_interactions,semantic,500,5,1,1.0,0.4,1.0,1,1.0,0.2,1.0,4.118599999856087
+F055,Leflunomide,development,drug_interactions,semantic,500,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,4.118599999856087
+F056,Lubiprostone,development,indications_and_usage,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.144000000451342
+F056,Lubiprostone,development,indications_and_usage,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.144000000451342
+F056,Lubiprostone,development,indications_and_usage,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.144000000451342
+F057,Lubiprostone,development,contraindications,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.656200000681565
+F057,Lubiprostone,development,contraindications,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.656200000681565
+F057,Lubiprostone,development,contraindications,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.656200000681565
+F058,Lubiprostone,development,warnings_and_cautions,semantic,500,3,1,0.5,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,4.5095999994373415
+F058,Lubiprostone,development,warnings_and_cautions,semantic,500,5,1,0.5,0.2,0.5,1,1.0,0.2,0.5,4.5095999994373415
+F058,Lubiprostone,development,warnings_and_cautions,semantic,500,10,1,0.5,0.1,0.5,1,1.0,0.1,0.5,4.5095999994373415
+F059,Lubiprostone,development,adverse_reactions,semantic,500,3,1,0.3333333333333333,0.3333333333333333,0.5,0,0.0,0.0,0.0,4.196899999442394
+F059,Lubiprostone,development,adverse_reactions,semantic,500,5,1,1.0,0.6,0.5,1,1.0,0.2,0.2,4.196899999442394
+F059,Lubiprostone,development,adverse_reactions,semantic,500,10,1,1.0,0.3,0.5,1,1.0,0.1,0.2,4.196899999442394
+F060,Lubiprostone,development,drug_interactions,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.665200000090408
+F060,Lubiprostone,development,drug_interactions,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.665200000090408
+F060,Lubiprostone,development,drug_interactions,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.665200000090408
+F061,Varenicline,development,indications_and_usage,semantic,500,3,1,1.0,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,4.495799999858718
+F061,Varenicline,development,indications_and_usage,semantic,500,5,1,1.0,0.2,0.5,1,1.0,0.2,0.5,4.495799999858718
+F061,Varenicline,development,indications_and_usage,semantic,500,10,1,1.0,0.1,0.5,1,1.0,0.1,0.5,4.495799999858718
+F062,Varenicline,development,contraindications,semantic,500,3,1,1.0,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,4.699900000559865
+F062,Varenicline,development,contraindications,semantic,500,5,1,1.0,0.2,0.5,1,1.0,0.2,0.5,4.699900000559865
+F062,Varenicline,development,contraindications,semantic,500,10,1,1.0,0.1,0.5,1,1.0,0.1,0.5,4.699900000559865
+F063,Varenicline,development,warnings_and_cautions,semantic,500,3,1,0.25,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.541100001006271
+F063,Varenicline,development,warnings_and_cautions,semantic,500,5,1,0.75,0.6,1.0,1,1.0,0.2,1.0,4.541100001006271
+F063,Varenicline,development,warnings_and_cautions,semantic,500,10,1,1.0,0.4,1.0,1,1.0,0.1,1.0,4.541100001006271
+F064,Varenicline,development,adverse_reactions,semantic,500,3,1,0.5,1.0,1.0,1,1.0,0.3333333333333333,0.3333333333333333,4.665100001147948
+F064,Varenicline,development,adverse_reactions,semantic,500,5,1,0.5,0.6,1.0,1,1.0,0.2,0.3333333333333333,4.665100001147948
+F064,Varenicline,development,adverse_reactions,semantic,500,10,1,0.6666666666666666,0.4,1.0,1,1.0,0.1,0.3333333333333333,4.665100001147948
+F065,Varenicline,development,drug_interactions,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.720899998574168
+F065,Varenicline,development,drug_interactions,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.720899998574168
+F065,Varenicline,development,drug_interactions,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.720899998574168
+F066,tamsulosin hydrochloride,development,indications_and_usage,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.5509999999922
+F066,tamsulosin hydrochloride,development,indications_and_usage,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.5509999999922
+F066,tamsulosin hydrochloride,development,indications_and_usage,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.5509999999922
+F067,tamsulosin hydrochloride,development,contraindications,semantic,500,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.83410000015283
+F067,tamsulosin hydrochloride,development,contraindications,semantic,500,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.83410000015283
+F067,tamsulosin hydrochloride,development,contraindications,semantic,500,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.83410000015283
+F068,tamsulosin hydrochloride,development,warnings_and_cautions,semantic,500,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,4.72289999925124
+F068,tamsulosin hydrochloride,development,warnings_and_cautions,semantic,500,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,4.72289999925124
+F068,tamsulosin hydrochloride,development,warnings_and_cautions,semantic,500,10,1,0.5,0.1,0.16666666666666666,1,1.0,0.1,0.16666666666666666,4.72289999925124
+F069,tamsulosin hydrochloride,development,adverse_reactions,semantic,500,3,1,0.3333333333333333,0.3333333333333333,1.0,0,0.0,0.0,0.0,4.869899999903282
+F069,tamsulosin hydrochloride,development,adverse_reactions,semantic,500,5,1,0.6666666666666666,0.4,1.0,1,1.0,0.2,0.25,4.869899999903282
+F069,tamsulosin hydrochloride,development,adverse_reactions,semantic,500,10,1,0.6666666666666666,0.2,1.0,1,1.0,0.1,0.25,4.869899999903282
+F070,tamsulosin hydrochloride,development,drug_interactions,semantic,500,3,1,1.0,0.6666666666666666,1.0,1,1.0,0.3333333333333333,0.5,4.795500000909669
+F070,tamsulosin hydrochloride,development,drug_interactions,semantic,500,5,1,1.0,0.4,1.0,1,1.0,0.2,0.5,4.795500000909669
+F070,tamsulosin hydrochloride,development,drug_interactions,semantic,500,10,1,1.0,0.2,1.0,1,1.0,0.1,0.5,4.795500000909669
+F001,Naproxen,development,indications_and_usage,tfidf,1000,3,1,1.0,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,1.724100000501494
+F001,Naproxen,development,indications_and_usage,tfidf,1000,5,1,1.0,0.2,0.3333333333333333,1,1.0,0.2,0.3333333333333333,1.724100000501494
+F001,Naproxen,development,indications_and_usage,tfidf,1000,10,1,1.0,0.1,0.3333333333333333,1,1.0,0.1,0.3333333333333333,1.724100000501494
+F002,Naproxen,development,contraindications,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.7262999990634853
+F002,Naproxen,development,contraindications,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.7262999990634853
+F002,Naproxen,development,contraindications,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.7262999990634853
+F003,Naproxen,development,warnings_and_cautions,tfidf,1000,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.7487000004621223
+F003,Naproxen,development,warnings_and_cautions,tfidf,1000,5,1,0.3333333333333333,0.2,0.25,0,0.0,0.0,0.0,1.7487000004621223
+F003,Naproxen,development,warnings_and_cautions,tfidf,1000,10,1,0.6666666666666666,0.2,0.25,0,0.0,0.0,0.0,1.7487000004621223
+F004,Naproxen,development,adverse_reactions,tfidf,1000,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.868700001068646
+F004,Naproxen,development,adverse_reactions,tfidf,1000,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.868700001068646
+F004,Naproxen,development,adverse_reactions,tfidf,1000,10,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.868700001068646
+F005,Naproxen,development,drug_interactions,tfidf,1000,3,1,0.5,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,1.9209000001865206
+F005,Naproxen,development,drug_interactions,tfidf,1000,5,1,1.0,0.4,0.5,1,1.0,0.2,0.5,1.9209000001865206
+F005,Naproxen,development,drug_interactions,tfidf,1000,10,1,1.0,0.2,0.5,1,1.0,0.1,0.5,1.9209000001865206
+F006,Mekinist,development,indications_and_usage,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.898500000606873
+F006,Mekinist,development,indications_and_usage,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.898500000606873
+F006,Mekinist,development,indications_and_usage,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.898500000606873
+F007,Mekinist,development,contraindications,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.7315000004600734
+F007,Mekinist,development,contraindications,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.7315000004600734
+F007,Mekinist,development,contraindications,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.7315000004600734
+F008,Mekinist,development,warnings_and_cautions,tfidf,1000,3,1,0.3333333333333333,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,1.717600000120001
+F008,Mekinist,development,warnings_and_cautions,tfidf,1000,5,1,0.6666666666666666,0.4,0.5,1,1.0,0.2,0.5,1.717600000120001
+F008,Mekinist,development,warnings_and_cautions,tfidf,1000,10,1,1.0,0.3,0.5,1,1.0,0.1,0.5,1.717600000120001
+F009,Mekinist,development,adverse_reactions,tfidf,1000,3,1,0.14285714285714285,0.3333333333333333,0.3333333333333333,0,0.0,0.0,0.0,1.7000999996525934
+F009,Mekinist,development,adverse_reactions,tfidf,1000,5,1,0.42857142857142855,0.6,0.3333333333333333,1,1.0,0.2,0.25,1.7000999996525934
+F009,Mekinist,development,adverse_reactions,tfidf,1000,10,1,0.8571428571428571,0.6,0.3333333333333333,1,1.0,0.1,0.25,1.7000999996525934
+F010,Mekinist,development,drug_interactions,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.7038000005413778
+F010,Mekinist,development,drug_interactions,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.7038000005413778
+F010,Mekinist,development,drug_interactions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.7038000005413778
+F011,Glimepiride,development,indications_and_usage,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.6711999996914528
+F011,Glimepiride,development,indications_and_usage,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.6711999996914528
+F011,Glimepiride,development,indications_and_usage,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.6711999996914528
+F012,Glimepiride,development,contraindications,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,2.3211999996419763
+F012,Glimepiride,development,contraindications,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,2.3211999996419763
+F012,Glimepiride,development,contraindications,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,2.3211999996419763
+F013,Glimepiride,development,warnings_and_cautions,tfidf,1000,3,1,1.0,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,2.170499999920139
+F013,Glimepiride,development,warnings_and_cautions,tfidf,1000,5,1,1.0,0.2,0.3333333333333333,1,1.0,0.2,0.3333333333333333,2.170499999920139
+F013,Glimepiride,development,warnings_and_cautions,tfidf,1000,10,1,1.0,0.1,0.3333333333333333,1,1.0,0.1,0.3333333333333333,2.170499999920139
+F014,Glimepiride,development,adverse_reactions,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.949100000274484
+F014,Glimepiride,development,adverse_reactions,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.949100000274484
+F014,Glimepiride,development,adverse_reactions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.949100000274484
+F015,Glimepiride,development,drug_interactions,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.7712000008032192
+F015,Glimepiride,development,drug_interactions,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.7712000008032192
+F015,Glimepiride,development,drug_interactions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.7712000008032192
+F016,Allopurinol,development,indications_and_usage,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.713499999823398
+F016,Allopurinol,development,indications_and_usage,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.713499999823398
+F016,Allopurinol,development,indications_and_usage,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.713499999823398
+F017,Allopurinol,development,contraindications,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.7141000007541152
+F017,Allopurinol,development,contraindications,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.7141000007541152
+F017,Allopurinol,development,contraindications,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.7141000007541152
+F018,Allopurinol,development,warnings_and_cautions,tfidf,1000,3,1,0.5,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.7607000008865725
+F018,Allopurinol,development,warnings_and_cautions,tfidf,1000,5,1,1.0,0.4,1.0,1,1.0,0.2,1.0,1.7607000008865725
+F018,Allopurinol,development,warnings_and_cautions,tfidf,1000,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,1.7607000008865725
+F019,Allopurinol,development,adverse_reactions,tfidf,1000,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.7270000007556519
+F019,Allopurinol,development,adverse_reactions,tfidf,1000,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.7270000007556519
+F019,Allopurinol,development,adverse_reactions,tfidf,1000,10,1,1.0,0.1,0.16666666666666666,1,1.0,0.1,0.16666666666666666,1.7270000007556519
+F020,Allopurinol,development,drug_interactions,tfidf,1000,3,1,1.0,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,2.030400000876398
+F020,Allopurinol,development,drug_interactions,tfidf,1000,5,1,1.0,0.2,0.3333333333333333,1,1.0,0.2,0.3333333333333333,2.030400000876398
+F020,Allopurinol,development,drug_interactions,tfidf,1000,10,1,1.0,0.1,0.3333333333333333,1,1.0,0.1,0.3333333333333333,2.030400000876398
+F021,Amlodipine Besylate,development,indications_and_usage,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.7394999995303806
+F021,Amlodipine Besylate,development,indications_and_usage,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.7394999995303806
+F021,Amlodipine Besylate,development,indications_and_usage,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.7394999995303806
+F022,Amlodipine Besylate,development,contraindications,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.7607999998290325
+F022,Amlodipine Besylate,development,contraindications,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.7607999998290325
+F022,Amlodipine Besylate,development,contraindications,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.7607999998290325
+F023,Amlodipine Besylate,development,warnings_and_cautions,tfidf,1000,3,1,1.0,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,1.6604999982519075
+F023,Amlodipine Besylate,development,warnings_and_cautions,tfidf,1000,5,1,1.0,0.2,0.3333333333333333,1,1.0,0.2,0.3333333333333333,1.6604999982519075
+F023,Amlodipine Besylate,development,warnings_and_cautions,tfidf,1000,10,1,1.0,0.1,0.3333333333333333,1,1.0,0.1,0.3333333333333333,1.6604999982519075
+F024,Amlodipine Besylate,development,adverse_reactions,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.6529000004084082
+F024,Amlodipine Besylate,development,adverse_reactions,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.6529000004084082
+F024,Amlodipine Besylate,development,adverse_reactions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.6529000004084082
+F025,Amlodipine Besylate,development,drug_interactions,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.642100000026403
+F025,Amlodipine Besylate,development,drug_interactions,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.642100000026403
+F025,Amlodipine Besylate,development,drug_interactions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.642100000026403
+F026,Azithromycin,development,indications_and_usage,tfidf,1000,3,1,1.0,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,1.6638999986753333
+F026,Azithromycin,development,indications_and_usage,tfidf,1000,5,1,1.0,0.2,0.3333333333333333,1,1.0,0.2,0.3333333333333333,1.6638999986753333
+F026,Azithromycin,development,indications_and_usage,tfidf,1000,10,1,1.0,0.1,0.3333333333333333,1,1.0,0.1,0.3333333333333333,1.6638999986753333
+F027,Azithromycin,development,contraindications,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.6814999999041902
+F027,Azithromycin,development,contraindications,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.6814999999041902
+F027,Azithromycin,development,contraindications,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.6814999999041902
+F028,Azithromycin,development,warnings_and_cautions,tfidf,1000,3,1,1.0,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,1.7768999987310963
+F028,Azithromycin,development,warnings_and_cautions,tfidf,1000,5,1,1.0,0.2,0.5,1,1.0,0.2,0.5,1.7768999987310963
+F028,Azithromycin,development,warnings_and_cautions,tfidf,1000,10,1,1.0,0.1,0.5,1,1.0,0.1,0.5,1.7768999987310963
+F029,Azithromycin,development,adverse_reactions,tfidf,1000,3,1,0.5,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,1.6924000010476448
+F029,Azithromycin,development,adverse_reactions,tfidf,1000,5,1,0.5,0.2,0.3333333333333333,1,1.0,0.2,0.3333333333333333,1.6924000010476448
+F029,Azithromycin,development,adverse_reactions,tfidf,1000,10,1,0.5,0.1,0.3333333333333333,1,1.0,0.1,0.3333333333333333,1.6924000010476448
+F030,Azithromycin,development,drug_interactions,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.771700000972487
+F030,Azithromycin,development,drug_interactions,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.771700000972487
+F030,Azithromycin,development,drug_interactions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.771700000972487
+F031,Calcium Acetate,development,indications_and_usage,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.7154000015580095
+F031,Calcium Acetate,development,indications_and_usage,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.7154000015580095
+F031,Calcium Acetate,development,indications_and_usage,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.7154000015580095
+F032,Calcium Acetate,development,contraindications,tfidf,1000,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.66700000045239
+F032,Calcium Acetate,development,contraindications,tfidf,1000,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.66700000045239
+F032,Calcium Acetate,development,contraindications,tfidf,1000,10,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.66700000045239
+F033,Calcium Acetate,development,warnings_and_cautions,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.6596000004938105
+F033,Calcium Acetate,development,warnings_and_cautions,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.6596000004938105
+F033,Calcium Acetate,development,warnings_and_cautions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.6596000004938105
+F034,Calcium Acetate,development,adverse_reactions,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.629199998205877
+F034,Calcium Acetate,development,adverse_reactions,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.629199998205877
+F034,Calcium Acetate,development,adverse_reactions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.629199998205877
+F035,Calcium Acetate,development,drug_interactions,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.6342999988410156
+F035,Calcium Acetate,development,drug_interactions,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.6342999988410156
+F035,Calcium Acetate,development,drug_interactions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.6342999988410156
+F036,ENTRESTO,development,indications_and_usage,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.6605999990133569
+F036,ENTRESTO,development,indications_and_usage,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.6605999990133569
+F036,ENTRESTO,development,indications_and_usage,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.6605999990133569
+F037,ENTRESTO,development,contraindications,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.6424000004917616
+F037,ENTRESTO,development,contraindications,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.6424000004917616
+F037,ENTRESTO,development,contraindications,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.6424000004917616
+F038,ENTRESTO,development,warnings_and_cautions,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.8215000000054715
+F038,ENTRESTO,development,warnings_and_cautions,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.8215000000054715
+F038,ENTRESTO,development,warnings_and_cautions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.8215000000054715
+F039,ENTRESTO,development,adverse_reactions,tfidf,1000,3,1,1.0,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,1.7439000002923422
+F039,ENTRESTO,development,adverse_reactions,tfidf,1000,5,1,1.0,0.2,0.5,1,1.0,0.2,0.5,1.7439000002923422
+F039,ENTRESTO,development,adverse_reactions,tfidf,1000,10,1,1.0,0.1,0.5,1,1.0,0.1,0.5,1.7439000002923422
+F040,ENTRESTO,development,drug_interactions,tfidf,1000,3,1,1.0,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,1.7039000013028271
+F040,ENTRESTO,development,drug_interactions,tfidf,1000,5,1,1.0,0.2,0.5,1,1.0,0.2,0.5,1.7039000013028271
+F040,ENTRESTO,development,drug_interactions,tfidf,1000,10,1,1.0,0.1,0.5,1,1.0,0.1,0.5,1.7039000013028271
+F041,Duloxetine Delayed-Release,development,indications_and_usage,tfidf,1000,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.7000000007101335
+F041,Duloxetine Delayed-Release,development,indications_and_usage,tfidf,1000,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.7000000007101335
+F041,Duloxetine Delayed-Release,development,indications_and_usage,tfidf,1000,10,1,1.0,0.1,0.14285714285714285,1,1.0,0.1,0.14285714285714285,1.7000000007101335
+F042,Duloxetine Delayed-Release,development,contraindications,tfidf,1000,3,1,1.0,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,1.729699999486911
+F042,Duloxetine Delayed-Release,development,contraindications,tfidf,1000,5,1,1.0,0.2,0.5,1,1.0,0.2,0.5,1.729699999486911
+F042,Duloxetine Delayed-Release,development,contraindications,tfidf,1000,10,1,1.0,0.1,0.5,1,1.0,0.1,0.5,1.729699999486911
+F043,Duloxetine Delayed-Release,development,warnings_and_cautions,tfidf,1000,3,1,0.6,1.0,1.0,0,0.0,0.0,0.0,1.766400000633439
+F043,Duloxetine Delayed-Release,development,warnings_and_cautions,tfidf,1000,5,1,0.6,0.6,1.0,0,0.0,0.0,0.0,1.766400000633439
+F043,Duloxetine Delayed-Release,development,warnings_and_cautions,tfidf,1000,10,1,0.8,0.4,1.0,1,1.0,0.1,0.1,1.766400000633439
+F044,Duloxetine Delayed-Release,development,adverse_reactions,tfidf,1000,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.6536000002815854
+F044,Duloxetine Delayed-Release,development,adverse_reactions,tfidf,1000,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.6536000002815854
+F044,Duloxetine Delayed-Release,development,adverse_reactions,tfidf,1000,10,1,0.6,0.3,0.16666666666666666,0,0.0,0.0,0.0,1.6536000002815854
+F045,Duloxetine Delayed-Release,development,drug_interactions,tfidf,1000,3,1,0.5,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,1.690200000666664
+F045,Duloxetine Delayed-Release,development,drug_interactions,tfidf,1000,5,1,0.5,0.2,0.5,1,1.0,0.2,0.5,1.690200000666664
+F045,Duloxetine Delayed-Release,development,drug_interactions,tfidf,1000,10,1,1.0,0.2,0.5,1,1.0,0.1,0.5,1.690200000666664
+F046,Lamotrigine,development,indications_and_usage,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.7627999986871146
+F046,Lamotrigine,development,indications_and_usage,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.7627999986871146
+F046,Lamotrigine,development,indications_and_usage,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.7627999986871146
+F047,Lamotrigine,development,contraindications,tfidf,1000,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,2.148300000044401
+F047,Lamotrigine,development,contraindications,tfidf,1000,5,1,1.0,0.2,0.2,1,1.0,0.2,0.2,2.148300000044401
+F047,Lamotrigine,development,contraindications,tfidf,1000,10,1,1.0,0.1,0.2,1,1.0,0.1,0.2,2.148300000044401
+F048,Lamotrigine,development,warnings_and_cautions,tfidf,1000,3,1,0.6666666666666666,0.6666666666666666,0.5,1,1.0,0.3333333333333333,0.3333333333333333,2.18489999861049
+F048,Lamotrigine,development,warnings_and_cautions,tfidf,1000,5,1,0.6666666666666666,0.4,0.5,1,1.0,0.2,0.3333333333333333,2.18489999861049
+F048,Lamotrigine,development,warnings_and_cautions,tfidf,1000,10,1,1.0,0.3,0.5,1,1.0,0.1,0.3333333333333333,2.18489999861049
+F049,Lamotrigine,development,adverse_reactions,tfidf,1000,3,1,0.5,0.6666666666666666,1.0,1,1.0,0.3333333333333333,0.5,1.8013000008068047
+F049,Lamotrigine,development,adverse_reactions,tfidf,1000,5,1,0.75,0.6,1.0,1,1.0,0.2,0.5,1.8013000008068047
+F049,Lamotrigine,development,adverse_reactions,tfidf,1000,10,1,0.75,0.3,1.0,1,1.0,0.1,0.5,1.8013000008068047
+F050,Lamotrigine,development,drug_interactions,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.8524999995861435
+F050,Lamotrigine,development,drug_interactions,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.8524999995861435
+F050,Lamotrigine,development,drug_interactions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.8524999995861435
+F051,Leflunomide,development,indications_and_usage,tfidf,1000,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.6816999996080995
+F051,Leflunomide,development,indications_and_usage,tfidf,1000,5,1,1.0,0.2,0.2,1,1.0,0.2,0.2,1.6816999996080995
+F051,Leflunomide,development,indications_and_usage,tfidf,1000,10,1,1.0,0.1,0.2,1,1.0,0.1,0.2,1.6816999996080995
+F052,Leflunomide,development,contraindications,tfidf,1000,3,1,1.0,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,1.6859000006661518
+F052,Leflunomide,development,contraindications,tfidf,1000,5,1,1.0,0.2,0.3333333333333333,1,1.0,0.2,0.3333333333333333,1.6859000006661518
+F052,Leflunomide,development,contraindications,tfidf,1000,10,1,1.0,0.1,0.3333333333333333,1,1.0,0.1,0.3333333333333333,1.6859000006661518
+F053,Leflunomide,development,warnings_and_cautions,tfidf,1000,3,1,1.0,0.6666666666666666,1.0,1,1.0,0.3333333333333333,1.0,1.6833000008773524
+F053,Leflunomide,development,warnings_and_cautions,tfidf,1000,5,1,1.0,0.4,1.0,1,1.0,0.2,1.0,1.6833000008773524
+F053,Leflunomide,development,warnings_and_cautions,tfidf,1000,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,1.6833000008773524
+F054,Leflunomide,development,adverse_reactions,tfidf,1000,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.96460000006482
+F054,Leflunomide,development,adverse_reactions,tfidf,1000,5,1,0.5,0.2,0.25,1,1.0,0.2,0.25,1.96460000006482
+F054,Leflunomide,development,adverse_reactions,tfidf,1000,10,1,0.5,0.1,0.25,1,1.0,0.1,0.25,1.96460000006482
+F055,Leflunomide,development,drug_interactions,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,2.012000000831904
+F055,Leflunomide,development,drug_interactions,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,2.012000000831904
+F055,Leflunomide,development,drug_interactions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,2.012000000831904
+F056,Lubiprostone,development,indications_and_usage,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.805199999580509
+F056,Lubiprostone,development,indications_and_usage,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.805199999580509
+F056,Lubiprostone,development,indications_and_usage,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.805199999580509
+F057,Lubiprostone,development,contraindications,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.6424999994342215
+F057,Lubiprostone,development,contraindications,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.6424999994342215
+F057,Lubiprostone,development,contraindications,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.6424999994342215
+F058,Lubiprostone,development,warnings_and_cautions,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.5898000001470791
+F058,Lubiprostone,development,warnings_and_cautions,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.5898000001470791
+F058,Lubiprostone,development,warnings_and_cautions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.5898000001470791
+F059,Lubiprostone,development,adverse_reactions,tfidf,1000,3,1,0.5,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,1.640899999983958
+F059,Lubiprostone,development,adverse_reactions,tfidf,1000,5,1,1.0,0.4,0.5,1,1.0,0.2,0.5,1.640899999983958
+F059,Lubiprostone,development,adverse_reactions,tfidf,1000,10,1,1.0,0.2,0.5,1,1.0,0.1,0.5,1.640899999983958
+F060,Lubiprostone,development,drug_interactions,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.649700001507881
+F060,Lubiprostone,development,drug_interactions,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.649700001507881
+F060,Lubiprostone,development,drug_interactions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.649700001507881
+F061,Varenicline,development,indications_and_usage,tfidf,1000,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.5794000009918818
+F061,Varenicline,development,indications_and_usage,tfidf,1000,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.5794000009918818
+F061,Varenicline,development,indications_and_usage,tfidf,1000,10,1,1.0,0.1,0.14285714285714285,1,1.0,0.1,0.14285714285714285,1.5794000009918818
+F062,Varenicline,development,contraindications,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.5877999994700076
+F062,Varenicline,development,contraindications,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.5877999994700076
+F062,Varenicline,development,contraindications,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.5877999994700076
+F063,Varenicline,development,warnings_and_cautions,tfidf,1000,3,1,1.0,0.6666666666666666,1.0,1,1.0,0.3333333333333333,0.5,1.8832999994629063
+F063,Varenicline,development,warnings_and_cautions,tfidf,1000,5,1,1.0,0.4,1.0,1,1.0,0.2,0.5,1.8832999994629063
+F063,Varenicline,development,warnings_and_cautions,tfidf,1000,10,1,1.0,0.2,1.0,1,1.0,0.1,0.5,1.8832999994629063
+F064,Varenicline,development,adverse_reactions,tfidf,1000,3,1,0.6666666666666666,0.6666666666666666,1.0,1,1.0,0.3333333333333333,0.5,2.0667999997385778
+F064,Varenicline,development,adverse_reactions,tfidf,1000,5,1,0.6666666666666666,0.4,1.0,1,1.0,0.2,0.5,2.0667999997385778
+F064,Varenicline,development,adverse_reactions,tfidf,1000,10,1,1.0,0.3,1.0,1,1.0,0.1,0.5,2.0667999997385778
+F065,Varenicline,development,drug_interactions,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.8024000000878004
+F065,Varenicline,development,drug_interactions,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.8024000000878004
+F065,Varenicline,development,drug_interactions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.8024000000878004
+F066,tamsulosin hydrochloride,development,indications_and_usage,tfidf,1000,3,1,1.0,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,1.67679999867687
+F066,tamsulosin hydrochloride,development,indications_and_usage,tfidf,1000,5,1,1.0,0.2,0.3333333333333333,1,1.0,0.2,0.3333333333333333,1.67679999867687
+F066,tamsulosin hydrochloride,development,indications_and_usage,tfidf,1000,10,1,1.0,0.1,0.3333333333333333,1,1.0,0.1,0.3333333333333333,1.67679999867687
+F067,tamsulosin hydrochloride,development,contraindications,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.768100000845152
+F067,tamsulosin hydrochloride,development,contraindications,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.768100000845152
+F067,tamsulosin hydrochloride,development,contraindications,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.768100000845152
+F068,tamsulosin hydrochloride,development,warnings_and_cautions,tfidf,1000,3,1,1.0,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,1.7418000006728107
+F068,tamsulosin hydrochloride,development,warnings_and_cautions,tfidf,1000,5,1,1.0,0.2,0.3333333333333333,1,1.0,0.2,0.3333333333333333,1.7418000006728107
+F068,tamsulosin hydrochloride,development,warnings_and_cautions,tfidf,1000,10,1,1.0,0.1,0.3333333333333333,1,1.0,0.1,0.3333333333333333,1.7418000006728107
+F069,tamsulosin hydrochloride,development,adverse_reactions,tfidf,1000,3,1,1.0,0.6666666666666666,1.0,1,1.0,0.3333333333333333,0.5,1.638400000956608
+F069,tamsulosin hydrochloride,development,adverse_reactions,tfidf,1000,5,1,1.0,0.4,1.0,1,1.0,0.2,0.5,1.638400000956608
+F069,tamsulosin hydrochloride,development,adverse_reactions,tfidf,1000,10,1,1.0,0.2,1.0,1,1.0,0.1,0.5,1.638400000956608
+F070,tamsulosin hydrochloride,development,drug_interactions,tfidf,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,1.6187000001082197
+F070,tamsulosin hydrochloride,development,drug_interactions,tfidf,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,1.6187000001082197
+F070,tamsulosin hydrochloride,development,drug_interactions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.6187000001082197
+F001,Naproxen,development,indications_and_usage,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.611399999499554
+F001,Naproxen,development,indications_and_usage,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.611399999499554
+F001,Naproxen,development,indications_and_usage,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.611399999499554
+F002,Naproxen,development,contraindications,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.7556000006588874
+F002,Naproxen,development,contraindications,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.7556000006588874
+F002,Naproxen,development,contraindications,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.7556000006588874
+F003,Naproxen,development,warnings_and_cautions,semantic,1000,3,1,0.3333333333333333,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.713100000823033
+F003,Naproxen,development,warnings_and_cautions,semantic,1000,5,1,0.3333333333333333,0.2,1.0,1,1.0,0.2,1.0,3.713100000823033
+F003,Naproxen,development,warnings_and_cautions,semantic,1000,10,1,0.3333333333333333,0.1,1.0,1,1.0,0.1,1.0,3.713100000823033
+F004,Naproxen,development,adverse_reactions,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.668600000310107
+F004,Naproxen,development,adverse_reactions,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.668600000310107
+F004,Naproxen,development,adverse_reactions,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.668600000310107
+F005,Naproxen,development,drug_interactions,semantic,1000,3,1,0.5,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.634799999417737
+F005,Naproxen,development,drug_interactions,semantic,1000,5,1,0.5,0.2,1.0,1,1.0,0.2,1.0,3.634799999417737
+F005,Naproxen,development,drug_interactions,semantic,1000,10,1,0.5,0.1,1.0,1,1.0,0.1,1.0,3.634799999417737
+F006,Mekinist,development,indications_and_usage,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.320000000006985
+F006,Mekinist,development,indications_and_usage,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.320000000006985
+F006,Mekinist,development,indications_and_usage,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.320000000006985
+F007,Mekinist,development,contraindications,semantic,1000,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,3.589400001146714
+F007,Mekinist,development,contraindications,semantic,1000,5,1,1.0,0.2,0.2,1,1.0,0.2,0.2,3.589400001146714
+F007,Mekinist,development,contraindications,semantic,1000,10,1,1.0,0.1,0.2,1,1.0,0.1,0.2,3.589400001146714
+F008,Mekinist,development,warnings_and_cautions,semantic,1000,3,1,0.6666666666666666,0.6666666666666666,1.0,1,1.0,0.3333333333333333,0.5,3.852900001220405
+F008,Mekinist,development,warnings_and_cautions,semantic,1000,5,1,0.6666666666666666,0.4,1.0,1,1.0,0.2,0.5,3.852900001220405
+F008,Mekinist,development,warnings_and_cautions,semantic,1000,10,1,0.6666666666666666,0.2,1.0,1,1.0,0.1,0.5,3.852900001220405
+F009,Mekinist,development,adverse_reactions,semantic,1000,3,1,0.42857142857142855,1.0,1.0,1,1.0,0.3333333333333333,0.3333333333333333,3.8110999994387385
+F009,Mekinist,development,adverse_reactions,semantic,1000,5,1,0.5714285714285714,0.8,1.0,1,1.0,0.2,0.3333333333333333,3.8110999994387385
+F009,Mekinist,development,adverse_reactions,semantic,1000,10,1,0.7142857142857143,0.5,1.0,1,1.0,0.1,0.3333333333333333,3.8110999994387385
+F010,Mekinist,development,drug_interactions,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.9527000008092728
+F010,Mekinist,development,drug_interactions,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.9527000008092728
+F010,Mekinist,development,drug_interactions,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.9527000008092728
+F011,Glimepiride,development,indications_and_usage,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.8925999997445615
+F011,Glimepiride,development,indications_and_usage,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.8925999997445615
+F011,Glimepiride,development,indications_and_usage,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.8925999997445615
+F012,Glimepiride,development,contraindications,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.291699999157572
+F012,Glimepiride,development,contraindications,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.291699999157572
+F012,Glimepiride,development,contraindications,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.291699999157572
+F013,Glimepiride,development,warnings_and_cautions,semantic,1000,3,1,1.0,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,4.600800000844174
+F013,Glimepiride,development,warnings_and_cautions,semantic,1000,5,1,1.0,0.2,0.5,1,1.0,0.2,0.5,4.600800000844174
+F013,Glimepiride,development,warnings_and_cautions,semantic,1000,10,1,1.0,0.1,0.5,1,1.0,0.1,0.5,4.600800000844174
+F014,Glimepiride,development,adverse_reactions,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.521500000919332
+F014,Glimepiride,development,adverse_reactions,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.521500000919332
+F014,Glimepiride,development,adverse_reactions,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.521500000919332
+F015,Glimepiride,development,drug_interactions,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.5898999997007195
+F015,Glimepiride,development,drug_interactions,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.5898999997007195
+F015,Glimepiride,development,drug_interactions,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.5898999997007195
+F016,Allopurinol,development,indications_and_usage,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.450799999176525
+F016,Allopurinol,development,indications_and_usage,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.450799999176525
+F016,Allopurinol,development,indications_and_usage,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.450799999176525
+F017,Allopurinol,development,contraindications,semantic,1000,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,4.383600000437582
+F017,Allopurinol,development,contraindications,semantic,1000,5,1,1.0,0.2,0.25,1,1.0,0.2,0.25,4.383600000437582
+F017,Allopurinol,development,contraindications,semantic,1000,10,1,1.0,0.1,0.25,1,1.0,0.1,0.25,4.383600000437582
+F018,Allopurinol,development,warnings_and_cautions,semantic,1000,3,1,0.5,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,4.536200000075041
+F018,Allopurinol,development,warnings_and_cautions,semantic,1000,5,1,0.5,0.2,0.5,1,1.0,0.2,0.5,4.536200000075041
+F018,Allopurinol,development,warnings_and_cautions,semantic,1000,10,1,0.5,0.1,0.5,1,1.0,0.1,0.5,4.536200000075041
+F019,Allopurinol,development,adverse_reactions,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.476399999475689
+F019,Allopurinol,development,adverse_reactions,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.476399999475689
+F019,Allopurinol,development,adverse_reactions,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.476399999475689
+F020,Allopurinol,development,drug_interactions,semantic,1000,3,1,1.0,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,3.8659999991068617
+F020,Allopurinol,development,drug_interactions,semantic,1000,5,1,1.0,0.2,0.3333333333333333,1,1.0,0.2,0.3333333333333333,3.8659999991068617
+F020,Allopurinol,development,drug_interactions,semantic,1000,10,1,1.0,0.1,0.3333333333333333,1,1.0,0.1,0.3333333333333333,3.8659999991068617
+F021,Amlodipine Besylate,development,indications_and_usage,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.2207000003836583
+F021,Amlodipine Besylate,development,indications_and_usage,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.2207000003836583
+F021,Amlodipine Besylate,development,indications_and_usage,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.2207000003836583
+F022,Amlodipine Besylate,development,contraindications,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.2310000005963957
+F022,Amlodipine Besylate,development,contraindications,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.2310000005963957
+F022,Amlodipine Besylate,development,contraindications,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.2310000005963957
+F023,Amlodipine Besylate,development,warnings_and_cautions,semantic,1000,3,1,1.0,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,3.234300000258372
+F023,Amlodipine Besylate,development,warnings_and_cautions,semantic,1000,5,1,1.0,0.2,0.5,1,1.0,0.2,0.5,3.234300000258372
+F023,Amlodipine Besylate,development,warnings_and_cautions,semantic,1000,10,1,1.0,0.1,0.5,1,1.0,0.1,0.5,3.234300000258372
+F024,Amlodipine Besylate,development,adverse_reactions,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.0624000009993324
+F024,Amlodipine Besylate,development,adverse_reactions,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.0624000009993324
+F024,Amlodipine Besylate,development,adverse_reactions,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.0624000009993324
+F025,Amlodipine Besylate,development,drug_interactions,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.30989999929443
+F025,Amlodipine Besylate,development,drug_interactions,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.30989999929443
+F025,Amlodipine Besylate,development,drug_interactions,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.30989999929443
+F026,Azithromycin,development,indications_and_usage,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.183099999660044
+F026,Azithromycin,development,indications_and_usage,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.183099999660044
+F026,Azithromycin,development,indications_and_usage,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.183099999660044
+F027,Azithromycin,development,contraindications,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.3487000000604894
+F027,Azithromycin,development,contraindications,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.3487000000604894
+F027,Azithromycin,development,contraindications,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.3487000000604894
+F028,Azithromycin,development,warnings_and_cautions,semantic,1000,3,1,1.0,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,3.223499999876367
+F028,Azithromycin,development,warnings_and_cautions,semantic,1000,5,1,1.0,0.2,0.3333333333333333,1,1.0,0.2,0.3333333333333333,3.223499999876367
+F028,Azithromycin,development,warnings_and_cautions,semantic,1000,10,1,1.0,0.1,0.3333333333333333,1,1.0,0.1,0.3333333333333333,3.223499999876367
+F029,Azithromycin,development,adverse_reactions,semantic,1000,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,3.5833999991154997
+F029,Azithromycin,development,adverse_reactions,semantic,1000,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,3.5833999991154997
+F029,Azithromycin,development,adverse_reactions,semantic,1000,10,1,0.5,0.1,0.16666666666666666,1,1.0,0.1,0.16666666666666666,3.5833999991154997
+F030,Azithromycin,development,drug_interactions,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.8413000002037734
+F030,Azithromycin,development,drug_interactions,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.8413000002037734
+F030,Azithromycin,development,drug_interactions,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.8413000002037734
+F031,Calcium Acetate,development,indications_and_usage,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.6361999991640914
+F031,Calcium Acetate,development,indications_and_usage,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.6361999991640914
+F031,Calcium Acetate,development,indications_and_usage,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.6361999991640914
+F032,Calcium Acetate,development,contraindications,semantic,1000,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,3.5877999998774612
+F032,Calcium Acetate,development,contraindications,semantic,1000,5,1,1.0,0.2,0.2,1,1.0,0.2,0.2,3.5877999998774612
+F032,Calcium Acetate,development,contraindications,semantic,1000,10,1,1.0,0.1,0.2,1,1.0,0.1,0.2,3.5877999998774612
+F033,Calcium Acetate,development,warnings_and_cautions,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.6569000003510155
+F033,Calcium Acetate,development,warnings_and_cautions,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.6569000003510155
+F033,Calcium Acetate,development,warnings_and_cautions,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.6569000003510155
+F034,Calcium Acetate,development,adverse_reactions,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.1995999997889157
+F034,Calcium Acetate,development,adverse_reactions,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.1995999997889157
+F034,Calcium Acetate,development,adverse_reactions,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.1995999997889157
+F035,Calcium Acetate,development,drug_interactions,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.194400000211317
+F035,Calcium Acetate,development,drug_interactions,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.194400000211317
+F035,Calcium Acetate,development,drug_interactions,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.194400000211317
+F036,ENTRESTO,development,indications_and_usage,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.1537999984720955
+F036,ENTRESTO,development,indications_and_usage,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.1537999984720955
+F036,ENTRESTO,development,indications_and_usage,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.1537999984720955
+F037,ENTRESTO,development,contraindications,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.1500000004598405
+F037,ENTRESTO,development,contraindications,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.1500000004598405
+F037,ENTRESTO,development,contraindications,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.1500000004598405
+F038,ENTRESTO,development,warnings_and_cautions,semantic,1000,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,4.012200000943267
+F038,ENTRESTO,development,warnings_and_cautions,semantic,1000,5,0,0.0,0.0,0.0,0,0.0,0.0,0.0,4.012200000943267
+F038,ENTRESTO,development,warnings_and_cautions,semantic,1000,10,0,0.0,0.0,0.0,0,0.0,0.0,0.0,4.012200000943267
+F039,ENTRESTO,development,adverse_reactions,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.7217999997665174
+F039,ENTRESTO,development,adverse_reactions,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.7217999997665174
+F039,ENTRESTO,development,adverse_reactions,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.7217999997665174
+F040,ENTRESTO,development,drug_interactions,semantic,1000,3,1,1.0,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,3.532900000209338
+F040,ENTRESTO,development,drug_interactions,semantic,1000,5,1,1.0,0.2,0.5,1,1.0,0.2,0.5,3.532900000209338
+F040,ENTRESTO,development,drug_interactions,semantic,1000,10,1,1.0,0.1,0.5,1,1.0,0.1,0.5,3.532900000209338
+F041,Duloxetine Delayed-Release,development,indications_and_usage,semantic,1000,3,1,1.0,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,4.015200000139885
+F041,Duloxetine Delayed-Release,development,indications_and_usage,semantic,1000,5,1,1.0,0.2,0.5,1,1.0,0.2,0.5,4.015200000139885
+F041,Duloxetine Delayed-Release,development,indications_and_usage,semantic,1000,10,1,1.0,0.1,0.5,1,1.0,0.1,0.5,4.015200000139885
+F042,Duloxetine Delayed-Release,development,contraindications,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.19549999969604
+F042,Duloxetine Delayed-Release,development,contraindications,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.19549999969604
+F042,Duloxetine Delayed-Release,development,contraindications,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.19549999969604
+F043,Duloxetine Delayed-Release,development,warnings_and_cautions,semantic,1000,3,1,0.2,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,3.9890000007289927
+F043,Duloxetine Delayed-Release,development,warnings_and_cautions,semantic,1000,5,1,0.4,0.4,0.3333333333333333,1,1.0,0.2,0.3333333333333333,3.9890000007289927
+F043,Duloxetine Delayed-Release,development,warnings_and_cautions,semantic,1000,10,1,0.8,0.4,0.3333333333333333,1,1.0,0.1,0.3333333333333333,3.9890000007289927
+F044,Duloxetine Delayed-Release,development,adverse_reactions,semantic,1000,3,1,0.6,1.0,1.0,0,0.0,0.0,0.0,3.8277000003290595
+F044,Duloxetine Delayed-Release,development,adverse_reactions,semantic,1000,5,1,0.6,0.6,1.0,0,0.0,0.0,0.0,3.8277000003290595
+F044,Duloxetine Delayed-Release,development,adverse_reactions,semantic,1000,10,1,0.8,0.4,1.0,0,0.0,0.0,0.0,3.8277000003290595
+F045,Duloxetine Delayed-Release,development,drug_interactions,semantic,1000,3,1,1.0,0.6666666666666666,0.5,1,1.0,0.3333333333333333,0.5,4.032599999845843
+F045,Duloxetine Delayed-Release,development,drug_interactions,semantic,1000,5,1,1.0,0.4,0.5,1,1.0,0.2,0.5,4.032599999845843
+F045,Duloxetine Delayed-Release,development,drug_interactions,semantic,1000,10,1,1.0,0.2,0.5,1,1.0,0.1,0.5,4.032599999845843
+F046,Lamotrigine,development,indications_and_usage,semantic,1000,3,1,1.0,0.3333333333333333,0.5,1,1.0,0.3333333333333333,0.5,4.900800000541494
+F046,Lamotrigine,development,indications_and_usage,semantic,1000,5,1,1.0,0.2,0.5,1,1.0,0.2,0.5,4.900800000541494
+F046,Lamotrigine,development,indications_and_usage,semantic,1000,10,1,1.0,0.1,0.5,1,1.0,0.1,0.5,4.900800000541494
+F047,Lamotrigine,development,contraindications,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.735500000606407
+F047,Lamotrigine,development,contraindications,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.735500000606407
+F047,Lamotrigine,development,contraindications,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.735500000606407
+F048,Lamotrigine,development,warnings_and_cautions,semantic,1000,3,1,0.6666666666666666,0.6666666666666666,1.0,1,1.0,0.3333333333333333,1.0,4.689600000347127
+F048,Lamotrigine,development,warnings_and_cautions,semantic,1000,5,1,1.0,0.6,1.0,1,1.0,0.2,1.0,4.689600000347127
+F048,Lamotrigine,development,warnings_and_cautions,semantic,1000,10,1,1.0,0.3,1.0,1,1.0,0.1,1.0,4.689600000347127
+F049,Lamotrigine,development,adverse_reactions,semantic,1000,3,1,0.5,0.6666666666666666,1.0,0,0.0,0.0,0.0,4.693000000770553
+F049,Lamotrigine,development,adverse_reactions,semantic,1000,5,1,0.5,0.4,1.0,0,0.0,0.0,0.0,4.693000000770553
+F049,Lamotrigine,development,adverse_reactions,semantic,1000,10,1,0.75,0.3,1.0,1,1.0,0.1,0.16666666666666666,4.693000000770553
+F050,Lamotrigine,development,drug_interactions,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.57289999940258
+F050,Lamotrigine,development,drug_interactions,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.57289999940258
+F050,Lamotrigine,development,drug_interactions,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.57289999940258
+F051,Leflunomide,development,indications_and_usage,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.391899999973248
+F051,Leflunomide,development,indications_and_usage,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.391899999973248
+F051,Leflunomide,development,indications_and_usage,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.391899999973248
+F052,Leflunomide,development,contraindications,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.081099999893922
+F052,Leflunomide,development,contraindications,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.081099999893922
+F052,Leflunomide,development,contraindications,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.081099999893922
+F053,Leflunomide,development,warnings_and_cautions,semantic,1000,3,1,0.5,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.070599999977276
+F053,Leflunomide,development,warnings_and_cautions,semantic,1000,5,1,0.5,0.2,1.0,1,1.0,0.2,1.0,4.070599999977276
+F053,Leflunomide,development,warnings_and_cautions,semantic,1000,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,4.070599999977276
+F054,Leflunomide,development,adverse_reactions,semantic,1000,3,1,1.0,0.6666666666666666,1.0,1,1.0,0.3333333333333333,1.0,4.020499998659943
+F054,Leflunomide,development,adverse_reactions,semantic,1000,5,1,1.0,0.4,1.0,1,1.0,0.2,1.0,4.020499998659943
+F054,Leflunomide,development,adverse_reactions,semantic,1000,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,4.020499998659943
+F055,Leflunomide,development,drug_interactions,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,4.463299999770243
+F055,Leflunomide,development,drug_interactions,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,4.463299999770243
+F055,Leflunomide,development,drug_interactions,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.463299999770243
+F056,Lubiprostone,development,indications_and_usage,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.973700000642566
+F056,Lubiprostone,development,indications_and_usage,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.973700000642566
+F056,Lubiprostone,development,indications_and_usage,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.973700000642566
+F057,Lubiprostone,development,contraindications,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.5427999991952674
+F057,Lubiprostone,development,contraindications,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.5427999991952674
+F057,Lubiprostone,development,contraindications,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.5427999991952674
+F058,Lubiprostone,development,warnings_and_cautions,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.6666999985754956
+F058,Lubiprostone,development,warnings_and_cautions,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.6666999985754956
+F058,Lubiprostone,development,warnings_and_cautions,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.6666999985754956
+F059,Lubiprostone,development,adverse_reactions,semantic,1000,3,1,0.5,0.3333333333333333,0.3333333333333333,1,1.0,0.3333333333333333,0.3333333333333333,4.039299999931245
+F059,Lubiprostone,development,adverse_reactions,semantic,1000,5,1,0.5,0.2,0.3333333333333333,1,1.0,0.2,0.3333333333333333,4.039299999931245
+F059,Lubiprostone,development,adverse_reactions,semantic,1000,10,1,1.0,0.2,0.3333333333333333,1,1.0,0.1,0.3333333333333333,4.039299999931245
+F060,Lubiprostone,development,drug_interactions,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.9649000009376323
+F060,Lubiprostone,development,drug_interactions,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.9649000009376323
+F060,Lubiprostone,development,drug_interactions,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.9649000009376323
+F061,Varenicline,development,indications_and_usage,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.623999999035732
+F061,Varenicline,development,indications_and_usage,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.623999999035732
+F061,Varenicline,development,indications_and_usage,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.623999999035732
+F062,Varenicline,development,contraindications,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.5170999999536434
+F062,Varenicline,development,contraindications,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.5170999999536434
+F062,Varenicline,development,contraindications,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.5170999999536434
+F063,Varenicline,development,warnings_and_cautions,semantic,1000,3,1,0.5,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.6283000008552335
+F063,Varenicline,development,warnings_and_cautions,semantic,1000,5,1,1.0,0.4,1.0,1,1.0,0.2,1.0,3.6283000008552335
+F063,Varenicline,development,warnings_and_cautions,semantic,1000,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,3.6283000008552335
+F064,Varenicline,development,adverse_reactions,semantic,1000,3,1,0.6666666666666666,0.6666666666666666,1.0,1,1.0,0.3333333333333333,0.5,3.4285000001545995
+F064,Varenicline,development,adverse_reactions,semantic,1000,5,1,0.6666666666666666,0.4,1.0,1,1.0,0.2,0.5,3.4285000001545995
+F064,Varenicline,development,adverse_reactions,semantic,1000,10,1,0.6666666666666666,0.2,1.0,1,1.0,0.1,0.5,3.4285000001545995
+F065,Varenicline,development,drug_interactions,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.2035000003816094
+F065,Varenicline,development,drug_interactions,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.2035000003816094
+F065,Varenicline,development,drug_interactions,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.2035000003816094
+F066,tamsulosin hydrochloride,development,indications_and_usage,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.1526999991910998
+F066,tamsulosin hydrochloride,development,indications_and_usage,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.1526999991910998
+F066,tamsulosin hydrochloride,development,indications_and_usage,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.1526999991910998
+F067,tamsulosin hydrochloride,development,contraindications,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.2482000005984446
+F067,tamsulosin hydrochloride,development,contraindications,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.2482000005984446
+F067,tamsulosin hydrochloride,development,contraindications,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.2482000005984446
+F068,tamsulosin hydrochloride,development,warnings_and_cautions,semantic,1000,3,0,0.0,0.0,0.0,0,0.0,0.0,0.0,3.184299999702489
+F068,tamsulosin hydrochloride,development,warnings_and_cautions,semantic,1000,5,1,1.0,0.2,0.2,1,1.0,0.2,0.2,3.184299999702489
+F068,tamsulosin hydrochloride,development,warnings_and_cautions,semantic,1000,10,1,1.0,0.1,0.2,1,1.0,0.1,0.2,3.184299999702489
+F069,tamsulosin hydrochloride,development,adverse_reactions,semantic,1000,3,1,0.5,0.3333333333333333,1.0,0,0.0,0.0,0.0,4.010299999208655
+F069,tamsulosin hydrochloride,development,adverse_reactions,semantic,1000,5,1,1.0,0.4,1.0,1,1.0,0.2,0.25,4.010299999208655
+F069,tamsulosin hydrochloride,development,adverse_reactions,semantic,1000,10,1,1.0,0.2,1.0,1,1.0,0.1,0.25,4.010299999208655
+F070,tamsulosin hydrochloride,development,drug_interactions,semantic,1000,3,1,1.0,0.3333333333333333,1.0,1,1.0,0.3333333333333333,1.0,3.6909000009472948
+F070,tamsulosin hydrochloride,development,drug_interactions,semantic,1000,5,1,1.0,0.2,1.0,1,1.0,0.2,1.0,3.6909000009472948
+F070,tamsulosin hydrochloride,development,drug_interactions,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.6909000009472948

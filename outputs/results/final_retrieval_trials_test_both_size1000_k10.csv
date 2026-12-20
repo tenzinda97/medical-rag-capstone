@@ -1,0 +1,61 @@
+question_id,drug_name,split,relevant_section,method,chunk_size,top_k,section_hit_at_k,section_recall_at_k,section_precision_at_k,section_mrr_at_k,evidence_hit_at_k,evidence_recall_at_k,evidence_precision_at_k,evidence_mrr_at_k,latency_ms_top10_query
+F071,ATROPINE SULFATE,test,indications_and_usage,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.1403999997128267
+F072,ATROPINE SULFATE,test,contraindications,tfidf,1000,10,1,1.0,0.1,0.16666666666666666,1,1.0,0.1,0.16666666666666666,1.154399998995359
+F073,ATROPINE SULFATE,test,warnings_and_cautions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.1224999998376006
+F074,ATROPINE SULFATE,test,adverse_reactions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.074599998901249
+F075,ATROPINE SULFATE,test,drug_interactions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.047000001562992
+F076,LACOSAMIDE,test,indications_and_usage,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.0854000011022436
+F077,LACOSAMIDE,test,contraindications,tfidf,1000,10,1,1.0,0.1,0.2,1,1.0,0.1,0.2,1.0583000002952758
+F078,LACOSAMIDE,test,warnings_and_cautions,tfidf,1000,10,1,1.0,0.2,1.0,1,1.0,0.1,0.25,1.037699999869801
+F079,LACOSAMIDE,test,adverse_reactions,tfidf,1000,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,1.0645000002114102
+F080,LACOSAMIDE,test,drug_interactions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.6324000007443829
+F081,Olanzapine,test,indications_and_usage,tfidf,1000,10,1,1.0,0.1,0.5,1,1.0,0.1,0.5,1.0725000011007069
+F082,Olanzapine,test,contraindications,tfidf,1000,10,1,1.0,0.1,0.125,1,1.0,0.1,0.125,1.6152999996847939
+F083,Olanzapine,test,warnings_and_cautions,tfidf,1000,10,1,0.8333333333333334,0.5,1.0,1,1.0,0.1,1.0,1.0672999997041188
+F084,Olanzapine,test,adverse_reactions,tfidf,1000,10,1,0.75,0.3,1.0,1,1.0,0.1,1.0,1.71059999956924
+F085,Olanzapine,test,drug_interactions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.6209000004892005
+F086,Oseltamivir Phosphate,test,indications_and_usage,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.6001999993022764
+F087,Oseltamivir Phosphate,test,contraindications,tfidf,1000,10,1,1.0,0.1,0.5,1,1.0,0.1,0.5,1.0653999997884966
+F088,Oseltamivir Phosphate,test,warnings_and_cautions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.055400000041118
+F089,Oseltamivir Phosphate,test,adverse_reactions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.050799999575247
+F090,Oseltamivir Phosphate,test,drug_interactions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.5961999997671228
+F091,Lorbrena,test,indications_and_usage,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.0839999995368998
+F092,Lorbrena,test,contraindications,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.0519000006752321
+F093,Lorbrena,test,warnings_and_cautions,tfidf,1000,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,1.0433000006742077
+F094,Lorbrena,test,adverse_reactions,tfidf,1000,10,1,1.0,0.2,0.25,1,1.0,0.1,0.25,1.6037000004871516
+F095,Lorbrena,test,drug_interactions,tfidf,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,1.73960000029183
+F096,TRAMADOL HYDROCHLORIDE,test,indications_and_usage,tfidf,1000,10,1,1.0,0.1,0.5,1,1.0,0.1,0.5,1.1469000000943197
+F097,TRAMADOL HYDROCHLORIDE,test,contraindications,tfidf,1000,10,1,1.0,0.1,0.1111111111111111,1,1.0,0.1,0.1111111111111111,1.0782000008475734
+F098,TRAMADOL HYDROCHLORIDE,test,warnings_and_cautions,tfidf,1000,10,1,1.0,0.5,1.0,1,1.0,0.2,1.0,1.0636999995767837
+F099,TRAMADOL HYDROCHLORIDE,test,adverse_reactions,tfidf,1000,10,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1.6197999993892154
+F100,TRAMADOL HYDROCHLORIDE,test,drug_interactions,tfidf,1000,10,1,1.0,0.2,0.5,1,1.0,0.1,0.5,1.057800000126008
+F071,ATROPINE SULFATE,test,indications_and_usage,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.5571999997046078
+F072,ATROPINE SULFATE,test,contraindications,semantic,1000,10,1,1.0,0.1,0.16666666666666666,1,1.0,0.1,0.16666666666666666,3.9634000004298287
+F073,ATROPINE SULFATE,test,warnings_and_cautions,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.214299999148352
+F074,ATROPINE SULFATE,test,adverse_reactions,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.024300000310177
+F075,ATROPINE SULFATE,test,drug_interactions,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.219099999318132
+F076,LACOSAMIDE,test,indications_and_usage,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.284200000256533
+F077,LACOSAMIDE,test,contraindications,semantic,1000,10,1,1.0,0.1,0.14285714285714285,1,1.0,0.1,0.14285714285714285,3.8371999999071704
+F078,LACOSAMIDE,test,warnings_and_cautions,semantic,1000,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,3.419100001337938
+F079,LACOSAMIDE,test,adverse_reactions,semantic,1000,10,1,1.0,0.2,1.0,1,1.0,0.1,0.2,3.544099999999162
+F080,LACOSAMIDE,test,drug_interactions,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,5.275400000755326
+F081,Olanzapine,test,indications_and_usage,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.617299999154056
+F082,Olanzapine,test,contraindications,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.854200000409037
+F083,Olanzapine,test,warnings_and_cautions,semantic,1000,10,1,0.6666666666666666,0.4,1.0,1,1.0,0.1,1.0,5.214400000113528
+F084,Olanzapine,test,adverse_reactions,semantic,1000,10,1,0.75,0.3,1.0,1,1.0,0.1,1.0,4.891900000075111
+F085,Olanzapine,test,drug_interactions,semantic,1000,10,1,1.0,0.1,0.5,1,1.0,0.1,0.5,4.45190000027651
+F086,Oseltamivir Phosphate,test,indications_and_usage,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,7.492100001400104
+F087,Oseltamivir Phosphate,test,contraindications,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.847300000619725
+F088,Oseltamivir Phosphate,test,warnings_and_cautions,semantic,1000,10,1,1.0,0.1,0.3333333333333333,1,1.0,0.1,0.3333333333333333,4.912500000500586
+F089,Oseltamivir Phosphate,test,adverse_reactions,semantic,1000,10,1,1.0,0.1,0.3333333333333333,1,1.0,0.1,0.3333333333333333,5.022999999710009
+F090,Oseltamivir Phosphate,test,drug_interactions,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,5.463499999677879
+F091,Lorbrena,test,indications_and_usage,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,5.451600000014878
+F092,Lorbrena,test,contraindications,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.804700000022422
+F093,Lorbrena,test,warnings_and_cautions,semantic,1000,10,1,0.5,0.1,1.0,1,1.0,0.1,1.0,4.975800000465824
+F094,Lorbrena,test,adverse_reactions,semantic,1000,10,1,0.5,0.1,0.3333333333333333,0,0.0,0.0,0.0,4.890500000328757
+F095,Lorbrena,test,drug_interactions,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.841899999519228
+F096,TRAMADOL HYDROCHLORIDE,test,indications_and_usage,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,3.9632999996683793
+F097,TRAMADOL HYDROCHLORIDE,test,contraindications,semantic,1000,10,1,1.0,0.1,1.0,1,1.0,0.1,1.0,4.103600000235019
+F098,TRAMADOL HYDROCHLORIDE,test,warnings_and_cautions,semantic,1000,10,1,0.8,0.4,1.0,1,1.0,0.2,1.0,4.655599999750848
+F099,TRAMADOL HYDROCHLORIDE,test,adverse_reactions,semantic,1000,10,1,0.5,0.1,0.25,1,1.0,0.1,0.25,3.88099999872793
+F100,TRAMADOL HYDROCHLORIDE,test,drug_interactions,semantic,1000,10,1,1.0,0.2,1.0,1,1.0,0.1,1.0,4.080700000486104

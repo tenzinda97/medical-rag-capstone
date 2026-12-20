@@ -1,0 +1,101 @@
+﻿question_id,question,drug_name,label_id,relevant_section,reference_answer,supporting_passage,split,verified
+F001,,Naproxen,8c45ef1f-f708-485b-bc20-60aa87ce6289,indications_and_usage,,,development,NO
+F002,,Naproxen,8c45ef1f-f708-485b-bc20-60aa87ce6289,contraindications,,,development,NO
+F003,,Naproxen,8c45ef1f-f708-485b-bc20-60aa87ce6289,warnings_and_cautions,,,development,NO
+F004,,Naproxen,8c45ef1f-f708-485b-bc20-60aa87ce6289,adverse_reactions,,,development,NO
+F005,,Naproxen,8c45ef1f-f708-485b-bc20-60aa87ce6289,drug_interactions,,,development,NO
+F006,,Mekinist,235e3bc1-099b-4587-9d72-b02fcc3387d1,indications_and_usage,,,development,NO
+F007,,Mekinist,235e3bc1-099b-4587-9d72-b02fcc3387d1,contraindications,,,development,NO
+F008,,Mekinist,235e3bc1-099b-4587-9d72-b02fcc3387d1,warnings_and_cautions,,,development,NO
+F009,,Mekinist,235e3bc1-099b-4587-9d72-b02fcc3387d1,adverse_reactions,,,development,NO
+F010,,Mekinist,235e3bc1-099b-4587-9d72-b02fcc3387d1,drug_interactions,,,development,NO
+F011,,Glimepiride,26cca05b-82f8-e191-e063-6394a90a56bd,indications_and_usage,,,development,NO
+F012,,Glimepiride,26cca05b-82f8-e191-e063-6394a90a56bd,contraindications,,,development,NO
+F013,,Glimepiride,26cca05b-82f8-e191-e063-6394a90a56bd,warnings_and_cautions,,,development,NO
+F014,,Glimepiride,26cca05b-82f8-e191-e063-6394a90a56bd,adverse_reactions,,,development,NO
+F015,,Glimepiride,26cca05b-82f8-e191-e063-6394a90a56bd,drug_interactions,,,development,NO
+F016,,Allopurinol,ee55d296-fcb3-4442-bfe5-b740e6ca20f2,indications_and_usage,,,development,NO
+F017,,Allopurinol,ee55d296-fcb3-4442-bfe5-b740e6ca20f2,contraindications,,,development,NO
+F018,,Allopurinol,ee55d296-fcb3-4442-bfe5-b740e6ca20f2,warnings_and_cautions,,,development,NO
+F019,,Allopurinol,ee55d296-fcb3-4442-bfe5-b740e6ca20f2,adverse_reactions,,,development,NO
+F020,,Allopurinol,ee55d296-fcb3-4442-bfe5-b740e6ca20f2,drug_interactions,,,development,NO
+F021,,Amlodipine Besylate,cc27c9a5-dd2e-4a79-af00-28f51408362a,indications_and_usage,,,development,NO
+F022,,Amlodipine Besylate,cc27c9a5-dd2e-4a79-af00-28f51408362a,contraindications,,,development,NO
+F023,,Amlodipine Besylate,cc27c9a5-dd2e-4a79-af00-28f51408362a,warnings_and_cautions,,,development,NO
+F024,,Amlodipine Besylate,cc27c9a5-dd2e-4a79-af00-28f51408362a,adverse_reactions,,,development,NO
+F025,,Amlodipine Besylate,cc27c9a5-dd2e-4a79-af00-28f51408362a,drug_interactions,,,development,NO
+F026,,Azithromycin,6efa1622-de6a-4eee-b5bb-6a8149bbe1c1,indications_and_usage,,,development,NO
+F027,,Azithromycin,6efa1622-de6a-4eee-b5bb-6a8149bbe1c1,contraindications,,,development,NO
+F028,,Azithromycin,6efa1622-de6a-4eee-b5bb-6a8149bbe1c1,warnings_and_cautions,,,development,NO
+F029,,Azithromycin,6efa1622-de6a-4eee-b5bb-6a8149bbe1c1,adverse_reactions,,,development,NO
+F030,,Azithromycin,6efa1622-de6a-4eee-b5bb-6a8149bbe1c1,drug_interactions,,,development,NO
+F031,,Calcium Acetate,7749772b-1a26-4b2e-b97d-3ee29611d035,indications_and_usage,,,development,NO
+F032,,Calcium Acetate,7749772b-1a26-4b2e-b97d-3ee29611d035,contraindications,,,development,NO
+F033,,Calcium Acetate,7749772b-1a26-4b2e-b97d-3ee29611d035,warnings_and_cautions,,,development,NO
+F034,,Calcium Acetate,7749772b-1a26-4b2e-b97d-3ee29611d035,adverse_reactions,,,development,NO
+F035,,Calcium Acetate,7749772b-1a26-4b2e-b97d-3ee29611d035,drug_interactions,,,development,NO
+F036,,ENTRESTO,27616611-6b9c-4e50-b93b-ed29c24f9857,indications_and_usage,,,development,NO
+F037,,ENTRESTO,27616611-6b9c-4e50-b93b-ed29c24f9857,contraindications,,,development,NO
+F038,,ENTRESTO,27616611-6b9c-4e50-b93b-ed29c24f9857,warnings_and_cautions,,,development,NO
+F039,,ENTRESTO,27616611-6b9c-4e50-b93b-ed29c24f9857,adverse_reactions,,,development,NO
+F040,,ENTRESTO,27616611-6b9c-4e50-b93b-ed29c24f9857,drug_interactions,,,development,NO
+F041,,Duloxetine Delayed-Release,59831b43-f9aa-3d19-e063-6294a90aee42,indications_and_usage,,,development,NO
+F042,,Duloxetine Delayed-Release,59831b43-f9aa-3d19-e063-6294a90aee42,contraindications,,,development,NO
+F043,,Duloxetine Delayed-Release,59831b43-f9aa-3d19-e063-6294a90aee42,warnings_and_cautions,,,development,NO
+F044,,Duloxetine Delayed-Release,59831b43-f9aa-3d19-e063-6294a90aee42,adverse_reactions,,,development,NO
+F045,,Duloxetine Delayed-Release,59831b43-f9aa-3d19-e063-6294a90aee42,drug_interactions,,,development,NO
+F046,,Lamotrigine,983458ba-0e97-42af-952c-3662407dde00,indications_and_usage,,,development,NO
+F047,,Lamotrigine,983458ba-0e97-42af-952c-3662407dde00,contraindications,,,development,NO
+F048,,Lamotrigine,983458ba-0e97-42af-952c-3662407dde00,warnings_and_cautions,,,development,NO
+F049,,Lamotrigine,983458ba-0e97-42af-952c-3662407dde00,adverse_reactions,,,development,NO
+F050,,Lamotrigine,983458ba-0e97-42af-952c-3662407dde00,drug_interactions,,,development,NO
+F051,,Leflunomide,46268884-f963-f34a-e063-6294a90aa8d5,indications_and_usage,,,development,NO
+F052,,Leflunomide,46268884-f963-f34a-e063-6294a90aa8d5,contraindications,,,development,NO
+F053,,Leflunomide,46268884-f963-f34a-e063-6294a90aa8d5,warnings_and_cautions,,,development,NO
+F054,,Leflunomide,46268884-f963-f34a-e063-6294a90aa8d5,adverse_reactions,,,development,NO
+F055,,Leflunomide,46268884-f963-f34a-e063-6294a90aa8d5,drug_interactions,,,development,NO
+F056,,Lubiprostone,8f55941d-f7c6-4a16-ae76-c2cd1ab7d607,indications_and_usage,,,development,NO
+F057,,Lubiprostone,8f55941d-f7c6-4a16-ae76-c2cd1ab7d607,contraindications,,,development,NO
+F058,,Lubiprostone,8f55941d-f7c6-4a16-ae76-c2cd1ab7d607,warnings_and_cautions,,,development,NO
+F059,,Lubiprostone,8f55941d-f7c6-4a16-ae76-c2cd1ab7d607,adverse_reactions,,,development,NO
+F060,,Lubiprostone,8f55941d-f7c6-4a16-ae76-c2cd1ab7d607,drug_interactions,,,development,NO
+F061,,Varenicline,0004a0bb-87c0-46f8-b36a-95c98107395d,indications_and_usage,,,development,NO
+F062,,Varenicline,0004a0bb-87c0-46f8-b36a-95c98107395d,contraindications,,,development,NO
+F063,,Varenicline,0004a0bb-87c0-46f8-b36a-95c98107395d,warnings_and_cautions,,,development,NO
+F064,,Varenicline,0004a0bb-87c0-46f8-b36a-95c98107395d,adverse_reactions,,,development,NO
+F065,,Varenicline,0004a0bb-87c0-46f8-b36a-95c98107395d,drug_interactions,,,development,NO
+F066,,tamsulosin hydrochloride,9f4e621f-46a0-4d70-81cf-b6eb560383ca,indications_and_usage,,,development,NO
+F067,,tamsulosin hydrochloride,9f4e621f-46a0-4d70-81cf-b6eb560383ca,contraindications,,,development,NO
+F068,,tamsulosin hydrochloride,9f4e621f-46a0-4d70-81cf-b6eb560383ca,warnings_and_cautions,,,development,NO
+F069,,tamsulosin hydrochloride,9f4e621f-46a0-4d70-81cf-b6eb560383ca,adverse_reactions,,,development,NO
+F070,,tamsulosin hydrochloride,9f4e621f-46a0-4d70-81cf-b6eb560383ca,drug_interactions,,,development,NO
+F071,,ATROPINE SULFATE,100be173-227f-a802-e063-6294a90ae92e,indications_and_usage,,,test,NO
+F072,,ATROPINE SULFATE,100be173-227f-a802-e063-6294a90ae92e,contraindications,,,test,NO
+F073,,ATROPINE SULFATE,100be173-227f-a802-e063-6294a90ae92e,warnings_and_cautions,,,test,NO
+F074,,ATROPINE SULFATE,100be173-227f-a802-e063-6294a90ae92e,adverse_reactions,,,test,NO
+F075,,ATROPINE SULFATE,100be173-227f-a802-e063-6294a90ae92e,drug_interactions,,,test,NO
+F076,,LACOSAMIDE,7d259027-e0df-41af-8ead-40aebffd8b59,indications_and_usage,,,test,NO
+F077,,LACOSAMIDE,7d259027-e0df-41af-8ead-40aebffd8b59,contraindications,,,test,NO
+F078,,LACOSAMIDE,7d259027-e0df-41af-8ead-40aebffd8b59,warnings_and_cautions,,,test,NO
+F079,,LACOSAMIDE,7d259027-e0df-41af-8ead-40aebffd8b59,adverse_reactions,,,test,NO
+F080,,LACOSAMIDE,7d259027-e0df-41af-8ead-40aebffd8b59,drug_interactions,,,test,NO
+F081,,Olanzapine,002da62b-aec3-8e2a-e063-6294a90a5efc,indications_and_usage,,,test,NO
+F082,,Olanzapine,002da62b-aec3-8e2a-e063-6294a90a5efc,contraindications,,,test,NO
+F083,,Olanzapine,002da62b-aec3-8e2a-e063-6294a90a5efc,warnings_and_cautions,,,test,NO
+F084,,Olanzapine,002da62b-aec3-8e2a-e063-6294a90a5efc,adverse_reactions,,,test,NO
+F085,,Olanzapine,002da62b-aec3-8e2a-e063-6294a90a5efc,drug_interactions,,,test,NO
+F086,,Oseltamivir Phosphate,187a99bd-1c9b-8eaf-e063-6394a90a2a74,indications_and_usage,,,test,NO
+F087,,Oseltamivir Phosphate,187a99bd-1c9b-8eaf-e063-6394a90a2a74,contraindications,,,test,NO
+F088,,Oseltamivir Phosphate,187a99bd-1c9b-8eaf-e063-6394a90a2a74,warnings_and_cautions,,,test,NO
+F089,,Oseltamivir Phosphate,187a99bd-1c9b-8eaf-e063-6394a90a2a74,adverse_reactions,,,test,NO
+F090,,Oseltamivir Phosphate,187a99bd-1c9b-8eaf-e063-6394a90a2a74,drug_interactions,,,test,NO
+F091,,Lorbrena,810ce789-bff1-42b9-aef7-1f92f0dde727,indications_and_usage,,,test,NO
+F092,,Lorbrena,810ce789-bff1-42b9-aef7-1f92f0dde727,contraindications,,,test,NO
+F093,,Lorbrena,810ce789-bff1-42b9-aef7-1f92f0dde727,warnings_and_cautions,,,test,NO
+F094,,Lorbrena,810ce789-bff1-42b9-aef7-1f92f0dde727,adverse_reactions,,,test,NO
+F095,,Lorbrena,810ce789-bff1-42b9-aef7-1f92f0dde727,drug_interactions,,,test,NO
+F096,,TRAMADOL HYDROCHLORIDE,a994e116-d201-47f9-baaf-dd76a84eba7e,indications_and_usage,,,test,NO
+F097,,TRAMADOL HYDROCHLORIDE,a994e116-d201-47f9-baaf-dd76a84eba7e,contraindications,,,test,NO
+F098,,TRAMADOL HYDROCHLORIDE,a994e116-d201-47f9-baaf-dd76a84eba7e,warnings_and_cautions,,,test,NO
+F099,,TRAMADOL HYDROCHLORIDE,a994e116-d201-47f9-baaf-dd76a84eba7e,adverse_reactions,,,test,NO
+F100,,TRAMADOL HYDROCHLORIDE,a994e116-d201-47f9-baaf-dd76a84eba7e,drug_interactions,,,test,NO

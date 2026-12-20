@@ -1,0 +1,20 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Temporary files
+.ipynb_checkpoints/
+.quarto/
+.DS_Store
+
+# Backup files
+midterm_backup/
+*.zip
+
+# Credentials
+.env
+.env.*
+.streamlit/secrets.toml

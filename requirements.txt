@@ -1,0 +1,14 @@
+pandas>=2.2
+numpy>=2.0
+requests>=2.32
+scikit-learn>=1.5
+matplotlib>=3.9
+seaborn>=0.13
+sentence-transformers>=3.0
+torch>=2.0
+scipy>=1.14
+statsmodels>=0.14
+streamlit>=1.39
+pytest>=8.0
+jupyter>=1.1
+ipykernel>=6.29

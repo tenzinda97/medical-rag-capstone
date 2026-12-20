@@ -1,0 +1,172 @@
+/* Main page */
+
+body {
+    background-color: #F4F8FB;
+    color: #263746;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Title banner */
+
+.quarto-title-banner {
+    background: linear-gradient(
+        120deg, #102D46, #14566B, #087F8C
+    ) !important;
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+.quarto-title-banner .title {
+    font-size: 2.8rem;
+    font-weight: 800;
+    line-height: 1.2;
+    color: white;
+}
+
+.quarto-title-banner .subtitle {
+    font-size: 1.3rem;
+    color: #D4E8EF;
+    font-weight: 400;
+}
+
+/* Main headings */
+
+h1 {
+    color: #102D46;
+    font-weight: 750;
+    border-bottom: 3px solid #087F8C;
+    padding-bottom: 12px;
+    margin-top: 45px;
+}
+
+h2 {
+    color: #087F8C;
+    font-weight: 650;
+    margin-top: 30px;
+}
+
+h3 {
+    color: #14566B;
+    font-weight: 600;
+}
+
+/* Tables */
+
+table {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 100%;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+thead th {
+    background-color: #102D46 !important;
+    color: white !important;
+    padding: 14px !important;
+}
+
+tbody td {
+    padding: 12px !important;
+    border-bottom: 1px solid #DCE6ED;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #EAF3F6;
+}
+
+tbody tr:hover {
+    background-color: #D9EEF0;
+}
+
+/* Table and figure captions */
+
+caption, figcaption {
+    color: #526B7A;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* Figures */
+
+figure img {
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+}
+
+/* Python code */
+
+pre {
+    background-color: #EAF0F5;
+    border-left: 4px solid #087F8C;
+    border-radius: 6px;
+    padding: 15px;
+}
+
+code {
+    color: #14566B;
+}
+
+/* Table of contents */
+
+#TOC {
+    font-size: 0.9rem;
+}
+
+#TOC a {
+    color: #526B7A;
+}
+
+#TOC a.active {
+    color: #087F8C !important;
+    font-weight: 700;
+    border-left-color: #087F8C !important;
+}
+
+/* Links */
+
+a {
+    color: #087F8C;
+}
+
+/* Author information */
+
+.quarto-title-meta-heading {
+    color: #087F8C;
+    font-weight: 700;
+}
+
+.quarto-title-meta-contents {
+    color: #102D46;
+    font-weight: 500;
+}
+
+/* Highlighted quotations */
+
+blockquote {
+    background-color: #E1F0F2;
+    border-left: 5px solid #087F8C;
+    border-radius: 5px;
+    padding: 18px;
+    color: #164E63;
+}
+.quarto-title-banner h1.title {
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-top: 0;
+}
+
+.quarto-title-banner .quarto-title::before {
+    content: "MASTER'S CAPSTONE PROJECT | DATA SCIENCE";
+    display: block;
+    color: #9DE4DC;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
